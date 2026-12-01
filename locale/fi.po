@@ -332,7 +332,7 @@ msgid ""
 "comes from."
 msgstr ""
 "%s ei ole määritetyissä ohjelmistolähteissä, joten sitä ei voi asentaa "
-"turvallisesti täältä. Voit etsiä sitä Pamac -sovelluksesta, joka näyttää, "
+"turvallisesti täältä. Voit etsiä sitä Pamac-sovelluksesta, joka näyttää, "
 "mistä kukin paketti on peräisin."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 399

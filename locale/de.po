@@ -333,7 +333,7 @@ msgid ""
 "comes from."
 msgstr ""
 "%s ist nicht in den eingerichteten Paketquellen enthalten und kann daher "
-"hier nicht sicher installiert werden. Sie können im Pamac danach suchen, der "
+"hier nicht sicher installiert werden. Sie können in Pamac danach suchen, das "
 "die Herkunft jedes Pakets anzeigt."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 399

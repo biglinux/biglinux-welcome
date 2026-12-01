@@ -166,7 +166,7 @@
       command: "bigcontrolcenter"
 
     - label: "Pamac"
-      icon: "system-software-install"
+      icon: "discover/pamac.svg"
       type: "app"
       command: "pamac-manager"
 
