@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-welcome\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 05:10-0300\n"
+"POT-Creation-Date: 2026-12-01 06:51-0300\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -238,7 +238,7 @@ msgid "Close"
 msgstr ""
 
 #: usr/share/biglinux/welcome/window.py:397
-msgid "Open Big Store"
+msgid "Open Pamac"
 msgstr ""
 
 #: usr/share/biglinux/welcome/window.py:409
@@ -250,7 +250,7 @@ msgstr ""
 #, python-format
 msgid ""
 "%s is not in the configured repositories, so it cannot be installed safely "
-"from here. You can look for it in Big Store, which shows where each package "
+"from here. You can look for it in Pamac, which shows where each package "
 "comes from."
 msgstr ""
 
@@ -353,173 +353,173 @@ msgid "Big Remote Play"
 msgstr ""
 
 #: usr/share/biglinux/welcome/translatable_strings.py:22
-msgid "Big Store"
-msgstr ""
-
-#: usr/share/biglinux/welcome/translatable_strings.py:23
 msgid "BigCam"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:24
+#: usr/share/biglinux/welcome/translatable_strings.py:23
 msgid "BigLinux Body Tracker"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:25
+#: usr/share/biglinux/welcome/translatable_strings.py:24
 msgid "BigLinux Info"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:26
+#: usr/share/biglinux/welcome/translatable_strings.py:25
 msgid "BigLinux Settings"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:27
+#: usr/share/biglinux/welcome/translatable_strings.py:26
 msgid "BigSound"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:28
+#: usr/share/biglinux/welcome/translatable_strings.py:27
 msgid "Brave"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:29
+#: usr/share/biglinux/welcome/translatable_strings.py:28
 msgid "ChatAI"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:30
+#: usr/share/biglinux/welcome/translatable_strings.py:29
 msgid "Choose Your Avatar"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:31
+#: usr/share/biglinux/welcome/translatable_strings.py:30
 msgid "Choose your default browser"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:32
+#: usr/share/biglinux/welcome/translatable_strings.py:31
 msgid "Chrome"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:33
+#: usr/share/biglinux/welcome/translatable_strings.py:32
 msgid "Chromium"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:34
+#: usr/share/biglinux/welcome/translatable_strings.py:33
 msgid "Control Center"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:35
+#: usr/share/biglinux/welcome/translatable_strings.py:34
 msgid ""
 "Discover and install powerful applications created for BigLinux. Enhance "
 "gaming, remote access, multimedia, productivity, and accessibility with just "
 "one click."
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:36
+#: usr/share/biglinux/welcome/translatable_strings.py:35
 msgid "Discover some features"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:37
+#: usr/share/biglinux/welcome/translatable_strings.py:36
 msgid "Display Settings"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:38
+#: usr/share/biglinux/welcome/translatable_strings.py:37
 msgid "Donate"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:39
+#: usr/share/biglinux/welcome/translatable_strings.py:38
 msgid "Donation and Social Networks"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:40
+#: usr/share/biglinux/welcome/translatable_strings.py:39
 msgid "Driver Installation and Hardware Information"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:41
+#: usr/share/biglinux/welcome/translatable_strings.py:40
 msgid "Edge"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:42
+#: usr/share/biglinux/welcome/translatable_strings.py:41
 msgid "Falkon"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:43
+#: usr/share/biglinux/welcome/translatable_strings.py:42
 msgid "Family Safety"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:44
+#: usr/share/biglinux/welcome/translatable_strings.py:43
 msgid "Firefox"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:45
+#: usr/share/biglinux/welcome/translatable_strings.py:44
 msgid "Forum"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:46
+#: usr/share/biglinux/welcome/translatable_strings.py:45
 msgid "Hardware Management"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:47
+#: usr/share/biglinux/welcome/translatable_strings.py:46
 msgid "Initial Settings"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:48
+#: usr/share/biglinux/welcome/translatable_strings.py:47
 msgid "KDE Connect"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:49
+#: usr/share/biglinux/welcome/translatable_strings.py:48
 msgid ""
 "KDE Connect is an application that facilitates wireless communication and "
 "data transfer between devices on local networks. Available on the Google "
 "Play Store for Android and the Apple Store for iPhone."
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:50
+#: usr/share/biglinux/welcome/translatable_strings.py:49
 msgid "Language Packs"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:51
+#: usr/share/biglinux/welcome/translatable_strings.py:50
 msgid ""
 "Legal toolkit for Brazilian lawyers: digital certificates (A1/A3), PDF "
 "signing, WebSigner, and access to court systems."
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:52
+#: usr/share/biglinux/welcome/translatable_strings.py:51
 msgid "Librewolf"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:53
+#: usr/share/biglinux/welcome/translatable_strings.py:52
 msgid ""
 "Manage drivers, firmware, and kernels, and check information about your "
 "hardware."
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:54
+#: usr/share/biglinux/welcome/translatable_strings.py:53
 msgid ""
 "Manage webcams, video sources, and multimedia features in one central "
 "interface."
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:55
+#: usr/share/biglinux/welcome/translatable_strings.py:54
 msgid "Network Info"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:56
+#: usr/share/biglinux/welcome/translatable_strings.py:55
 msgid "OCR to PDF"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:57
+#: usr/share/biglinux/welcome/translatable_strings.py:56
 msgid "Open Parental Controls"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:58
+#: usr/share/biglinux/welcome/translatable_strings.py:57
 msgid "Opera"
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:59
+#: usr/share/biglinux/welcome/translatable_strings.py:58
 msgid ""
 "Optimize your games with performance profiles, graphics features, "
 "monitoring, and advanced settings."
 msgstr ""
 
-#: usr/share/biglinux/welcome/translatable_strings.py:60
+#: usr/share/biglinux/welcome/translatable_strings.py:59
 msgid "Our platform is collaborative, join this evolution."
+msgstr ""
+
+#: usr/share/biglinux/welcome/translatable_strings.py:60
+msgid "Pamac"
 msgstr ""
 
 #: usr/share/biglinux/welcome/translatable_strings.py:61

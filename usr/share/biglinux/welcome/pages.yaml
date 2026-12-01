@@ -165,10 +165,10 @@
       type: "app"
       command: "bigcontrolcenter"
 
-    - label: "Big Store"
-      icon: "discover/big-store.svg"
+    - label: "Pamac"
+      icon: "system-software-install"
       type: "app"
-      command: "big-store"
+      command: "pamac-manager"
 
     - label: "WebApps"
       icon: "discover/big-webapps.svg"
