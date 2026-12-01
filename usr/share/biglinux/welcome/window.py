@@ -70,6 +70,9 @@ class WelcomeWindow(Adw.ApplicationWindow):
         self._setup_shortcuts()
         self.connect("close-request", self._on_close_request)
         self._navigate()
+        # Otherwise the first focusable widget, the selectable kernel version,
+        # takes focus and opens the window with its text selected.
+        self.set_focus(self.next_btn)
 
     # ------------------------------------------------------------------
     # UI Construction
