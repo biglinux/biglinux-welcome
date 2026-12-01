@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-welcome\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-10 05:22-0300\n"
+"POT-Creation-Date: 2026-12-01 05:10-0300\n"
 "PO-Revision-Date: 2026-10-03 09:00-0300\n"
 "Last-Translator: \n"
 "Language-Team: ko\n"
@@ -178,7 +178,7 @@ msgid "Cannot cancel during installation"
 msgstr "설치 중에는 취소할 수 없습니다."
 
 #: usr/share/biglinux/welcome/widgets.py:889
-#: usr/share/biglinux/welcome/window.py:492
+#: usr/share/biglinux/welcome/window.py:495
 msgid "The application is ready to use."
 msgstr "앱을 사용할 준비가 되었습니다."
 
@@ -243,48 +243,48 @@ msgstr "취소 중…"
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 799
 #: usr/share/biglinux/welcome/widgets.py:972
 #: usr/share/biglinux/welcome/apps_page.py:561
-#: usr/share/biglinux/welcome/install_backend.py:726
+#: usr/share/biglinux/welcome/install_backend.py:725
 msgid "Cancelling installation…"
 msgstr "설치 취소 중…"
 
-#: usr/share/biglinux/welcome/window.py:91
+#: usr/share/biglinux/welcome/window.py:94
 msgid "About BigLinux Welcome"
 msgstr "BigLinux Welcome 정보"
 
-#: usr/share/biglinux/welcome/window.py:93
-#: usr/share/biglinux/welcome/window.py:94
+#: usr/share/biglinux/welcome/window.py:96
+#: usr/share/biglinux/welcome/window.py:97
 msgid "Main Menu"
 msgstr "주 메뉴"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 155
-#: usr/share/biglinux/welcome/window.py:178
+#: usr/share/biglinux/welcome/window.py:181
 msgid "In search of the perfect system!"
 msgstr "완벽한 시스템을 찾고 있습니다!"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/main_testing.py, line: 763
-#: usr/share/biglinux/welcome/window.py:182
+#: usr/share/biglinux/welcome/window.py:185
 msgid "Welcome to your new system"
 msgstr "새 시스템에 오신 것을 환영합니다."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 316
-#: usr/share/biglinux/welcome/window.py:303
+#: usr/share/biglinux/welcome/window.py:306
 msgid "Changing default browser"
 msgstr "기본 브라우저 변경"
 
-#: usr/share/biglinux/welcome/window.py:391
+#: usr/share/biglinux/welcome/window.py:394
 msgid "Close"
 msgstr "닫기"
 
-#: usr/share/biglinux/welcome/window.py:394
+#: usr/share/biglinux/welcome/window.py:397
 msgid "Open Big Store"
 msgstr "Big Store 열기"
 
-#: usr/share/biglinux/welcome/window.py:406
+#: usr/share/biglinux/welcome/window.py:409
 #, python-format
 msgid "%s is not available"
 msgstr "%s을(를) 사용할 수 없습니다"
 
-#: usr/share/biglinux/welcome/window.py:408
+#: usr/share/biglinux/welcome/window.py:411
 #, python-format
 msgid ""
 "%s is not in the configured repositories, so it cannot be installed safely "
@@ -295,73 +295,73 @@ msgstr ""
 "키지의 출처를 보여 주는 Big Store에서 찾아볼 수 있습니다."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 399
-#: usr/share/biglinux/welcome/window.py:435
+#: usr/share/biglinux/welcome/window.py:438
 #, python-format
 msgid "Setting %s as default…"
 msgstr "%s를 기본값으로 설정하는 중…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 412
-#: usr/share/biglinux/welcome/window.py:448
+#: usr/share/biglinux/welcome/window.py:451
 #, python-format
 msgid "%s set as default"
 msgstr "%s가 기본값으로 설정되었습니다"
 
-#: usr/share/biglinux/welcome/window.py:485
+#: usr/share/biglinux/welcome/window.py:488
 msgid "Setting it as your default browser…"
 msgstr "기본 브라우저로 설정하는 중…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 663
-#: usr/share/biglinux/welcome/window.py:490
+#: usr/share/biglinux/welcome/window.py:493
 msgid "It has been set as your default browser."
 msgstr "기본 브라우저로 설정되었습니다."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/main.py, line: 57
-#: usr/share/biglinux/welcome/window.py:530
+#: usr/share/biglinux/welcome/window.py:533
 msgid "Show on startup"
 msgstr "시작 시 표시"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 574
-#: usr/share/biglinux/welcome/window.py:537
+#: usr/share/biglinux/welcome/window.py:540
 msgid "Welcome"
 msgstr "환영합니다"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 595
-#: usr/share/biglinux/welcome/window.py:551
 #: usr/share/biglinux/welcome/window.py:554
+#: usr/share/biglinux/welcome/window.py:557
 msgid "Previous page"
 msgstr "이전 페이지"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 607
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 633
-#: usr/share/biglinux/welcome/window.py:565
-#: usr/share/biglinux/welcome/window.py:567
-#: usr/share/biglinux/welcome/window.py:614
-#: usr/share/biglinux/welcome/window.py:616
+#: usr/share/biglinux/welcome/window.py:568
+#: usr/share/biglinux/welcome/window.py:570
+#: usr/share/biglinux/welcome/window.py:617
+#: usr/share/biglinux/welcome/window.py:619
 msgid "Next page"
 msgstr "다음 페이지"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/main_testing.py, line: 951
-#: usr/share/biglinux/welcome/window.py:602
 #: usr/share/biglinux/welcome/window.py:605
+#: usr/share/biglinux/welcome/window.py:608
 msgid "Get Started"
 msgstr "시작하기"
 
-#: usr/share/biglinux/welcome/window.py:667
+#: usr/share/biglinux/welcome/window.py:670
 msgid "An installation is in progress"
 msgstr "설치가 진행 중입니다"
 
-#: usr/share/biglinux/welcome/window.py:669
+#: usr/share/biglinux/welcome/window.py:672
 msgid ""
 "If you close the window now, the installation will continue in the "
 "background, but you will not see its result."
 msgstr ""
 "지금 창을 닫으면 설치는 백그라운드에서 계속되지만 결과를 확인할 수 없습니다."
 
-#: usr/share/biglinux/welcome/window.py:673
+#: usr/share/biglinux/welcome/window.py:676
 msgid "Keep Open"
 msgstr "열어 두기"
 
-#: usr/share/biglinux/welcome/window.py:674
+#: usr/share/biglinux/welcome/window.py:677
 msgid "Close Anyway"
 msgstr "그래도 닫기"
 
@@ -436,47 +436,51 @@ msgstr "빅리눅스 정보"
 msgid "BigLinux Settings"
 msgstr "빅리눅스 설정"
 
+#: usr/share/biglinux/welcome/translatable_strings.py:27
+msgid "BigSound"
+msgstr "BigSound"
+
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 16
-#: usr/share/biglinux/welcome/translatable_strings.py:27
+#: usr/share/biglinux/welcome/translatable_strings.py:28
 msgid "Brave"
 msgstr "Brave"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:28
+#: usr/share/biglinux/welcome/translatable_strings.py:29
 msgid "ChatAI"
 msgstr "ChatAI"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 16
-#: usr/share/biglinux/welcome/translatable_strings.py:29
+#: usr/share/biglinux/welcome/translatable_strings.py:30
 msgid "Choose Your Avatar"
 msgstr "아바타 선택"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 17
-#: usr/share/biglinux/welcome/translatable_strings.py:30
+#: usr/share/biglinux/welcome/translatable_strings.py:31
 msgid "Choose your default browser"
 msgstr "기본 브라우저 선택"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 19
-#: usr/share/biglinux/welcome/translatable_strings.py:31
+#: usr/share/biglinux/welcome/translatable_strings.py:32
 msgid "Chrome"
 msgstr "Chrome"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 20
-#: usr/share/biglinux/welcome/translatable_strings.py:32
+#: usr/share/biglinux/welcome/translatable_strings.py:33
 msgid "Chromium"
 msgstr "Chromium"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 19
-#: usr/share/biglinux/welcome/translatable_strings.py:33
+#: usr/share/biglinux/welcome/translatable_strings.py:34
 msgid "Control Center"
 msgstr "제어 센터"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:34
+#: usr/share/biglinux/welcome/translatable_strings.py:35
 msgid ""
 "Discover and install powerful applications created for BigLinux. Enhance "
 "gaming, remote access, multimedia, productivity, and accessibility with just "
@@ -487,83 +491,83 @@ msgstr ""
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 20
-#: usr/share/biglinux/welcome/translatable_strings.py:35
+#: usr/share/biglinux/welcome/translatable_strings.py:36
 msgid "Discover some features"
 msgstr "주요 기능 살펴보기"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 21
-#: usr/share/biglinux/welcome/translatable_strings.py:36
+#: usr/share/biglinux/welcome/translatable_strings.py:37
 msgid "Display Settings"
 msgstr "디스플레이 설정"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 22
-#: usr/share/biglinux/welcome/translatable_strings.py:37
+#: usr/share/biglinux/welcome/translatable_strings.py:38
 msgid "Donate"
 msgstr "기부하기"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 23
-#: usr/share/biglinux/welcome/translatable_strings.py:38
+#: usr/share/biglinux/welcome/translatable_strings.py:39
 msgid "Donation and Social Networks"
 msgstr "기부 및 소셜 네트워크"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 24
-#: usr/share/biglinux/welcome/translatable_strings.py:39
+#: usr/share/biglinux/welcome/translatable_strings.py:40
 msgid "Driver Installation and Hardware Information"
 msgstr "드라이버 설치 및 하드웨어 정보"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 29
-#: usr/share/biglinux/welcome/translatable_strings.py:40
+#: usr/share/biglinux/welcome/translatable_strings.py:41
 msgid "Edge"
 msgstr "Edge"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 30
-#: usr/share/biglinux/welcome/translatable_strings.py:41
+#: usr/share/biglinux/welcome/translatable_strings.py:42
 msgid "Falkon"
 msgstr "Falkon"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 35
-#: usr/share/biglinux/welcome/translatable_strings.py:42
+#: usr/share/biglinux/welcome/translatable_strings.py:43
 msgid "Family Safety"
 msgstr "가족 안전"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 26
-#: usr/share/biglinux/welcome/translatable_strings.py:43
+#: usr/share/biglinux/welcome/translatable_strings.py:44
 msgid "Firefox"
 msgstr "Firefox"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 27
-#: usr/share/biglinux/welcome/translatable_strings.py:44
+#: usr/share/biglinux/welcome/translatable_strings.py:45
 msgid "Forum"
 msgstr "포럼"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:45
+#: usr/share/biglinux/welcome/translatable_strings.py:46
 msgid "Hardware Management"
 msgstr "하드웨어 관리"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 29
-#: usr/share/biglinux/welcome/translatable_strings.py:46
+#: usr/share/biglinux/welcome/translatable_strings.py:47
 msgid "Initial Settings"
 msgstr "초기 설정"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 31
-#: usr/share/biglinux/welcome/translatable_strings.py:47
+#: usr/share/biglinux/welcome/translatable_strings.py:48
 msgid "KDE Connect"
 msgstr "KDE Connect"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 32
-#: usr/share/biglinux/welcome/translatable_strings.py:48
+#: usr/share/biglinux/welcome/translatable_strings.py:49
 msgid ""
 "KDE Connect is an application that facilitates wireless communication and "
 "data transfer between devices on local networks. Available on the Google "
@@ -575,11 +579,11 @@ msgstr ""
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 33
-#: usr/share/biglinux/welcome/translatable_strings.py:49
+#: usr/share/biglinux/welcome/translatable_strings.py:50
 msgid "Language Packs"
 msgstr "언어 팩"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:50
+#: usr/share/biglinux/welcome/translatable_strings.py:51
 msgid ""
 "Legal toolkit for Brazilian lawyers: digital certificates (A1/A3), PDF "
 "signing, WebSigner, and access to court systems."
@@ -589,17 +593,17 @@ msgstr ""
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 38
-#: usr/share/biglinux/welcome/translatable_strings.py:51
+#: usr/share/biglinux/welcome/translatable_strings.py:52
 msgid "Librewolf"
 msgstr "Librewolf"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:52
+#: usr/share/biglinux/welcome/translatable_strings.py:53
 msgid ""
 "Manage drivers, firmware, and kernels, and check information about your "
 "hardware."
 msgstr "드라이버, 펌웨어, 커널을 관리하고 하드웨어 정보를 확인하세요."
 
-#: usr/share/biglinux/welcome/translatable_strings.py:53
+#: usr/share/biglinux/welcome/translatable_strings.py:54
 msgid ""
 "Manage webcams, video sources, and multimedia features in one central "
 "interface."
@@ -607,15 +611,9 @@ msgstr "웹캠, 비디오 소스, 멀티미디어 기능을 하나의 인터페�
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 43
-#: usr/share/biglinux/welcome/translatable_strings.py:54
+#: usr/share/biglinux/welcome/translatable_strings.py:55
 msgid "Network Info"
 msgstr "네트워크 정보"
-
-# File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
-# line: 34
-#: usr/share/biglinux/welcome/translatable_strings.py:55
-msgid "Noise Reduction"
-msgstr "잡음 감소"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 35
@@ -669,37 +667,35 @@ msgstr ""
 "온라인에서 자녀를 보호하세요. 보호자가 관리하는 계정, 화면 사용 시간 및 콘텐"
 "츠 필터를 설정하세요."
 
+#: usr/share/biglinux/welcome/translatable_strings.py:64
+msgid "Restore Points"
+msgstr "복원 지점"
+
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 50
-#: usr/share/biglinux/welcome/translatable_strings.py:64
+#: usr/share/biglinux/welcome/translatable_strings.py:65
 msgid "Session and Themes"
 msgstr "세션 및 테마"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 40
-#: usr/share/biglinux/welcome/translatable_strings.py:65
+#: usr/share/biglinux/welcome/translatable_strings.py:66
 msgid "Set your default browser."
 msgstr "기본 브라우저를 설정하세요."
 
-#: usr/share/biglinux/welcome/translatable_strings.py:66
+#: usr/share/biglinux/welcome/translatable_strings.py:67
 msgid "Share and play games remotely with other devices and friends."
 msgstr "다른 기기 및 친구들과 원격으로 게임을 공유하고 플레이하세요."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 40
-#: usr/share/biglinux/welcome/translatable_strings.py:67
+#: usr/share/biglinux/welcome/translatable_strings.py:68
 msgid "Telegram"
 msgstr "Telegram"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:68
+#: usr/share/biglinux/welcome/translatable_strings.py:69
 msgid "Text Narrator"
 msgstr "텍스트 읽어주기"
-
-# File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
-# line: 54
-#: usr/share/biglinux/welcome/translatable_strings.py:69
-msgid "Time Shift"
-msgstr "Timeshift"
 
 #: usr/share/biglinux/welcome/translatable_strings.py:70
 msgid "Use movements captured by your webcam to control your computer."
@@ -773,7 +769,7 @@ msgid "Installing"
 msgstr "설치 중"
 
 #: usr/share/biglinux/welcome/apps_page.py:163
-#: usr/share/biglinux/welcome/install_backend.py:1181
+#: usr/share/biglinux/welcome/install_backend.py:1180
 msgid "Installed"
 msgstr "설치됨"
 
@@ -870,7 +866,7 @@ msgid "Plasma widget"
 msgstr "Plasma 위젯"
 
 #: usr/share/biglinux/welcome/apps_page.py:532
-#: usr/share/biglinux/welcome/install_backend.py:740
+#: usr/share/biglinux/welcome/install_backend.py:739
 msgid "Waiting for authentication…"
 msgstr "인증 대기 중…"
 
@@ -899,83 +895,83 @@ msgstr "%s을(를) 패널에 추가했습니다."
 msgid "You are offline. Connect to the internet to install applications."
 msgstr "오프라인 상태입니다. 앱을 설치하려면 인터넷에 연결하세요."
 
-#: usr/share/biglinux/welcome/install_backend.py:275
-#: usr/share/biglinux/welcome/install_backend.py:500
+#: usr/share/biglinux/welcome/install_backend.py:274
+#: usr/share/biglinux/welcome/install_backend.py:499
 msgid "This package is not allowed."
 msgstr "이 패키지는 허용되지 않습니다."
 
-#: usr/share/biglinux/welcome/install_backend.py:388
+#: usr/share/biglinux/welcome/install_backend.py:387
 msgid "Synchronizing databases…"
 msgstr "데이터베이스 동기화 중…"
 
-#: usr/share/biglinux/welcome/install_backend.py:389
+#: usr/share/biglinux/welcome/install_backend.py:388
 msgid "Resolving dependencies…"
 msgstr "의존성 해결 중…"
 
-#: usr/share/biglinux/welcome/install_backend.py:390
-#: usr/share/biglinux/welcome/install_backend.py:395
+#: usr/share/biglinux/welcome/install_backend.py:389
+#: usr/share/biglinux/welcome/install_backend.py:394
 msgid "Checking for conflicts…"
 msgstr "충돌 확인 중…"
 
-#: usr/share/biglinux/welcome/install_backend.py:391
-#: usr/share/biglinux/welcome/install_backend.py:1032
-#: usr/share/biglinux/welcome/install_backend.py:1116
+#: usr/share/biglinux/welcome/install_backend.py:390
+#: usr/share/biglinux/welcome/install_backend.py:1031
+#: usr/share/biglinux/welcome/install_backend.py:1115
 msgid "Downloading packages…"
 msgstr "패키지 다운로드 중…"
 
-#: usr/share/biglinux/welcome/install_backend.py:392
+#: usr/share/biglinux/welcome/install_backend.py:391
 msgid "Verifying signatures…"
 msgstr "서명 확인 중…"
 
-#: usr/share/biglinux/welcome/install_backend.py:393
-#: usr/share/biglinux/welcome/install_backend.py:1039
+#: usr/share/biglinux/welcome/install_backend.py:392
+#: usr/share/biglinux/welcome/install_backend.py:1038
 msgid "Verifying integrity…"
 msgstr "무결성 확인 중…"
 
-#: usr/share/biglinux/welcome/install_backend.py:394
+#: usr/share/biglinux/welcome/install_backend.py:393
 msgid "Loading packages…"
 msgstr "패키지 불러오는 중…"
 
-#: usr/share/biglinux/welcome/install_backend.py:396
+#: usr/share/biglinux/welcome/install_backend.py:395
 msgid "Checking disk space…"
 msgstr "디스크 공간 확인 중…"
 
-#: usr/share/biglinux/welcome/install_backend.py:397
+#: usr/share/biglinux/welcome/install_backend.py:396
 msgid "Applying changes…"
 msgstr "변경 사항 적용 중…"
 
-#: usr/share/biglinux/welcome/install_backend.py:398
-#: usr/share/biglinux/welcome/install_backend.py:1055
+#: usr/share/biglinux/welcome/install_backend.py:397
+#: usr/share/biglinux/welcome/install_backend.py:1054
 msgid "Installing…"
 msgstr "설치 중…"
 
-#: usr/share/biglinux/welcome/install_backend.py:399
+#: usr/share/biglinux/welcome/install_backend.py:398
 msgid "Upgrading…"
 msgstr "업그레이드 중…"
 
-#: usr/share/biglinux/welcome/install_backend.py:400
+#: usr/share/biglinux/welcome/install_backend.py:399
 msgid "Running post-install hooks…"
 msgstr "설치 후 작업 실행 중…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 763
-#: usr/share/biglinux/welcome/install_backend.py:431
+#: usr/share/biglinux/welcome/install_backend.py:430
 #, python-brace-format
 msgid "Downloading {name}…"
 msgstr "{name} 다운로드 중…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 775
-#: usr/share/biglinux/welcome/install_backend.py:438
+#: usr/share/biglinux/welcome/install_backend.py:437
 #, python-brace-format
 msgid "Downloading… {pct}% ({speed})"
 msgstr "다운로드 중… {pct}% ({speed})"
 
-#: usr/share/biglinux/welcome/install_backend.py:471
+#: usr/share/biglinux/welcome/install_backend.py:470
 msgid ""
 "Authentication failed. Administrator permission is required to install "
 "applications."
 msgstr "인증에 실패했습니다. 앱을 설치하려면 관리자 권한이 필요합니다."
 
-#: usr/share/biglinux/welcome/install_backend.py:474
+#: usr/share/biglinux/welcome/install_backend.py:473
 msgid ""
 "Another program is using the package manager. Wait for it to finish and try "
 "again."
@@ -983,18 +979,18 @@ msgstr ""
 "다른 프로그램이 패키지 관리자를 사용하고 있습니다. 작업이 끝날 때까지 기다린 "
 "후 다시 시도하세요."
 
-#: usr/share/biglinux/welcome/install_backend.py:477
+#: usr/share/biglinux/welcome/install_backend.py:476
 msgid "No internet connection. Connect to the internet and try again."
 msgstr "인터넷에 연결되어 있지 않습니다. 인터넷에 연결한 후 다시 시도하세요."
 
-#: usr/share/biglinux/welcome/install_backend.py:480
+#: usr/share/biglinux/welcome/install_backend.py:479
 msgid ""
 "Could not download the packages. Check your internet connection and try "
 "again."
 msgstr ""
 "패키지를 다운로드할 수 없습니다. 인터넷 연결을 확인한 후 다시 시도하세요."
 
-#: usr/share/biglinux/welcome/install_backend.py:483
+#: usr/share/biglinux/welcome/install_backend.py:482
 msgid ""
 "The package lists are out of date, so the mirrors no longer have the "
 "requested files. Update the system and try again."
@@ -1002,71 +998,71 @@ msgstr ""
 "패키지 목록이 오래되어 미러에 요청한 파일이 더 이상 없습니다. 시스템을 업데이"
 "트한 후 다시 시도하세요."
 
-#: usr/share/biglinux/welcome/install_backend.py:486
+#: usr/share/biglinux/welcome/install_backend.py:485
 msgid "There is not enough free disk space to install this application."
 msgstr "이 앱을 설치하는 데 필요한 디스크 여유 공간이 부족합니다."
 
-#: usr/share/biglinux/welcome/install_backend.py:488
+#: usr/share/biglinux/welcome/install_backend.py:487
 msgid "The package was not found in the configured repositories."
 msgstr "구성된 저장소에서 패키지를 찾을 수 없습니다."
 
-#: usr/share/biglinux/welcome/install_backend.py:489
+#: usr/share/biglinux/welcome/install_backend.py:488
 msgid "Some dependencies could not be resolved."
 msgstr "일부 의존성을 해결할 수 없습니다."
 
-#: usr/share/biglinux/welcome/install_backend.py:490
+#: usr/share/biglinux/welcome/install_backend.py:489
 msgid "The package conflicts with software already installed."
 msgstr "이 패키지는 이미 설치된 소프트웨어와 충돌합니다."
 
-#: usr/share/biglinux/welcome/install_backend.py:492
+#: usr/share/biglinux/welcome/install_backend.py:491
 msgid ""
 "A package signature could not be verified. The keyring may need to be "
 "updated."
 msgstr "패키지 서명을 확인할 수 없습니다. 키링을 업데이트해야 할 수 있습니다."
 
-#: usr/share/biglinux/welcome/install_backend.py:495
+#: usr/share/biglinux/welcome/install_backend.py:494
 msgid ""
 "The downloaded files did not pass the integrity check. Nothing was installed."
 msgstr ""
 "다운로드한 파일이 무결성 검사를 통과하지 못했습니다. 아무것도 설치되지 않았습"
 "니다."
 
-#: usr/share/biglinux/welcome/install_backend.py:498
+#: usr/share/biglinux/welcome/install_backend.py:497
 msgid ""
 "The installation finished, but the application could not be found on the "
 "system."
 msgstr "설치는 완료되었지만 시스템에서 앱을 찾을 수 없습니다."
 
-#: usr/share/biglinux/welcome/install_backend.py:502
+#: usr/share/biglinux/welcome/install_backend.py:501
 msgid "This application is not supported on the current desktop."
 msgstr "이 앱은 현재 데스크톱 환경을 지원하지 않습니다."
 
-#: usr/share/biglinux/welcome/install_backend.py:505
+#: usr/share/biglinux/welcome/install_backend.py:504
 msgid "The installation failed. See the details for more information."
 msgstr "설치에 실패했습니다. 자세한 내용은 세부정보를 확인하세요."
 
-#: usr/share/biglinux/welcome/install_backend.py:758
+#: usr/share/biglinux/welcome/install_backend.py:757
 msgid "The installer did not finish in time."
 msgstr "설치 프로그램이 제한 시간 내에 완료되지 않았습니다."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 522
-#: usr/share/biglinux/welcome/install_backend.py:792
+#: usr/share/biglinux/welcome/install_backend.py:791
 msgid "Still working…"
 msgstr "아직 작업 중입니다…"
 
-#: usr/share/biglinux/welcome/install_backend.py:807
+#: usr/share/biglinux/welcome/install_backend.py:806
 msgid "Preparing installation…"
 msgstr "설치 준비 중…"
 
-#: usr/share/biglinux/welcome/install_backend.py:1027
+#: usr/share/biglinux/welcome/install_backend.py:1026
 msgid "kpackagetool6 was not found."
 msgstr "kpackagetool6을 찾을 수 없습니다."
 
-#: usr/share/biglinux/welcome/install_backend.py:1082
+#: usr/share/biglinux/welcome/install_backend.py:1081
 msgid "Adding to the panel…"
 msgstr "패널에 추가하는 중…"
 
-#: usr/share/biglinux/welcome/install_backend.py:1118
+#: usr/share/biglinux/welcome/install_backend.py:1117
 #, python-brace-format
 msgid "Downloaded {size}"
 msgstr "다운로드됨: {size}"

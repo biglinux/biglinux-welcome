@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-welcome\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-10 05:22-0300\n"
+"POT-Creation-Date: 2026-12-01 05:10-0300\n"
 "PO-Revision-Date: 2026-10-03 09:00-0300\n"
 "Last-Translator: \n"
 "Language-Team: de\n"
@@ -219,7 +219,7 @@ msgid "Cannot cancel during installation"
 msgstr "Kann während der Installation nicht abgebrochen werden."
 
 #: usr/share/biglinux/welcome/widgets.py:889
-#: usr/share/biglinux/welcome/window.py:492
+#: usr/share/biglinux/welcome/window.py:495
 msgid "The application is ready to use."
 msgstr "Die Anwendung ist einsatzbereit."
 
@@ -284,48 +284,48 @@ msgstr "Vorgang wird abgebrochen…"
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 799
 #: usr/share/biglinux/welcome/widgets.py:972
 #: usr/share/biglinux/welcome/apps_page.py:561
-#: usr/share/biglinux/welcome/install_backend.py:726
+#: usr/share/biglinux/welcome/install_backend.py:725
 msgid "Cancelling installation…"
 msgstr "Installation wird abgebrochen…"
 
-#: usr/share/biglinux/welcome/window.py:91
+#: usr/share/biglinux/welcome/window.py:94
 msgid "About BigLinux Welcome"
 msgstr "Info zu BigLinux Welcome"
 
-#: usr/share/biglinux/welcome/window.py:93
-#: usr/share/biglinux/welcome/window.py:94
+#: usr/share/biglinux/welcome/window.py:96
+#: usr/share/biglinux/welcome/window.py:97
 msgid "Main Menu"
 msgstr "Hauptmenü"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 155
-#: usr/share/biglinux/welcome/window.py:178
+#: usr/share/biglinux/welcome/window.py:181
 msgid "In search of the perfect system!"
 msgstr "Auf der Suche nach dem perfekten System!"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/main_testing.py, line: 763
-#: usr/share/biglinux/welcome/window.py:182
+#: usr/share/biglinux/welcome/window.py:185
 msgid "Welcome to your new system"
 msgstr "Willkommen in Ihrem neuen System"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 316
-#: usr/share/biglinux/welcome/window.py:303
+#: usr/share/biglinux/welcome/window.py:306
 msgid "Changing default browser"
 msgstr "Standardbrowser wird geändert"
 
-#: usr/share/biglinux/welcome/window.py:391
+#: usr/share/biglinux/welcome/window.py:394
 msgid "Close"
 msgstr "Schließen"
 
-#: usr/share/biglinux/welcome/window.py:394
+#: usr/share/biglinux/welcome/window.py:397
 msgid "Open Big Store"
 msgstr "Big Store öffnen"
 
-#: usr/share/biglinux/welcome/window.py:406
+#: usr/share/biglinux/welcome/window.py:409
 #, python-format
 msgid "%s is not available"
 msgstr "%s ist nicht verfügbar"
 
-#: usr/share/biglinux/welcome/window.py:408
+#: usr/share/biglinux/welcome/window.py:411
 #, python-format
 msgid ""
 "%s is not in the configured repositories, so it cannot be installed safely "
@@ -337,23 +337,23 @@ msgstr ""
 "der die Herkunft jedes Pakets anzeigt."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 399
-#: usr/share/biglinux/welcome/window.py:435
+#: usr/share/biglinux/welcome/window.py:438
 #, python-format
 msgid "Setting %s as default…"
 msgstr "%s als Standard festlegen…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 412
-#: usr/share/biglinux/welcome/window.py:448
+#: usr/share/biglinux/welcome/window.py:451
 #, python-format
 msgid "%s set as default"
 msgstr "%s als Standard festgelegt"
 
-#: usr/share/biglinux/welcome/window.py:485
+#: usr/share/biglinux/welcome/window.py:488
 msgid "Setting it as your default browser…"
 msgstr "Wird als Standardbrowser festgelegt…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 663
-#: usr/share/biglinux/welcome/window.py:490
+#: usr/share/biglinux/welcome/window.py:493
 msgid "It has been set as your default browser."
 msgstr "Er wurde als Ihr Standardbrowser festgelegt."
 
@@ -362,41 +362,41 @@ msgstr "Er wurde als Ihr Standardbrowser festgelegt."
 # File: biglinux-welcome/usr/share/biglinux/welcome/main.py, line: 50
 #
 # File: biglinux-welcome/usr/share/biglinux/welcome/main.py, line: 57
-#: usr/share/biglinux/welcome/window.py:530
+#: usr/share/biglinux/welcome/window.py:533
 msgid "Show on startup"
 msgstr "Beim Start anzeigen"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 574
-#: usr/share/biglinux/welcome/window.py:537
+#: usr/share/biglinux/welcome/window.py:540
 msgid "Welcome"
 msgstr "Willkommen"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 595
-#: usr/share/biglinux/welcome/window.py:551
 #: usr/share/biglinux/welcome/window.py:554
+#: usr/share/biglinux/welcome/window.py:557
 msgid "Previous page"
 msgstr "Vorherige Seite"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 607
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 633
-#: usr/share/biglinux/welcome/window.py:565
-#: usr/share/biglinux/welcome/window.py:567
-#: usr/share/biglinux/welcome/window.py:614
-#: usr/share/biglinux/welcome/window.py:616
+#: usr/share/biglinux/welcome/window.py:568
+#: usr/share/biglinux/welcome/window.py:570
+#: usr/share/biglinux/welcome/window.py:617
+#: usr/share/biglinux/welcome/window.py:619
 msgid "Next page"
 msgstr "Nächste Seite"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/main_testing.py, line: 951
-#: usr/share/biglinux/welcome/window.py:602
 #: usr/share/biglinux/welcome/window.py:605
+#: usr/share/biglinux/welcome/window.py:608
 msgid "Get Started"
 msgstr "Loslegen"
 
-#: usr/share/biglinux/welcome/window.py:667
+#: usr/share/biglinux/welcome/window.py:670
 msgid "An installation is in progress"
 msgstr "Eine Installation läuft gerade"
 
-#: usr/share/biglinux/welcome/window.py:669
+#: usr/share/biglinux/welcome/window.py:672
 msgid ""
 "If you close the window now, the installation will continue in the "
 "background, but you will not see its result."
@@ -404,11 +404,11 @@ msgstr ""
 "Wenn Sie das Fenster jetzt schließen, wird die Installation im Hintergrund "
 "fortgesetzt, aber Sie sehen das Ergebnis nicht."
 
-#: usr/share/biglinux/welcome/window.py:673
+#: usr/share/biglinux/welcome/window.py:676
 msgid "Keep Open"
 msgstr "Geöffnet lassen"
 
-#: usr/share/biglinux/welcome/window.py:674
+#: usr/share/biglinux/welcome/window.py:677
 msgid "Close Anyway"
 msgstr "Trotzdem schließen"
 
@@ -485,47 +485,51 @@ msgstr "Informationen zu BigLinux"
 msgid "BigLinux Settings"
 msgstr "BigLinux-Einstellungen"
 
+#: usr/share/biglinux/welcome/translatable_strings.py:27
+msgid "BigSound"
+msgstr "BigSound"
+
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 16
-#: usr/share/biglinux/welcome/translatable_strings.py:27
+#: usr/share/biglinux/welcome/translatable_strings.py:28
 msgid "Brave"
 msgstr "Brave"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:28
+#: usr/share/biglinux/welcome/translatable_strings.py:29
 msgid "ChatAI"
 msgstr "ChatAI"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 16
-#: usr/share/biglinux/welcome/translatable_strings.py:29
+#: usr/share/biglinux/welcome/translatable_strings.py:30
 msgid "Choose Your Avatar"
 msgstr "Wählen Sie Ihren Avatar"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 17
-#: usr/share/biglinux/welcome/translatable_strings.py:30
+#: usr/share/biglinux/welcome/translatable_strings.py:31
 msgid "Choose your default browser"
 msgstr "Wählen Sie Ihren Standardbrowser aus"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 19
-#: usr/share/biglinux/welcome/translatable_strings.py:31
+#: usr/share/biglinux/welcome/translatable_strings.py:32
 msgid "Chrome"
 msgstr "Chrome"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 20
-#: usr/share/biglinux/welcome/translatable_strings.py:32
+#: usr/share/biglinux/welcome/translatable_strings.py:33
 msgid "Chromium"
 msgstr "Chromium"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 19
-#: usr/share/biglinux/welcome/translatable_strings.py:33
+#: usr/share/biglinux/welcome/translatable_strings.py:34
 msgid "Control Center"
 msgstr "Steuerzentrale"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:34
+#: usr/share/biglinux/welcome/translatable_strings.py:35
 msgid ""
 "Discover and install powerful applications created for BigLinux. Enhance "
 "gaming, remote access, multimedia, productivity, and accessibility with just "
@@ -537,83 +541,83 @@ msgstr ""
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 20
-#: usr/share/biglinux/welcome/translatable_strings.py:35
+#: usr/share/biglinux/welcome/translatable_strings.py:36
 msgid "Discover some features"
 msgstr "Entdecken Sie einige Funktionen"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 21
-#: usr/share/biglinux/welcome/translatable_strings.py:36
+#: usr/share/biglinux/welcome/translatable_strings.py:37
 msgid "Display Settings"
 msgstr "Anzeigeeinstellungen"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 22
-#: usr/share/biglinux/welcome/translatable_strings.py:37
+#: usr/share/biglinux/welcome/translatable_strings.py:38
 msgid "Donate"
 msgstr "Spenden"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 23
-#: usr/share/biglinux/welcome/translatable_strings.py:38
+#: usr/share/biglinux/welcome/translatable_strings.py:39
 msgid "Donation and Social Networks"
 msgstr "Spenden und soziale Netzwerke"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 24
-#: usr/share/biglinux/welcome/translatable_strings.py:39
+#: usr/share/biglinux/welcome/translatable_strings.py:40
 msgid "Driver Installation and Hardware Information"
 msgstr "Treiberinstallation und Hardwareinformationen"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 29
-#: usr/share/biglinux/welcome/translatable_strings.py:40
+#: usr/share/biglinux/welcome/translatable_strings.py:41
 msgid "Edge"
 msgstr "Edge"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 30
-#: usr/share/biglinux/welcome/translatable_strings.py:41
+#: usr/share/biglinux/welcome/translatable_strings.py:42
 msgid "Falkon"
 msgstr "Falkon"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 35
-#: usr/share/biglinux/welcome/translatable_strings.py:42
+#: usr/share/biglinux/welcome/translatable_strings.py:43
 msgid "Family Safety"
 msgstr "Familiensicherheit"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 26
-#: usr/share/biglinux/welcome/translatable_strings.py:43
+#: usr/share/biglinux/welcome/translatable_strings.py:44
 msgid "Firefox"
 msgstr "Firefox"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 27
-#: usr/share/biglinux/welcome/translatable_strings.py:44
+#: usr/share/biglinux/welcome/translatable_strings.py:45
 msgid "Forum"
 msgstr "Forum"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:45
+#: usr/share/biglinux/welcome/translatable_strings.py:46
 msgid "Hardware Management"
 msgstr "Hardwareverwaltung"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 29
-#: usr/share/biglinux/welcome/translatable_strings.py:46
+#: usr/share/biglinux/welcome/translatable_strings.py:47
 msgid "Initial Settings"
 msgstr "Grundeinstellungen"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 31
-#: usr/share/biglinux/welcome/translatable_strings.py:47
+#: usr/share/biglinux/welcome/translatable_strings.py:48
 msgid "KDE Connect"
 msgstr "KDE Connect"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 32
-#: usr/share/biglinux/welcome/translatable_strings.py:48
+#: usr/share/biglinux/welcome/translatable_strings.py:49
 msgid ""
 "KDE Connect is an application that facilitates wireless communication and "
 "data transfer between devices on local networks. Available on the Google "
@@ -625,11 +629,11 @@ msgstr ""
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 33
-#: usr/share/biglinux/welcome/translatable_strings.py:49
+#: usr/share/biglinux/welcome/translatable_strings.py:50
 msgid "Language Packs"
 msgstr "Sprachpakete"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:50
+#: usr/share/biglinux/welcome/translatable_strings.py:51
 msgid ""
 "Legal toolkit for Brazilian lawyers: digital certificates (A1/A3), PDF "
 "signing, WebSigner, and access to court systems."
@@ -639,11 +643,11 @@ msgstr ""
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 38
-#: usr/share/biglinux/welcome/translatable_strings.py:51
+#: usr/share/biglinux/welcome/translatable_strings.py:52
 msgid "Librewolf"
 msgstr "Librewolf"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:52
+#: usr/share/biglinux/welcome/translatable_strings.py:53
 msgid ""
 "Manage drivers, firmware, and kernels, and check information about your "
 "hardware."
@@ -651,7 +655,7 @@ msgstr ""
 "Verwalten Sie Treiber, Firmware und Kernel und sehen Sie Informationen zu "
 "Ihrer Hardware ein."
 
-#: usr/share/biglinux/welcome/translatable_strings.py:53
+#: usr/share/biglinux/welcome/translatable_strings.py:54
 msgid ""
 "Manage webcams, video sources, and multimedia features in one central "
 "interface."
@@ -661,15 +665,9 @@ msgstr ""
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 43
-#: usr/share/biglinux/welcome/translatable_strings.py:54
+#: usr/share/biglinux/welcome/translatable_strings.py:55
 msgid "Network Info"
 msgstr "Netzwerkinformationen"
-
-# File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
-# line: 34
-#: usr/share/biglinux/welcome/translatable_strings.py:55
-msgid "Noise Reduction"
-msgstr "Rauschunterdrückung"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 35
@@ -727,38 +725,36 @@ msgstr ""
 "Schützen Sie Ihre Kinder online. Richten Sie überwachte Konten, "
 "Bildschirmzeit und Inhaltsfilter ein."
 
+#: usr/share/biglinux/welcome/translatable_strings.py:64
+msgid "Restore Points"
+msgstr "Wiederherstellungspunkte"
+
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 50
-#: usr/share/biglinux/welcome/translatable_strings.py:64
+#: usr/share/biglinux/welcome/translatable_strings.py:65
 msgid "Session and Themes"
 msgstr "Sitzung und Designs"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 40
-#: usr/share/biglinux/welcome/translatable_strings.py:65
+#: usr/share/biglinux/welcome/translatable_strings.py:66
 msgid "Set your default browser."
 msgstr "Legen Sie Ihren Standardbrowser fest."
 
-#: usr/share/biglinux/welcome/translatable_strings.py:66
+#: usr/share/biglinux/welcome/translatable_strings.py:67
 msgid "Share and play games remotely with other devices and friends."
 msgstr ""
 "Teilen und spielen Sie Spiele aus der Ferne mit anderen Geräten und Freunden."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 40
-#: usr/share/biglinux/welcome/translatable_strings.py:67
+#: usr/share/biglinux/welcome/translatable_strings.py:68
 msgid "Telegram"
 msgstr "Telegram"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:68
+#: usr/share/biglinux/welcome/translatable_strings.py:69
 msgid "Text Narrator"
 msgstr "Textvorleser"
-
-# File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
-# line: 54
-#: usr/share/biglinux/welcome/translatable_strings.py:69
-msgid "Time Shift"
-msgstr "Timeshift"
 
 #: usr/share/biglinux/welcome/translatable_strings.py:70
 msgid "Use movements captured by your webcam to control your computer."
@@ -834,7 +830,7 @@ msgid "Installing"
 msgstr "Wird installiert"
 
 #: usr/share/biglinux/welcome/apps_page.py:163
-#: usr/share/biglinux/welcome/install_backend.py:1181
+#: usr/share/biglinux/welcome/install_backend.py:1180
 msgid "Installed"
 msgstr "Installiert"
 
@@ -931,7 +927,7 @@ msgid "Plasma widget"
 msgstr "Plasma-Miniprogramm"
 
 #: usr/share/biglinux/welcome/apps_page.py:532
-#: usr/share/biglinux/welcome/install_backend.py:740
+#: usr/share/biglinux/welcome/install_backend.py:739
 msgid "Waiting for authentication…"
 msgstr "Warten auf Authentifizierung…"
 
@@ -962,77 +958,77 @@ msgstr ""
 "Sie sind offline. Stellen Sie eine Verbindung zum Internet her, um "
 "Anwendungen zu installieren."
 
-#: usr/share/biglinux/welcome/install_backend.py:275
-#: usr/share/biglinux/welcome/install_backend.py:500
+#: usr/share/biglinux/welcome/install_backend.py:274
+#: usr/share/biglinux/welcome/install_backend.py:499
 msgid "This package is not allowed."
 msgstr "Dieses Paket ist nicht zulässig."
 
-#: usr/share/biglinux/welcome/install_backend.py:388
+#: usr/share/biglinux/welcome/install_backend.py:387
 msgid "Synchronizing databases…"
 msgstr "Datenbanken werden synchronisiert…"
 
-#: usr/share/biglinux/welcome/install_backend.py:389
+#: usr/share/biglinux/welcome/install_backend.py:388
 msgid "Resolving dependencies…"
 msgstr "Abhängigkeiten werden aufgelöst…"
 
-#: usr/share/biglinux/welcome/install_backend.py:390
-#: usr/share/biglinux/welcome/install_backend.py:395
+#: usr/share/biglinux/welcome/install_backend.py:389
+#: usr/share/biglinux/welcome/install_backend.py:394
 msgid "Checking for conflicts…"
 msgstr "Auf Konflikte wird geprüft…"
 
-#: usr/share/biglinux/welcome/install_backend.py:391
-#: usr/share/biglinux/welcome/install_backend.py:1032
-#: usr/share/biglinux/welcome/install_backend.py:1116
+#: usr/share/biglinux/welcome/install_backend.py:390
+#: usr/share/biglinux/welcome/install_backend.py:1031
+#: usr/share/biglinux/welcome/install_backend.py:1115
 msgid "Downloading packages…"
 msgstr "Pakete werden heruntergeladen…"
 
-#: usr/share/biglinux/welcome/install_backend.py:392
+#: usr/share/biglinux/welcome/install_backend.py:391
 msgid "Verifying signatures…"
 msgstr "Signaturen werden überprüft…"
 
-#: usr/share/biglinux/welcome/install_backend.py:393
-#: usr/share/biglinux/welcome/install_backend.py:1039
+#: usr/share/biglinux/welcome/install_backend.py:392
+#: usr/share/biglinux/welcome/install_backend.py:1038
 msgid "Verifying integrity…"
 msgstr "Integrität wird überprüft…"
 
-#: usr/share/biglinux/welcome/install_backend.py:394
+#: usr/share/biglinux/welcome/install_backend.py:393
 msgid "Loading packages…"
 msgstr "Pakete werden geladen…"
 
-#: usr/share/biglinux/welcome/install_backend.py:396
+#: usr/share/biglinux/welcome/install_backend.py:395
 msgid "Checking disk space…"
 msgstr "Speicherplatz wird geprüft…"
 
-#: usr/share/biglinux/welcome/install_backend.py:397
+#: usr/share/biglinux/welcome/install_backend.py:396
 msgid "Applying changes…"
 msgstr "Änderungen werden angewendet…"
 
-#: usr/share/biglinux/welcome/install_backend.py:398
-#: usr/share/biglinux/welcome/install_backend.py:1055
+#: usr/share/biglinux/welcome/install_backend.py:397
+#: usr/share/biglinux/welcome/install_backend.py:1054
 msgid "Installing…"
 msgstr "Wird installiert…"
 
-#: usr/share/biglinux/welcome/install_backend.py:399
+#: usr/share/biglinux/welcome/install_backend.py:398
 msgid "Upgrading…"
 msgstr "Wird aktualisiert…"
 
-#: usr/share/biglinux/welcome/install_backend.py:400
+#: usr/share/biglinux/welcome/install_backend.py:399
 msgid "Running post-install hooks…"
 msgstr "Aufgaben nach der Installation werden ausgeführt…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 763
-#: usr/share/biglinux/welcome/install_backend.py:431
+#: usr/share/biglinux/welcome/install_backend.py:430
 #, python-brace-format
 msgid "Downloading {name}…"
 msgstr "Herunterladen von {name}…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 775
-#: usr/share/biglinux/welcome/install_backend.py:438
+#: usr/share/biglinux/welcome/install_backend.py:437
 #, python-brace-format
 msgid "Downloading… {pct}% ({speed})"
 msgstr "Herunterladen… {pct}% ({speed})"
 
-#: usr/share/biglinux/welcome/install_backend.py:471
+#: usr/share/biglinux/welcome/install_backend.py:470
 msgid ""
 "Authentication failed. Administrator permission is required to install "
 "applications."
@@ -1040,7 +1036,7 @@ msgstr ""
 "Authentifizierung fehlgeschlagen. Zum Installieren von Anwendungen sind "
 "Administratorrechte erforderlich."
 
-#: usr/share/biglinux/welcome/install_backend.py:474
+#: usr/share/biglinux/welcome/install_backend.py:473
 msgid ""
 "Another program is using the package manager. Wait for it to finish and try "
 "again."
@@ -1048,13 +1044,13 @@ msgstr ""
 "Ein anderes Programm verwendet gerade die Paketverwaltung. Warten Sie, bis "
 "es fertig ist, und versuchen Sie es erneut."
 
-#: usr/share/biglinux/welcome/install_backend.py:477
+#: usr/share/biglinux/welcome/install_backend.py:476
 msgid "No internet connection. Connect to the internet and try again."
 msgstr ""
 "Keine Internetverbindung. Stellen Sie eine Verbindung zum Internet her und "
 "versuchen Sie es erneut."
 
-#: usr/share/biglinux/welcome/install_backend.py:480
+#: usr/share/biglinux/welcome/install_backend.py:479
 msgid ""
 "Could not download the packages. Check your internet connection and try "
 "again."
@@ -1062,7 +1058,7 @@ msgstr ""
 "Die Pakete konnten nicht heruntergeladen werden. Überprüfen Sie Ihre "
 "Internetverbindung und versuchen Sie es erneut."
 
-#: usr/share/biglinux/welcome/install_backend.py:483
+#: usr/share/biglinux/welcome/install_backend.py:482
 msgid ""
 "The package lists are out of date, so the mirrors no longer have the "
 "requested files. Update the system and try again."
@@ -1071,25 +1067,25 @@ msgstr ""
 "angeforderten Dateien nicht mehr bereit. Aktualisieren Sie das System und "
 "versuchen Sie es erneut."
 
-#: usr/share/biglinux/welcome/install_backend.py:486
+#: usr/share/biglinux/welcome/install_backend.py:485
 msgid "There is not enough free disk space to install this application."
 msgstr ""
 "Es ist nicht genügend freier Speicherplatz vorhanden, um diese Anwendung zu "
 "installieren."
 
-#: usr/share/biglinux/welcome/install_backend.py:488
+#: usr/share/biglinux/welcome/install_backend.py:487
 msgid "The package was not found in the configured repositories."
 msgstr "Das Paket wurde in den eingerichteten Paketquellen nicht gefunden."
 
-#: usr/share/biglinux/welcome/install_backend.py:489
+#: usr/share/biglinux/welcome/install_backend.py:488
 msgid "Some dependencies could not be resolved."
 msgstr "Einige Abhängigkeiten konnten nicht aufgelöst werden."
 
-#: usr/share/biglinux/welcome/install_backend.py:490
+#: usr/share/biglinux/welcome/install_backend.py:489
 msgid "The package conflicts with software already installed."
 msgstr "Das Paket steht im Konflikt mit bereits installierter Software."
 
-#: usr/share/biglinux/welcome/install_backend.py:492
+#: usr/share/biglinux/welcome/install_backend.py:491
 msgid ""
 "A package signature could not be verified. The keyring may need to be "
 "updated."
@@ -1097,14 +1093,14 @@ msgstr ""
 "Eine Paketsignatur konnte nicht überprüft werden. Möglicherweise muss der "
 "Schlüsselbund aktualisiert werden."
 
-#: usr/share/biglinux/welcome/install_backend.py:495
+#: usr/share/biglinux/welcome/install_backend.py:494
 msgid ""
 "The downloaded files did not pass the integrity check. Nothing was installed."
 msgstr ""
 "Die heruntergeladenen Dateien haben die Integritätsprüfung nicht bestanden. "
 "Es wurde nichts installiert."
 
-#: usr/share/biglinux/welcome/install_backend.py:498
+#: usr/share/biglinux/welcome/install_backend.py:497
 msgid ""
 "The installation finished, but the application could not be found on the "
 "system."
@@ -1112,39 +1108,39 @@ msgstr ""
 "Die Installation wurde abgeschlossen, aber die Anwendung wurde im System "
 "nicht gefunden."
 
-#: usr/share/biglinux/welcome/install_backend.py:502
+#: usr/share/biglinux/welcome/install_backend.py:501
 msgid "This application is not supported on the current desktop."
 msgstr ""
 "Diese Anwendung wird von der aktuellen Arbeitsumgebung nicht unterstützt."
 
-#: usr/share/biglinux/welcome/install_backend.py:505
+#: usr/share/biglinux/welcome/install_backend.py:504
 msgid "The installation failed. See the details for more information."
 msgstr ""
 "Die Installation ist fehlgeschlagen. Weitere Informationen finden Sie in den "
 "Details."
 
-#: usr/share/biglinux/welcome/install_backend.py:758
+#: usr/share/biglinux/welcome/install_backend.py:757
 msgid "The installer did not finish in time."
 msgstr "Das Installationsprogramm wurde nicht rechtzeitig beendet."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 522
-#: usr/share/biglinux/welcome/install_backend.py:792
+#: usr/share/biglinux/welcome/install_backend.py:791
 msgid "Still working…"
 msgstr "Vorgang läuft noch…"
 
-#: usr/share/biglinux/welcome/install_backend.py:807
+#: usr/share/biglinux/welcome/install_backend.py:806
 msgid "Preparing installation…"
 msgstr "Installation wird vorbereitet…"
 
-#: usr/share/biglinux/welcome/install_backend.py:1027
+#: usr/share/biglinux/welcome/install_backend.py:1026
 msgid "kpackagetool6 was not found."
 msgstr "kpackagetool6 wurde nicht gefunden."
 
-#: usr/share/biglinux/welcome/install_backend.py:1082
+#: usr/share/biglinux/welcome/install_backend.py:1081
 msgid "Adding to the panel…"
 msgstr "Wird zur Kontrollleiste hinzugefügt…"
 
-#: usr/share/biglinux/welcome/install_backend.py:1118
+#: usr/share/biglinux/welcome/install_backend.py:1117
 #, python-brace-format
 msgid "Downloaded {size}"
 msgstr "Heruntergeladen: {size}"

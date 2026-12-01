@@ -56,8 +56,8 @@ class TestHardwarePage(unittest.TestCase):
 
 class TestRetiredTools(unittest.TestCase):
     def test_retired_tools_have_no_card(self):
-        # BigSound replaced the noise reduction tool and big-recovery replaced
-        # Timeshift; neither is installed any more.
+        # BigLinux ships neither program: BigSound and big-recovery take
+        # their place.
         commands = " ".join(a.get("command", "") for a in all_actions())
         self.assertNotIn("biglinux-microphone", commands)
         self.assertNotIn("timeshift", commands)
