@@ -54,14 +54,13 @@ class TestHardwarePage(unittest.TestCase):
         self.assertNotIn("tts-config", commands)
 
 
-class TestNoiseReduction(unittest.TestCase):
-    def test_uses_current_executable(self):
-        discover = page("Discover some features")
-        entry = next(a for a in discover["actions"] if a["label"] == "Noise Reduction")
-        # big-microphone-noise-reduction no longer exists
-        self.assertEqual(entry["command"], "biglinux-microphone")
-        self.assertEqual(entry["package"], "biglinux-noise-reduction-pipewire")
-        self.assertTrue(install_backend.is_allowed_package(entry["package"]))
+class TestRetiredTools(unittest.TestCase):
+    def test_retired_tools_have_no_card(self):
+        # BigSound replaced the noise reduction tool and big-recovery replaced
+        # Timeshift; neither is installed any more.
+        commands = " ".join(a.get("command", "") for a in all_actions())
+        self.assertNotIn("biglinux-microphone", commands)
+        self.assertNotIn("timeshift", commands)
 
 
 class TestTextNarrator(unittest.TestCase):

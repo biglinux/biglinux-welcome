@@ -63,7 +63,6 @@ ALLOWED_PACKAGES = frozenset(
     {
         # Hardware and features
         "biglinux-driver-manager",
-        "biglinux-noise-reduction-pipewire",
         "tts-biglinux",
         # Applications to Install
         "big-advogados",

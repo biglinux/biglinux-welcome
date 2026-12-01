@@ -175,11 +175,10 @@
       type: "app"
       command: "big-webapps-gui"
 
-    - label: "Noise Reduction"
-      icon: "discover/biglinux-noise-reduction-pipewire.svg"
+    - label: "BigSound"
+      icon: "com.bigcommunity.BigSound"
       type: "app"
-      command: "biglinux-microphone"
-      package: "biglinux-noise-reduction-pipewire"
+      command: "bigsound-app"
 
     - label: "Text Narrator"
       icon: "discover/biglinux-tts.svg"
@@ -207,10 +206,10 @@
       type: "app"
       command: "ashyterm"
 
-    - label: "Time Shift"
-      icon: "discover/timeshift.svg"
+    - label: "Restore Points"
+      icon: "big-btrfs-snapshot"
       type: "app"
-      command: "timeshift-launcher"
+      command: "big-btrfs-snapshot-gtk"
 
 # Installable applications: "package" must be in the allowlist of
 # install_backend.py and scripts/package-install.sh

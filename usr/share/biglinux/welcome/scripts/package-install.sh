@@ -24,7 +24,6 @@ set -u
 
 readonly ALLOWED_PACKAGES=(
 	biglinux-driver-manager
-	biglinux-noise-reduction-pipewire
 	tts-biglinux
 	big-advogados
 	bigame-mode
