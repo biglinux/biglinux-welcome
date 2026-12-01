@@ -176,7 +176,7 @@
       command: "big-webapps-gui"
 
     - label: "BigSound"
-      icon: "com.bigcommunity.BigSound"
+      icon: "discover/bigsound.svg"
       type: "app"
       command: "bigsound-app"
 
@@ -207,7 +207,7 @@
       command: "ashyterm"
 
     - label: "Restore Points"
-      icon: "big-btrfs-snapshot"
+      icon: "discover/big-btrfs-snapshot.svg"
       type: "app"
       command: "big-btrfs-snapshot-gtk"
 
