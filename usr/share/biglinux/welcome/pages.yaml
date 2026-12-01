@@ -165,21 +165,20 @@
       type: "app"
       command: "bigcontrolcenter"
 
-    - label: "Big Store"
-      icon: "discover/big-store.svg"
+    - label: "Pamac"
+      icon: "discover/pamac.svg"
       type: "app"
-      command: "big-store"
+      command: "pamac-manager"
 
     - label: "WebApps"
       icon: "discover/big-webapps.svg"
       type: "app"
       command: "big-webapps-gui"
 
-    - label: "Noise Reduction"
-      icon: "discover/biglinux-noise-reduction-pipewire.svg"
+    - label: "BigSound"
+      icon: "discover/bigsound.svg"
       type: "app"
-      command: "biglinux-microphone"
-      package: "biglinux-noise-reduction-pipewire"
+      command: "bigsound-app"
 
     - label: "Text Narrator"
       icon: "discover/biglinux-tts.svg"
@@ -207,10 +206,10 @@
       type: "app"
       command: "ashyterm"
 
-    - label: "Time Shift"
-      icon: "discover/timeshift.svg"
+    - label: "Restore Points"
+      icon: "discover/big-btrfs-snapshot.svg"
       type: "app"
-      command: "timeshift-launcher"
+      command: "big-btrfs-snapshot-gtk"
 
 # Installable applications: "package" must be in the allowlist of
 # install_backend.py and scripts/package-install.sh

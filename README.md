@@ -107,7 +107,7 @@ All dependencies are in the official Arch Linux repositories — no extra reposi
 | `kpackage` *(optional)* | `kpackagetool6`, to install the ChatAI widget |
 | `git` *(build only)* | Fetching the sources |
 
-The BigLinux tools opened by the cards (Big Store, Control Center, Hardware Management, …) are **not** dependencies: when one is missing the card explains it, and offers to install it if it is available in the configured repositories.
+The BigLinux tools opened by the cards (Pamac, Control Center, Hardware Management, …) are **not** dependencies: when one is missing the card explains it, and offers to install it if it is available in the configured repositories.
 
 ## Installation
 
@@ -162,7 +162,7 @@ Security rules:
 - No `pacman -Sy` (partial upgrades). If the mirrors no longer have the files because the package lists are outdated, the user can choose **Update and Install** (`pacman -Syu --needed package`) after a separate confirmation.
 - Package names and repositories are validated and allowlisted in **both** `install_backend.py` and the privileged helper (a test keeps the lists identical). No shell is involved in building commands.
 - One pacman transaction at a time; closing the window during an installation asks for confirmation, and pacman keeps running safely if the window is closed anyway.
-- No `curl | sh`, no repositories added, no AUR builds as root. Browsers that only exist in the AUR (Chrome, Opera, Edge) are shown as unavailable and the user is pointed to Big Store.
+- No `curl | sh`, no repositories added, no AUR builds as root. Browsers that only exist in the AUR (Chrome, Opera, Edge) are shown as unavailable and the user is pointed to Pamac.
 - **ChatAI** is a Plasma widget without a package: it is downloaded over HTTPS from a pinned commit of [biglinux/ChatAI-Plasmoid](https://github.com/biglinux/ChatAI-Plasmoid) (kept in sync with [CommunityBigLinux/ChatAI-Plasmoid](https://github.com/CommunityBigLinux/ChatAI-Plasmoid)), checked against a SHA-256 of all its files, validated, installed for the current user with `kpackagetool6` — no administrator password — and added to the panels, as BigLinux Settings does.
 
 ### Applications offered

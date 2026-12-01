@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-welcome\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-10 05:22-0300\n"
+"POT-Creation-Date: 2026-12-01 06:50-0300\n"
 "PO-Revision-Date: 2026-10-03 09:00-0300\n"
 "Last-Translator: \n"
 "Language-Team: el\n"
@@ -218,7 +218,7 @@ msgid "Cannot cancel during installation"
 msgstr "Δεν μπορείτε να ακυρώσετε κατά τη διάρκεια της εγκατάστασης."
 
 #: usr/share/biglinux/welcome/widgets.py:889
-#: usr/share/biglinux/welcome/window.py:492
+#: usr/share/biglinux/welcome/window.py:495
 msgid "The application is ready to use."
 msgstr "Η εφαρμογή είναι έτοιμη για χρήση."
 
@@ -283,115 +283,115 @@ msgstr "Ακύρωση…"
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 799
 #: usr/share/biglinux/welcome/widgets.py:972
 #: usr/share/biglinux/welcome/apps_page.py:561
-#: usr/share/biglinux/welcome/install_backend.py:726
+#: usr/share/biglinux/welcome/install_backend.py:725
 msgid "Cancelling installation…"
 msgstr "Ακύρωση εγκατάστασης…"
 
-#: usr/share/biglinux/welcome/window.py:91
+#: usr/share/biglinux/welcome/window.py:94
 msgid "About BigLinux Welcome"
 msgstr "Σχετικά με το BigLinux Welcome"
 
-#: usr/share/biglinux/welcome/window.py:93
-#: usr/share/biglinux/welcome/window.py:94
+#: usr/share/biglinux/welcome/window.py:96
+#: usr/share/biglinux/welcome/window.py:97
 msgid "Main Menu"
 msgstr "Κύριο μενού"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 155
-#: usr/share/biglinux/welcome/window.py:178
+#: usr/share/biglinux/welcome/window.py:181
 msgid "In search of the perfect system!"
 msgstr "Σε αναζήτηση του τέλειου συστήματος!"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/main_testing.py, line: 763
-#: usr/share/biglinux/welcome/window.py:182
+#: usr/share/biglinux/welcome/window.py:185
 msgid "Welcome to your new system"
 msgstr "Καλώς ήρθατε στο νέο σας σύστημα"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 316
-#: usr/share/biglinux/welcome/window.py:303
+#: usr/share/biglinux/welcome/window.py:306
 msgid "Changing default browser"
 msgstr "Αλλαγή προεπιλεγμένου προγράμματος περιήγησης"
 
-#: usr/share/biglinux/welcome/window.py:391
+#: usr/share/biglinux/welcome/window.py:394
 msgid "Close"
 msgstr "Κλείσιμο"
 
-#: usr/share/biglinux/welcome/window.py:394
-msgid "Open Big Store"
-msgstr "Άνοιγμα Big Store"
+#: usr/share/biglinux/welcome/window.py:397
+msgid "Open Pamac"
+msgstr "Άνοιγμα Pamac"
 
-#: usr/share/biglinux/welcome/window.py:406
+#: usr/share/biglinux/welcome/window.py:409
 #, python-format
 msgid "%s is not available"
 msgstr "Το %s δεν είναι διαθέσιμο"
 
-#: usr/share/biglinux/welcome/window.py:408
+#: usr/share/biglinux/welcome/window.py:411
 #, python-format
 msgid ""
 "%s is not in the configured repositories, so it cannot be installed safely "
-"from here. You can look for it in Big Store, which shows where each package "
+"from here. You can look for it in Pamac, which shows where each package "
 "comes from."
 msgstr ""
 "Το %s δεν βρίσκεται στα ρυθμισμένα αποθετήρια, επομένως δεν μπορεί να "
-"εγκατασταθεί με ασφάλεια από εδώ. Μπορείτε να το αναζητήσετε στο Big Store, "
-"το οποίο δείχνει από πού προέρχεται κάθε πακέτο."
+"εγκατασταθεί με ασφάλεια από εδώ. Μπορείτε να το αναζητήσετε στο Pamac, το "
+"οποίο δείχνει από πού προέρχεται κάθε πακέτο."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 399
-#: usr/share/biglinux/welcome/window.py:435
+#: usr/share/biglinux/welcome/window.py:438
 #, python-format
 msgid "Setting %s as default…"
 msgstr "Ορισμός του %s ως προεπιλογή…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 412
-#: usr/share/biglinux/welcome/window.py:448
+#: usr/share/biglinux/welcome/window.py:451
 #, python-format
 msgid "%s set as default"
 msgstr "%s ορίστηκε ως προεπιλογή"
 
-#: usr/share/biglinux/welcome/window.py:485
+#: usr/share/biglinux/welcome/window.py:488
 msgid "Setting it as your default browser…"
 msgstr "Ορισμός ως προεπιλεγμένου περιηγητή…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 663
-#: usr/share/biglinux/welcome/window.py:490
+#: usr/share/biglinux/welcome/window.py:493
 msgid "It has been set as your default browser."
 msgstr "Έχει οριστεί ως προεπιλεγμένος περιηγητής σας."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/main.py, line: 57
-#: usr/share/biglinux/welcome/window.py:530
+#: usr/share/biglinux/welcome/window.py:533
 msgid "Show on startup"
 msgstr "Εμφάνιση κατά την εκκίνηση"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 574
-#: usr/share/biglinux/welcome/window.py:537
+#: usr/share/biglinux/welcome/window.py:540
 msgid "Welcome"
 msgstr "Καλώς ήρθατε"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 595
-#: usr/share/biglinux/welcome/window.py:551
 #: usr/share/biglinux/welcome/window.py:554
+#: usr/share/biglinux/welcome/window.py:557
 msgid "Previous page"
 msgstr "Προηγούμενη σελίδα"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 607
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 633
-#: usr/share/biglinux/welcome/window.py:565
-#: usr/share/biglinux/welcome/window.py:567
-#: usr/share/biglinux/welcome/window.py:614
-#: usr/share/biglinux/welcome/window.py:616
+#: usr/share/biglinux/welcome/window.py:568
+#: usr/share/biglinux/welcome/window.py:570
+#: usr/share/biglinux/welcome/window.py:617
+#: usr/share/biglinux/welcome/window.py:619
 msgid "Next page"
 msgstr "Επόμενη σελίδα"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/main_testing.py, line: 951
-#: usr/share/biglinux/welcome/window.py:602
 #: usr/share/biglinux/welcome/window.py:605
+#: usr/share/biglinux/welcome/window.py:608
 msgid "Get Started"
 msgstr "Ξεκινήστε"
 
-#: usr/share/biglinux/welcome/window.py:667
+#: usr/share/biglinux/welcome/window.py:670
 msgid "An installation is in progress"
 msgstr "Μια εγκατάσταση βρίσκεται σε εξέλιξη"
 
-#: usr/share/biglinux/welcome/window.py:669
+#: usr/share/biglinux/welcome/window.py:672
 msgid ""
 "If you close the window now, the installation will continue in the "
 "background, but you will not see its result."
@@ -399,11 +399,11 @@ msgstr ""
 "Αν κλείσετε το παράθυρο τώρα, η εγκατάσταση θα συνεχιστεί στο παρασκήνιο, "
 "αλλά δεν θα δείτε το αποτέλεσμά της."
 
-#: usr/share/biglinux/welcome/window.py:673
+#: usr/share/biglinux/welcome/window.py:676
 msgid "Keep Open"
 msgstr "Να παραμείνει ανοιχτό"
 
-#: usr/share/biglinux/welcome/window.py:674
+#: usr/share/biglinux/welcome/window.py:677
 msgid "Close Anyway"
 msgstr "Κλείσιμο ούτως ή άλλως"
 
@@ -454,31 +454,29 @@ msgstr "Big Game Mode"
 msgid "Big Remote Play"
 msgstr "Big Remote Play"
 
-# File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
-# line: 14
 #: usr/share/biglinux/welcome/translatable_strings.py:22
-msgid "Big Store"
-msgstr "Big Store"
-
-#: usr/share/biglinux/welcome/translatable_strings.py:23
 msgid "BigCam"
 msgstr "BigCam"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:24
+#: usr/share/biglinux/welcome/translatable_strings.py:23
 msgid "BigLinux Body Tracker"
 msgstr "BigLinux Body Tracker"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 15
-#: usr/share/biglinux/welcome/translatable_strings.py:25
+#: usr/share/biglinux/welcome/translatable_strings.py:24
 msgid "BigLinux Info"
 msgstr "Πληροφορίες για το BigLinux"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 16
-#: usr/share/biglinux/welcome/translatable_strings.py:26
+#: usr/share/biglinux/welcome/translatable_strings.py:25
 msgid "BigLinux Settings"
 msgstr "Ρυθμίσεις BigLinux"
+
+#: usr/share/biglinux/welcome/translatable_strings.py:26
+msgid "BigSound"
+msgstr "BigSound"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 16
@@ -661,30 +659,24 @@ msgid "Network Info"
 msgstr "Πληροφορίες δικτύου"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
-# line: 34
-#: usr/share/biglinux/welcome/translatable_strings.py:55
-msgid "Noise Reduction"
-msgstr "Μείωση θορύβου"
-
-# File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 35
-#: usr/share/biglinux/welcome/translatable_strings.py:56
+#: usr/share/biglinux/welcome/translatable_strings.py:55
 msgid "OCR to PDF"
 msgstr "OCR σε PDF"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 48
-#: usr/share/biglinux/welcome/translatable_strings.py:57
+#: usr/share/biglinux/welcome/translatable_strings.py:56
 msgid "Open Parental Controls"
 msgstr "Άνοιγμα γονικού ελέγχου"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 41
-#: usr/share/biglinux/welcome/translatable_strings.py:58
+#: usr/share/biglinux/welcome/translatable_strings.py:57
 msgid "Opera"
 msgstr "Opera"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:59
+#: usr/share/biglinux/welcome/translatable_strings.py:58
 msgid ""
 "Optimize your games with performance profiles, graphics features, "
 "monitoring, and advanced settings."
@@ -694,9 +686,15 @@ msgstr ""
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 36
-#: usr/share/biglinux/welcome/translatable_strings.py:60
+#: usr/share/biglinux/welcome/translatable_strings.py:59
 msgid "Our platform is collaborative, join this evolution."
 msgstr "Η πλατφόρμα μας βασίζεται στη συνεργασία. Συμβάλετε στην εξέλιξή της."
+
+# File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
+# line: 14
+#: usr/share/biglinux/welcome/translatable_strings.py:60
+msgid "Pamac"
+msgstr "Pamac"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 37
@@ -720,38 +718,36 @@ msgstr ""
 "Προστατέψτε τα παιδιά σας στο διαδίκτυο. Ρυθμίστε εποπτευόμενους "
 "λογαριασμούς, χρόνο οθόνης και φίλτρα περιεχομένου."
 
+#: usr/share/biglinux/welcome/translatable_strings.py:64
+msgid "Restore Points"
+msgstr "Σημεία επαναφοράς"
+
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 50
-#: usr/share/biglinux/welcome/translatable_strings.py:64
+#: usr/share/biglinux/welcome/translatable_strings.py:65
 msgid "Session and Themes"
 msgstr "Συνεδρία και θέματα"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 40
-#: usr/share/biglinux/welcome/translatable_strings.py:65
+#: usr/share/biglinux/welcome/translatable_strings.py:66
 msgid "Set your default browser."
 msgstr "Ορίστε τον προεπιλεγμένο σας περιηγητή."
 
-#: usr/share/biglinux/welcome/translatable_strings.py:66
+#: usr/share/biglinux/welcome/translatable_strings.py:67
 msgid "Share and play games remotely with other devices and friends."
 msgstr ""
 "Μοιραστείτε και παίξτε παιχνίδια απομακρυσμένα με άλλες συσκευές και φίλους."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 40
-#: usr/share/biglinux/welcome/translatable_strings.py:67
+#: usr/share/biglinux/welcome/translatable_strings.py:68
 msgid "Telegram"
 msgstr "Telegram"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:68
+#: usr/share/biglinux/welcome/translatable_strings.py:69
 msgid "Text Narrator"
 msgstr "Αφηγητής κειμένου"
-
-# File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
-# line: 54
-#: usr/share/biglinux/welcome/translatable_strings.py:69
-msgid "Time Shift"
-msgstr "Timeshift"
 
 #: usr/share/biglinux/welcome/translatable_strings.py:70
 msgid "Use movements captured by your webcam to control your computer."
@@ -828,7 +824,7 @@ msgid "Installing"
 msgstr "Εγκατάσταση"
 
 #: usr/share/biglinux/welcome/apps_page.py:163
-#: usr/share/biglinux/welcome/install_backend.py:1181
+#: usr/share/biglinux/welcome/install_backend.py:1180
 msgid "Installed"
 msgstr "Εγκατεστημένο"
 
@@ -925,7 +921,7 @@ msgid "Plasma widget"
 msgstr "Γραφικό συστατικό Plasma"
 
 #: usr/share/biglinux/welcome/apps_page.py:532
-#: usr/share/biglinux/welcome/install_backend.py:740
+#: usr/share/biglinux/welcome/install_backend.py:739
 msgid "Waiting for authentication…"
 msgstr "Αναμονή για έλεγχο ταυτότητας…"
 
@@ -956,77 +952,77 @@ msgstr ""
 "Είστε εκτός σύνδεσης. Συνδεθείτε στο διαδίκτυο για να εγκαταστήσετε "
 "εφαρμογές."
 
-#: usr/share/biglinux/welcome/install_backend.py:275
-#: usr/share/biglinux/welcome/install_backend.py:500
+#: usr/share/biglinux/welcome/install_backend.py:274
+#: usr/share/biglinux/welcome/install_backend.py:499
 msgid "This package is not allowed."
 msgstr "Αυτό το πακέτο δεν επιτρέπεται."
 
-#: usr/share/biglinux/welcome/install_backend.py:388
+#: usr/share/biglinux/welcome/install_backend.py:387
 msgid "Synchronizing databases…"
 msgstr "Συγχρονισμός βάσεων δεδομένων…"
 
-#: usr/share/biglinux/welcome/install_backend.py:389
+#: usr/share/biglinux/welcome/install_backend.py:388
 msgid "Resolving dependencies…"
 msgstr "Επίλυση εξαρτήσεων…"
 
-#: usr/share/biglinux/welcome/install_backend.py:390
-#: usr/share/biglinux/welcome/install_backend.py:395
+#: usr/share/biglinux/welcome/install_backend.py:389
+#: usr/share/biglinux/welcome/install_backend.py:394
 msgid "Checking for conflicts…"
 msgstr "Έλεγχος για διενέξεις…"
 
-#: usr/share/biglinux/welcome/install_backend.py:391
-#: usr/share/biglinux/welcome/install_backend.py:1032
-#: usr/share/biglinux/welcome/install_backend.py:1116
+#: usr/share/biglinux/welcome/install_backend.py:390
+#: usr/share/biglinux/welcome/install_backend.py:1031
+#: usr/share/biglinux/welcome/install_backend.py:1115
 msgid "Downloading packages…"
 msgstr "Λήψη πακέτων…"
 
-#: usr/share/biglinux/welcome/install_backend.py:392
+#: usr/share/biglinux/welcome/install_backend.py:391
 msgid "Verifying signatures…"
 msgstr "Επαλήθευση υπογραφών…"
 
-#: usr/share/biglinux/welcome/install_backend.py:393
-#: usr/share/biglinux/welcome/install_backend.py:1039
+#: usr/share/biglinux/welcome/install_backend.py:392
+#: usr/share/biglinux/welcome/install_backend.py:1038
 msgid "Verifying integrity…"
 msgstr "Επαλήθευση ακεραιότητας…"
 
-#: usr/share/biglinux/welcome/install_backend.py:394
+#: usr/share/biglinux/welcome/install_backend.py:393
 msgid "Loading packages…"
 msgstr "Φόρτωση πακέτων…"
 
-#: usr/share/biglinux/welcome/install_backend.py:396
+#: usr/share/biglinux/welcome/install_backend.py:395
 msgid "Checking disk space…"
 msgstr "Έλεγχος χώρου στον δίσκο…"
 
-#: usr/share/biglinux/welcome/install_backend.py:397
+#: usr/share/biglinux/welcome/install_backend.py:396
 msgid "Applying changes…"
 msgstr "Εφαρμογή αλλαγών…"
 
-#: usr/share/biglinux/welcome/install_backend.py:398
-#: usr/share/biglinux/welcome/install_backend.py:1055
+#: usr/share/biglinux/welcome/install_backend.py:397
+#: usr/share/biglinux/welcome/install_backend.py:1054
 msgid "Installing…"
 msgstr "Εγκατάσταση…"
 
-#: usr/share/biglinux/welcome/install_backend.py:399
+#: usr/share/biglinux/welcome/install_backend.py:398
 msgid "Upgrading…"
 msgstr "Αναβάθμιση…"
 
-#: usr/share/biglinux/welcome/install_backend.py:400
+#: usr/share/biglinux/welcome/install_backend.py:399
 msgid "Running post-install hooks…"
 msgstr "Εκτέλεση εργασιών μετά την εγκατάσταση…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 763
-#: usr/share/biglinux/welcome/install_backend.py:431
+#: usr/share/biglinux/welcome/install_backend.py:430
 #, python-brace-format
 msgid "Downloading {name}…"
 msgstr "Λήψη {name}…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 775
-#: usr/share/biglinux/welcome/install_backend.py:438
+#: usr/share/biglinux/welcome/install_backend.py:437
 #, python-brace-format
 msgid "Downloading… {pct}% ({speed})"
 msgstr "Λήψη… {pct}% ({speed})"
 
-#: usr/share/biglinux/welcome/install_backend.py:471
+#: usr/share/biglinux/welcome/install_backend.py:470
 msgid ""
 "Authentication failed. Administrator permission is required to install "
 "applications."
@@ -1034,7 +1030,7 @@ msgstr ""
 "Ο έλεγχος ταυτότητας απέτυχε. Απαιτείται άδεια διαχειριστή για την "
 "εγκατάσταση εφαρμογών."
 
-#: usr/share/biglinux/welcome/install_backend.py:474
+#: usr/share/biglinux/welcome/install_backend.py:473
 msgid ""
 "Another program is using the package manager. Wait for it to finish and try "
 "again."
@@ -1042,13 +1038,13 @@ msgstr ""
 "Ένα άλλο πρόγραμμα χρησιμοποιεί τη διαχείριση πακέτων. Περιμένετε να "
 "ολοκληρωθεί και δοκιμάστε ξανά."
 
-#: usr/share/biglinux/welcome/install_backend.py:477
+#: usr/share/biglinux/welcome/install_backend.py:476
 msgid "No internet connection. Connect to the internet and try again."
 msgstr ""
 "Δεν υπάρχει σύνδεση στο διαδίκτυο. Συνδεθείτε στο διαδίκτυο και δοκιμάστε "
 "ξανά."
 
-#: usr/share/biglinux/welcome/install_backend.py:480
+#: usr/share/biglinux/welcome/install_backend.py:479
 msgid ""
 "Could not download the packages. Check your internet connection and try "
 "again."
@@ -1056,7 +1052,7 @@ msgstr ""
 "Δεν ήταν δυνατή η λήψη των πακέτων. Ελέγξτε τη σύνδεσή σας στο διαδίκτυο και "
 "δοκιμάστε ξανά."
 
-#: usr/share/biglinux/welcome/install_backend.py:483
+#: usr/share/biglinux/welcome/install_backend.py:482
 msgid ""
 "The package lists are out of date, so the mirrors no longer have the "
 "requested files. Update the system and try again."
@@ -1064,25 +1060,25 @@ msgstr ""
 "Οι λίστες πακέτων δεν είναι ενημερωμένες, οπότε οι καθρέφτες δεν διαθέτουν "
 "πλέον τα ζητούμενα αρχεία. Ενημερώστε το σύστημα και δοκιμάστε ξανά."
 
-#: usr/share/biglinux/welcome/install_backend.py:486
+#: usr/share/biglinux/welcome/install_backend.py:485
 msgid "There is not enough free disk space to install this application."
 msgstr ""
 "Δεν υπάρχει αρκετός ελεύθερος χώρος στον δίσκο για την εγκατάσταση αυτής της "
 "εφαρμογής."
 
-#: usr/share/biglinux/welcome/install_backend.py:488
+#: usr/share/biglinux/welcome/install_backend.py:487
 msgid "The package was not found in the configured repositories."
 msgstr "Το πακέτο δεν βρέθηκε στα ρυθμισμένα αποθετήρια."
 
-#: usr/share/biglinux/welcome/install_backend.py:489
+#: usr/share/biglinux/welcome/install_backend.py:488
 msgid "Some dependencies could not be resolved."
 msgstr "Δεν ήταν δυνατή η επίλυση ορισμένων εξαρτήσεων."
 
-#: usr/share/biglinux/welcome/install_backend.py:490
+#: usr/share/biglinux/welcome/install_backend.py:489
 msgid "The package conflicts with software already installed."
 msgstr "Το πακέτο έρχεται σε διένεξη με λογισμικό που είναι ήδη εγκατεστημένο."
 
-#: usr/share/biglinux/welcome/install_backend.py:492
+#: usr/share/biglinux/welcome/install_backend.py:491
 msgid ""
 "A package signature could not be verified. The keyring may need to be "
 "updated."
@@ -1090,51 +1086,51 @@ msgstr ""
 "Δεν ήταν δυνατή η επαλήθευση της υπογραφής ενός πακέτου. Ίσως χρειάζεται "
 "ενημέρωση της κλειδοθήκης."
 
-#: usr/share/biglinux/welcome/install_backend.py:495
+#: usr/share/biglinux/welcome/install_backend.py:494
 msgid ""
 "The downloaded files did not pass the integrity check. Nothing was installed."
 msgstr ""
 "Τα αρχεία που λήφθηκαν δεν πέρασαν τον έλεγχο ακεραιότητας. Δεν "
 "εγκαταστάθηκε τίποτα."
 
-#: usr/share/biglinux/welcome/install_backend.py:498
+#: usr/share/biglinux/welcome/install_backend.py:497
 msgid ""
 "The installation finished, but the application could not be found on the "
 "system."
 msgstr "Η εγκατάσταση ολοκληρώθηκε, αλλά η εφαρμογή δεν βρέθηκε στο σύστημα."
 
-#: usr/share/biglinux/welcome/install_backend.py:502
+#: usr/share/biglinux/welcome/install_backend.py:501
 msgid "This application is not supported on the current desktop."
 msgstr ""
 "Αυτή η εφαρμογή δεν υποστηρίζεται στο τρέχον περιβάλλον επιφάνειας εργασίας."
 
-#: usr/share/biglinux/welcome/install_backend.py:505
+#: usr/share/biglinux/welcome/install_backend.py:504
 msgid "The installation failed. See the details for more information."
 msgstr ""
 "Η εγκατάσταση απέτυχε. Δείτε τις λεπτομέρειες για περισσότερες πληροφορίες."
 
-#: usr/share/biglinux/welcome/install_backend.py:758
+#: usr/share/biglinux/welcome/install_backend.py:757
 msgid "The installer did not finish in time."
 msgstr "Το πρόγραμμα εγκατάστασης δεν ολοκληρώθηκε εγκαίρως."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 522
-#: usr/share/biglinux/welcome/install_backend.py:792
+#: usr/share/biglinux/welcome/install_backend.py:791
 msgid "Still working…"
 msgstr "Η εργασία συνεχίζεται…"
 
-#: usr/share/biglinux/welcome/install_backend.py:807
+#: usr/share/biglinux/welcome/install_backend.py:806
 msgid "Preparing installation…"
 msgstr "Προετοιμασία εγκατάστασης…"
 
-#: usr/share/biglinux/welcome/install_backend.py:1027
+#: usr/share/biglinux/welcome/install_backend.py:1026
 msgid "kpackagetool6 was not found."
 msgstr "Το kpackagetool6 δεν βρέθηκε."
 
-#: usr/share/biglinux/welcome/install_backend.py:1082
+#: usr/share/biglinux/welcome/install_backend.py:1081
 msgid "Adding to the panel…"
 msgstr "Προσθήκη στον πίνακα…"
 
-#: usr/share/biglinux/welcome/install_backend.py:1118
+#: usr/share/biglinux/welcome/install_backend.py:1117
 #, python-brace-format
 msgid "Downloaded {size}"
 msgstr "Λήφθηκαν: {size}"

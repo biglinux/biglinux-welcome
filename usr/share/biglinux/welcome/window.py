@@ -70,6 +70,9 @@ class WelcomeWindow(Adw.ApplicationWindow):
         self._setup_shortcuts()
         self.connect("close-request", self._on_close_request)
         self._navigate()
+        # Otherwise the first focusable widget, the selectable kernel version,
+        # takes focus and opens the window with its text selected.
+        self.set_focus(self.next_btn)
 
     # ------------------------------------------------------------------
     # UI Construction
@@ -389,24 +392,24 @@ class WelcomeWindow(Adw.ApplicationWindow):
 
     def _explain_unavailable_browser(self, label: str) -> None:
         responses = [("close", _("Close"), Adw.ResponseAppearance.DEFAULT)]
-        if command_available("big-store"):
+        if command_available("pamac-manager"):
             responses.append(
-                ("store", _("Open Big Store"), Adw.ResponseAppearance.SUGGESTED)
+                ("store", _("Open Pamac"), Adw.ResponseAppearance.SUGGESTED)
             )
 
         def on_response(response: str) -> None:
             if response == "store":
                 try:
-                    launch_command("big-store", self)
+                    launch_command("pamac-manager", self)
                 except GLib.Error as e:
-                    print(f"Could not open Big Store: {e}")
+                    print(f"Could not open Pamac: {e}")
 
         show_alert(
             self,
             _("%s is not available") % label,
             _(
                 "%s is not in the configured repositories, so it cannot be "
-                "installed safely from here. You can look for it in Big Store, "
+                "installed safely from here. You can look for it in Pamac, "
                 "which shows where each package comes from."
             )
             % label,

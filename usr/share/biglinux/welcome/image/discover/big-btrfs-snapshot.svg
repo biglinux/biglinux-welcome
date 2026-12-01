@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 -4 140 140">
+<defs>
+<filter id="drop" x="-30%" y="-30%" width="160%" height="170%">
+<feGaussianBlur in="SourceAlpha" stdDeviation="2.2"/><feOffset dy="2.2"/>
+<feComponentTransfer><feFuncA type="linear" slope=".22"/></feComponentTransfer>
+<feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="contact" x="-30%" y="-30%" width="160%" height="170%">
+<feGaussianBlur in="SourceAlpha" stdDeviation=".8"/><feOffset dy=".9"/>
+<feComponentTransfer><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+<feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<linearGradient id="bezel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a5563"/><stop offset="1" stop-color="#262c35"/></linearGradient>
+<linearGradient id="stand" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a414b"/><stop offset="1" stop-color="#20252c"/></linearGradient>
+<linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6fb6ff"/><stop offset="1" stop-color="#2563eb"/></linearGradient>
+<linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ed38a"/><stop offset="1" stop-color="#1f9e6e"/></linearGradient>
+<linearGradient id="grey" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c3ccd6"/><stop offset="1" stop-color="#8d99a8"/></linearGradient>
+<linearGradient id="clockring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5ed38a"/><stop offset="1" stop-color="#1f9e6e"/></linearGradient>
+<linearGradient id="face" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eef1f5"/></linearGradient>
+</defs>
+<g filter="url(#drop)">
+<path d="M52.0 86h16l2.5 11h-21z" fill="url(#stand)"/>
+<rect x="41.0" y="95" width="38" height="5" rx="2.5" fill="url(#stand)"/>
+<rect x="8" y="14" width="104" height="72" rx="6" fill="url(#bezel)"/>
+</g>
+<rect x="12" y="18" width="96" height="62" rx="3" fill="url(#blue)"/>
+<path d="M12 70l25-20 15 11 22-18 34 27v6H12z" fill="#fff" opacity=".18"/><path d="M12 76l31-14 20 8 27-12 18 9v5H12z" fill="#fff" opacity=".16"/><circle cx="90" cy="32" r="6" fill="#fff" opacity=".45"/>
+<g filter="url(#drop)"><circle cx="102" cy="94" r="34" fill="url(#clockring)"/></g>
+<g filter="url(#contact)"><circle cx="102" cy="94" r="25" fill="url(#face)"/></g>
+<path d="M102 78.5v15.5l10 6.2" fill="none" stroke="#37414d" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="102" cy="94" r="3.2" fill="#37414d"/>
+</svg>
