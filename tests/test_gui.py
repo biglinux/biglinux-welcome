@@ -476,3 +476,4 @@ class TestApplication(unittest.TestCase):
             GLib.source_remove(timeout)
         self.assertEqual(lingered, [])
         self.assertEqual(app.get_windows(), [])
+        self.assertTrue(app.window_failed)

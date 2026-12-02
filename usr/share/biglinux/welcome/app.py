@@ -33,6 +33,8 @@ class BigLinuxWelcomeApp(Adw.Application):
         super().__init__(application_id=APP_ID)
         self.start_page = start_page
         self.win: WelcomeWindow | None = None
+        # Set when the window could not be built, so main() exits with an error.
+        self.window_failed = False
         self.connect("startup", self._on_startup)
         self.connect("activate", self._on_activate)
 
@@ -69,6 +71,7 @@ class BigLinuxWelcomeApp(Adw.Application):
                 # application and would keep it running, unseen, all session.
                 for window in self.get_windows():
                     window.destroy()
+                self.window_failed = True
                 raise
             self.win.connect("destroy", self._on_window_destroyed)
         self.win.present()
