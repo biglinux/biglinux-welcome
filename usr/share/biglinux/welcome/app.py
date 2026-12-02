@@ -62,7 +62,14 @@ class BigLinuxWelcomeApp(Adw.Application):
 
     def _on_activate(self, _app: Adw.Application) -> None:
         if self.win is None:
-            self.win = WelcomeWindow(self, start_page=self.start_page)
+            try:
+                self.win = WelcomeWindow(self, start_page=self.start_page)
+            except Exception:
+                # The half-built window is already registered with the
+                # application and would keep it running, unseen, all session.
+                for window in self.get_windows():
+                    window.destroy()
+                raise
             self.win.connect("destroy", self._on_window_destroyed)
         self.win.present()
 
