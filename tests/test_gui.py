@@ -451,3 +451,29 @@ class TestApplication(unittest.TestCase):
             app.run([])
         self.assertEqual(seen.get("windows"), 1)
         self.assertTrue(seen.get("same"))
+
+    def test_failed_window_quits(self):
+        """Guards: regression: a window that failed to build kept the app running unseen."""
+        from app import BigLinuxWelcomeApp
+        from gi.repository import Gio
+
+        app = BigLinuxWelcomeApp()
+        app.set_flags(Gio.ApplicationFlags.NON_UNIQUE)
+        lingered = []
+
+        def give_up():
+            lingered.append(True)
+            app.quit()
+            return GLib.SOURCE_REMOVE
+
+        timeout = GLib.timeout_add_seconds(5, give_up)
+        with patch(
+            "window.WelcomeWindow._build_ui",
+            side_effect=RuntimeError("page build failed"),
+        ):
+            app.run([])
+        if not lingered:
+            GLib.source_remove(timeout)
+        self.assertEqual(lingered, [])
+        self.assertEqual(app.get_windows(), [])
+        self.assertTrue(app.window_failed)

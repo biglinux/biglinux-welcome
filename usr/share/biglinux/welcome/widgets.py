@@ -14,10 +14,11 @@ from typing import ClassVar
 import gi
 
 gi.require_version("Gtk", "4.0")
+gi.require_version("Gsk", "4.0")
 gi.require_version("Adw", "1")
 
 import cairo
-from gi.repository import Adw, Gdk, Gio, GLib, Gtk
+from gi.repository import Adw, Gdk, Gio, GLib, Gsk, Gtk
 from install_backend import InstallJob, JobState
 from utils import APP_PATH, get_desktop, load_browser_icon, load_icon
 
@@ -131,10 +132,11 @@ def command_available(command: str) -> bool:
 # AnimatedLogo
 # ---------------------------------------------------------------------------
 class AnimatedLogo(Gtk.DrawingArea):
-    """Animated glow effect around logo using Cairo.
+    """Animated glow around the logo, drawn with Cairo.
 
-    Driven by the frame clock, so it only runs while visible, and static
-    when the user disabled animations."""
+    Runs on the frame clock only while mapped in the active window; static
+    when animations are disabled or GTK renders with Cairo (software
+    compositing)."""
 
     def __init__(self, logo_widget: Gtk.Widget) -> None:
         super().__init__(accessible_role=Gtk.AccessibleRole.PRESENTATION)
@@ -157,7 +159,34 @@ class AnimatedLogo(Gtk.DrawingArea):
 
         self.set_size_request(185, 185)
         self.set_draw_func(self._draw)
-        self.timer_id: int | None = self.add_tick_callback(self._on_tick)
+        self.timer_id: int | None = None
+        self._window: Gtk.Window | None = None
+        self._active_handler = 0
+        self.connect("map", self._on_map)
+        self.connect("unmap", self._on_unmap)
+
+    def _on_map(self, _widget: Gtk.Widget) -> None:
+        native = self.get_native()
+        if isinstance(native.get_renderer(), Gsk.CairoRenderer):
+            return
+        self._window = self.get_root()
+        self._active_handler = self._window.connect(
+            "notify::is-active", self._on_window_active_changed
+        )
+        self._on_window_active_changed(self._window)
+
+    def _on_unmap(self, _widget: Gtk.Widget) -> None:
+        if self._window is not None:
+            self._window.disconnect(self._active_handler)
+            self._window = None
+        self.stop()
+
+    def _on_window_active_changed(self, window: Gtk.Window, *_args) -> None:
+        if window.is_active() and animations_enabled():
+            if self.timer_id is None:
+                self.timer_id = self.add_tick_callback(self._on_tick)
+        else:
+            self.stop()
 
     def _on_tick(self, _widget: Gtk.Widget, clock: Gdk.FrameClock) -> bool:
         now = clock.get_frame_time()
@@ -211,6 +240,8 @@ class AnimatedLogo(Gtk.DrawingArea):
         if self.timer_id:
             self.remove_tick_callback(self.timer_id)
             self.timer_id = None
+            # A pause must not count as elapsed time on the next frame.
+            self._last_frame_time = None
 
 
 # ---------------------------------------------------------------------------
