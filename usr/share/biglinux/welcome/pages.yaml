@@ -211,52 +211,6 @@
       type: "app"
       command: "big-btrfs-snapshot-gtk"
 
-# Installable applications: "package" must be in the allowlist of
-# install_backend.py and scripts/package-install.sh
-- title: "Applications to Install"
-  subtitle: "Discover and install powerful applications created for BigLinux. Enhance gaming, remote access, multimedia, productivity, and accessibility with just one click."
-  icon: "system-software-install-symbolic"
-  page_type: "apps"
-  actions:
-    - label: "Big Game Mode"
-      description: "Optimize your games with performance profiles, graphics features, monitoring, and advanced settings."
-      icon: "applications/bigame-mode.svg"
-      package: "bigame-mode"
-      command: "bigame-ui"
-
-    - label: "Big Remote Play"
-      description: "Share and play games remotely with other devices and friends."
-      icon: "applications/big-remote-play.svg"
-      package: "big-remote-play"
-      command: "big-remote-play"
-
-    - label: "BigCam"
-      description: "Manage webcams, video sources, and multimedia features in one central interface."
-      icon: "applications/bigcam.svg"
-      package: "bigcam"
-      command: "bigcam"
-
-    - label: "ChatAI"
-      description: "Access different artificial intelligence services directly from KDE Plasma."
-      icon: "applications/chatai.svg"
-      # Plasma widget, not a package (see install_backend.PLASMOID_SOURCES)
-      plasmoid: "ChatAI-Plasmoid"
-
-    - label: "BigLinux Body Tracker"
-      description: "Use movements captured by your webcam to control your computer."
-      icon: "applications/biglinux-body-tracker.svg"
-      package: "biglinux-body-tracker"
-      # Never from biglinux-testing, even when it is enabled first
-      repository: "biglinux-stable"
-      command: "big-head-tracker"
-
-    - label: "Big Advogados"
-      description: "Legal toolkit for Brazilian lawyers: digital certificates (A1/A3), PDF signing, WebSigner, and access to court systems."
-      icon: "applications/big-advogados.svg"
-      package: "big-advogados"
-      repository: "biglinux-stable"
-      command: "big-advogados"
-
 - title: "Donation and Social Networks"
   subtitle: "Your donation is very important for the project and follow us on social media."
   icon: "emblem-favorite-symbolic"

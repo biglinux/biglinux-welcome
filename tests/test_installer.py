@@ -5,14 +5,11 @@ The end-to-end tests run the real helper script unprivileged in its test mode
 against a fake pacman, so no package is ever installed or removed.
 """
 
-import io
-import json
 import os
 import re
 import stat
 import subprocess
 import sys
-import tarfile
 import tempfile
 import textwrap
 import unittest
@@ -31,8 +28,6 @@ from install_backend import (
     InstallManager,
     JobState,
     PackageInstallJob,
-    PlasmoidInstallJob,
-    PlasmoidSource,
     ProgressParser,
     classify_failure,
     is_allowed_package,
@@ -40,8 +35,6 @@ from install_backend import (
     parse_pacman_si,
     parse_preview,
     split_output_lines,
-    tree_sha256,
-    validate_plasmoid_dir,
 )
 
 HELPER = APP_DIR / "scripts" / "package-install.sh"
@@ -88,20 +81,20 @@ class TestAllowlist(unittest.TestCase):
         )
 
     def test_install_target(self):
-        self.assertEqual(install_backend.install_target("bigcam"), "bigcam")
+        self.assertEqual(install_backend.install_target("vivaldi"), "vivaldi")
         self.assertEqual(
-            install_backend.install_target("bigcam", "biglinux-stable"),
-            "biglinux-stable/bigcam",
+            install_backend.install_target("vivaldi", "biglinux-stable"),
+            "biglinux-stable/vivaldi",
         )
         self.assertEqual(
-            install_backend.install_target("bigcam", "biglinux-testing"), ""
+            install_backend.install_target("vivaldi", "biglinux-testing"), ""
         )
-        self.assertEqual(install_backend.install_target("bigcam", "../etc"), "")
+        self.assertEqual(install_backend.install_target("vivaldi", "../etc"), "")
         self.assertEqual(install_backend.install_target("linux", "biglinux-stable"), "")
 
     def test_valid_names(self):
         for name in [
-            "bigcam",
+            "vivaldi",
             "tts-biglinux",
             "zen-browser-bin",
             "lib32-foo",
@@ -127,7 +120,7 @@ class TestAllowlist(unittest.TestCase):
             self.assertFalse(is_valid_package_name(name), repr(name))
 
     def test_allowed_requires_allowlist(self):
-        self.assertTrue(is_allowed_package("bigcam"))
+        self.assertTrue(is_allowed_package("vivaldi"))
         self.assertFalse(is_allowed_package("linux"))
         self.assertFalse(is_allowed_package("google-chrome"))
 
@@ -151,30 +144,30 @@ class TestHelperValidation(unittest.TestCase):
         self.assertNotIn("STATUS:started", r.stdout)
 
     def test_rejects_injection(self):
-        r = self.run_helper("install", "bigcam; touch /tmp/pwned")
+        r = self.run_helper("install", "vivaldi; touch /tmp/pwned")
         self.assertEqual(r.returncode, install_backend.HELPER_EXIT_USAGE)
 
     def test_rejects_unknown_mode(self):
-        r = self.run_helper("remove", "bigcam")
+        r = self.run_helper("remove", "vivaldi")
         self.assertEqual(r.returncode, install_backend.HELPER_EXIT_USAGE)
 
     def test_rejects_extra_arguments(self):
-        r = self.run_helper("install", "bigcam", "--overwrite=*")
+        r = self.run_helper("install", "vivaldi", "--overwrite=*")
         self.assertEqual(r.returncode, install_backend.HELPER_EXIT_USAGE)
-        r = self.run_helper("install", "bigcam", "biglinux-stable", "extra")
+        r = self.run_helper("install", "vivaldi", "biglinux-stable", "extra")
         self.assertEqual(r.returncode, install_backend.HELPER_EXIT_USAGE)
 
     def test_rejects_not_allowed_repository(self):
         for repo in ("biglinux-testing", "core/../x", "-Syu", ""):
             if not repo:
                 continue
-            r = self.run_helper("install", "bigcam", repo)
+            r = self.run_helper("install", "vivaldi", repo)
             self.assertEqual(r.returncode, install_backend.HELPER_EXIT_USAGE, repo)
             self.assertNotIn("STATUS:started", r.stdout)
 
     @unittest.skipIf(os.geteuid() == 0, "needs an unprivileged user")
     def test_requires_root_outside_test_mode(self):
-        r = self.run_helper("install", "bigcam")
+        r = self.run_helper("install", "vivaldi")
         self.assertEqual(r.returncode, install_backend.HELPER_EXIT_NOT_ROOT)
 
     def test_never_uses_partial_upgrade(self):
@@ -188,13 +181,13 @@ class TestHelperValidation(unittest.TestCase):
 class TestParsers(unittest.TestCase):
     SI_OUTPUT = textwrap.dedent("""\
         Repository      : biglinux-stable
-        Name            : bigcam
+        Name            : vivaldi
         Version         : 26.03.30-2025
         Description     : Universal webcam control center
         Download Size   : 485.53 KiB
 
         Repository      : community-testing
-        Name            : bigcam
+        Name            : vivaldi
         Version         : 26.09.07-0425
         Download Size   : 728.89 KiB
 
@@ -206,12 +199,12 @@ class TestParsers(unittest.TestCase):
 
     def test_parse_si_first_repository_wins(self):
         pkgs = parse_pacman_si(self.SI_OUTPUT)
-        self.assertEqual(pkgs["bigcam"].repository, "biglinux-stable")
-        self.assertEqual(pkgs["community-testing/bigcam"].version, "26.09.07-0425")
-        self.assertEqual(pkgs["biglinux-stable/bigcam"].version, "26.03.30-2025")
-        self.assertEqual(pkgs["bigcam"].version, "26.03.30-2025")
+        self.assertEqual(pkgs["vivaldi"].repository, "biglinux-stable")
+        self.assertEqual(pkgs["community-testing/vivaldi"].version, "26.09.07-0425")
+        self.assertEqual(pkgs["biglinux-stable/vivaldi"].version, "26.03.30-2025")
+        self.assertEqual(pkgs["vivaldi"].version, "26.03.30-2025")
         self.assertEqual(pkgs["firefox"].download_bytes, 80 * 1024**2)
-        self.assertEqual(pkgs["bigcam"].download_bytes, int(485.53 * 1024))
+        self.assertEqual(pkgs["vivaldi"].download_bytes, int(485.53 * 1024))
 
     def test_parse_size(self):
         self.assertEqual(
@@ -230,7 +223,7 @@ class TestParsers(unittest.TestCase):
         self.assertFalse(preview.nothing_to_do)
 
     def test_parse_preview_nothing_to_do(self):
-        preview = parse_preview(0, "", "warning: bigcam is up to date -- skipping\n")
+        preview = parse_preview(0, "", "warning: vivaldi is up to date -- skipping\n")
         self.assertTrue(preview.nothing_to_do)
 
     def test_parse_preview_error(self):
@@ -294,14 +287,14 @@ class TestProgressParser(unittest.TestCase):
             "resolving dependencies...",
             "looking for conflicting packages...",
             ":: Retrieving packages...",
-            " bigcam-26.03.30-2025-any downloading...",
+            " vivaldi-26.03.30-2025-any downloading...",
             "checking keyring...",
             "checking package integrity...",
             "loading package files...",
             "checking for file conflicts...",
             "checking available disk space...",
             ":: Processing package changes...",
-            "installing bigcam...",
+            "installing vivaldi...",
             ":: Running post-transaction hooks...",
         ]
         last = 0.0
@@ -383,7 +376,7 @@ class TestClassifyFailure(unittest.TestCase):
 
     def test_signature(self):
         self.check(
-            ['error: bigcam: signature from "X" is unknown trust'], Failure.SIGNATURE
+            ['error: vivaldi: signature from "X" is unknown trust'], Failure.SIGNATURE
         )
 
     def test_not_found(self):
@@ -434,7 +427,7 @@ class FakePacmanMixin:
     def fake_pacman(self, body):
         write_script(self.pacman, body)
 
-    def job(self, package="bigcam", verified=True):
+    def job(self, package="vivaldi", verified=True):
         job = PackageInstallJob(package, "BigCam")
         job.verify_installed = lambda: verified
         return job
@@ -445,10 +438,10 @@ class TestPackageInstallJob(FakePacmanMixin, unittest.TestCase):
         echo "args: $*"
         echo "resolving dependencies..."
         echo ":: Retrieving packages..."
-        echo " bigcam-1-1-any downloading..."
+        echo " vivaldi-1-1-any downloading..."
         echo "checking keyring..."
         echo ":: Processing package changes..."
-        echo "installing bigcam..."
+        echo "installing vivaldi..."
         echo ":: Running post-transaction hooks..."
         exit 0
         """
@@ -458,29 +451,29 @@ class TestPackageInstallJob(FakePacmanMixin, unittest.TestCase):
         job = run_job(self.job())
         self.assertIs(job.state, JobState.SUCCEEDED, job.log_lines)
         self.assertEqual(job.fraction, 1.0)
-        self.assertIn("args: -S --needed --noconfirm -- bigcam", job.log_lines)
-        self.assertIn("installing bigcam...", job.log_lines)
+        self.assertIn("args: -S --needed --noconfirm -- vivaldi", job.log_lines)
+        self.assertIn("installing vivaldi...", job.log_lines)
 
     def test_upgrade_mode_uses_full_upgrade(self):
         self.fake_pacman(self.PACMAN_OK)
-        job = PackageInstallJob("bigcam", "BigCam", upgrade=True)
+        job = PackageInstallJob("vivaldi", "BigCam", upgrade=True)
         job.verify_installed = lambda: True
         run_job(job)
-        self.assertIn("args: -Syu --needed --noconfirm -- bigcam", job.log_lines)
+        self.assertIn("args: -Syu --needed --noconfirm -- vivaldi", job.log_lines)
 
     def test_pinned_repository_reaches_pacman(self):
         self.fake_pacman(self.PACMAN_OK)
-        job = PackageInstallJob("bigcam", "BigCam", repository="biglinux-stable")
+        job = PackageInstallJob("vivaldi", "BigCam", repository="biglinux-stable")
         job.verify_installed = lambda: True
         run_job(job)
         self.assertIs(job.state, JobState.SUCCEEDED, job.log_lines)
         self.assertIn(
-            "args: -S --needed --noconfirm -- biglinux-stable/bigcam", job.log_lines
+            "args: -S --needed --noconfirm -- biglinux-stable/vivaldi", job.log_lines
         )
 
     def test_not_allowed_repository_never_runs(self):
         self.fake_pacman(self.PACMAN_OK)
-        job = PackageInstallJob("bigcam", "BigCam", repository="biglinux-testing")
+        job = PackageInstallJob("vivaldi", "BigCam", repository="biglinux-testing")
         job.verify_installed = lambda: True
         run_job(job)
         self.assertIs(job.failure, Failure.NOT_ALLOWED)
@@ -495,7 +488,7 @@ class TestPackageInstallJob(FakePacmanMixin, unittest.TestCase):
     def test_network_failure(self):
         self.fake_pacman("""\
             echo ":: Retrieving packages..."
-            echo "error: failed retrieving file 'bigcam.pkg.tar.zst' from mirror : Could not resolve host: mirror" >&2
+            echo "error: failed retrieving file 'vivaldi.pkg.tar.zst' from mirror : Could not resolve host: mirror" >&2
             echo "error: failed to commit transaction (failed to retrieve some files)" >&2
             exit 1
             """)
@@ -596,208 +589,6 @@ class TestInstallManager(FakePacmanMixin, unittest.TestCase):
         loop.run()
         self.assertFalse(manager.busy)
         self.assertIs(second.state, JobState.PENDING)
-
-
-def make_plasmoid_archive(
-    directory: Path, plugin_id="ChatAI-Plasmoid", api="6.0", extra=None
-):
-    root = directory / "src" / f"{plugin_id}-abc"
-    (root / "contents" / "ui").mkdir(parents=True)
-    (root / "metadata.json").write_text(
-        json.dumps(
-            {
-                "KPackageStructure": "Plasma/Applet",
-                "KPlugin": {"Id": plugin_id, "Name": "ChatAI"},
-                "X-Plasma-API-Minimum-Version": api,
-            }
-        )
-    )
-    (root / "contents" / "ui" / "main.qml").write_text("import QtQuick\nItem {}\n")
-    for name, content in (extra or {}).items():
-        (root / name).write_text(content)
-    archive = directory / "plasmoid.tar.gz"
-    with tarfile.open(archive, "w:gz") as tar:
-        tar.add(root, arcname=root.name)
-    return archive, tree_sha256(str(root))
-
-
-class TestPlasmoid(unittest.TestCase):
-    def setUp(self):
-        self.tmp = Path(tempfile.mkdtemp(prefix="welcome-plasmoid-", dir=TMP_BASE))
-
-    def tearDown(self):
-        InstallManager._default = None
-        __import__("shutil").rmtree(self.tmp, ignore_errors=True)
-
-    def test_tree_hash_ignores_archive_metadata(self):
-        a = self.tmp / "a"
-        b = self.tmp / "b"
-        for d in (a, b):
-            (d / "x").mkdir(parents=True)
-            (d / "x" / "f.txt").write_text("same")
-        os.utime(b / "x" / "f.txt", (0, 0))
-        self.assertEqual(tree_sha256(str(a)), tree_sha256(str(b)))
-        (b / "x" / "f.txt").write_text("changed")
-        self.assertNotEqual(tree_sha256(str(a)), tree_sha256(str(b)))
-
-    def test_validate_metadata(self):
-        _archive, _ = make_plasmoid_archive(self.tmp)
-        root = next((self.tmp / "src").iterdir())
-        self.assertEqual(validate_plasmoid_dir(str(root), "ChatAI-Plasmoid"), "")
-        self.assertTrue(validate_plasmoid_dir(str(root), "Other"))
-
-    def test_rejects_plasma5_widget(self):
-        make_plasmoid_archive(self.tmp, api="5.0")
-        root = next((self.tmp / "src").iterdir())
-        self.assertIn("Plasma 6", validate_plasmoid_dir(str(root), "ChatAI-Plasmoid"))
-
-    def test_installed_version(self):
-        data = self.tmp / "data"
-        widget = data / "plasma" / "plasmoids" / "ChatAI-Plasmoid"
-        widget.mkdir(parents=True)
-        with patch.dict(
-            os.environ, {"XDG_DATA_HOME": str(data), "XDG_DATA_DIRS": "/nonexistent"}
-        ):
-            self.assertIsNone(install_backend.installed_plasmoid_version("Other"))
-            (widget / "metadata.json").write_text(
-                json.dumps({"KPlugin": {"Id": "ChatAI-Plasmoid", "Version": "1.0.1"}})
-            )
-            self.assertEqual(
-                install_backend.installed_plasmoid_version("ChatAI-Plasmoid"), "1.0.1"
-            )
-            self.assertTrue(install_backend.is_plasmoid_installed("ChatAI-Plasmoid"))
-
-    def test_in_panel_asks_plasma_first(self):
-        check = install_backend.is_plasmoid_in_panel
-        with patch.object(install_backend, "_run_plasma_script", return_value=""):
-            self.assertTrue(check("ChatAI-Plasmoid"))
-        with patch.object(
-            install_backend,
-            "_run_plasma_script",
-            return_value="Error: absent at line 7",
-        ):
-            self.assertFalse(check("ChatAI-Plasmoid"))
-        # plasmashell not reachable: fall back to its config file
-        with (
-            patch.object(
-                install_backend, "_run_plasma_script", return_value="no owner"
-            ),
-            patch.object(install_backend, "_appletsrc_has_widget", return_value=True),
-        ):
-            self.assertTrue(check("ChatAI-Plasmoid"))
-
-    def plasma(self, lock_report):
-        """Fake plasmashell recording every script it receives."""
-        calls = []
-
-        def run(script):
-            calls.append(script)
-            return lock_report if "LOCKED=" in script else ""
-
-        return calls, patch.object(
-            install_backend, "_run_plasma_script", side_effect=run
-        )
-
-    def test_add_to_panel_unlocks_adds_and_relocks(self):
-        calls, fake = self.plasma("Error: Error: LOCKED=true at line 1")
-        with fake:
-            self.assertEqual(
-                install_backend.add_plasmoid_to_panel("ChatAI-Plasmoid"), ""
-            )
-        # Unlock in its own call, then add to every panel lacking it, then relock
-        self.assertEqual(calls[1], "lockCorona(false)")
-        self.assertIn("panelIds.forEach", calls[2])
-        self.assertIn("addWidget('ChatAI-Plasmoid')", calls[2])
-        self.assertIn("!present", calls[2])
-        self.assertNotIn("PLUGIN", calls[2])
-        self.assertEqual(calls[3], "lockCorona(true)")
-
-    def test_add_to_panel_keeps_unlocked_desktop_unlocked(self):
-        calls, fake = self.plasma("Error: Error: LOCKED=false at line 1")
-        with fake:
-            install_backend.add_plasmoid_to_panel("ChatAI-Plasmoid")
-        self.assertFalse(any("lockCorona" in c for c in calls))
-
-    def test_add_to_panel_without_plasma(self):
-        with patch.object(
-            install_backend, "_run_plasma_script", return_value="no owner"
-        ):
-            self.assertEqual(
-                install_backend.add_plasmoid_to_panel("ChatAI-Plasmoid"), "no owner"
-            )
-        self.assertEqual(
-            install_backend.add_plasmoid_to_panel("x'); evil('"), "invalid plugin id"
-        )
-
-    def test_pinned_source_is_https_and_pinned_to_a_commit(self):
-        source = install_backend.CHATAI_SOURCE
-        self.assertTrue(
-            source.url.startswith(
-                "https://github.com/biglinux/ChatAI-Plasmoid/archive/"
-            )
-        )
-        self.assertRegex(source.url, r"/[0-9a-f]{40}\.tar\.gz$")
-        self.assertRegex(source.tree_sha256, r"^[0-9a-f]{64}$")
-        self.assertEqual(source.version, "1.0.1")
-        self.assertIn("metadata.json", source.files)
-
-    def run_plasmoid_job(self, archive, digest):
-        source = PlasmoidSource("ChatAI-Plasmoid", archive.as_uri(), digest)
-        job = PlasmoidInstallJob(source, "ChatAI")
-        job.package_root = str(self.tmp / "root")
-        return run_job(job, timeout=60)
-
-    @unittest.skipUnless(
-        __import__("shutil").which("kpackagetool6"), "kpackagetool6 not installed"
-    )
-    def test_install_into_private_root(self):
-        archive, digest = make_plasmoid_archive(
-            self.tmp, extra={"README.md": "docs", "ChatAI-Plasmoid.plasmoid": "zip"}
-        )
-        with patch.object(install_backend, "add_plasmoid_to_panel") as add:
-            job = self.run_plasmoid_job(archive, digest)
-        self.assertIs(job.state, JobState.SUCCEEDED, job.log_lines)
-        installed = self.tmp / "root" / "ChatAI-Plasmoid"
-        self.assertTrue((installed / "metadata.json").exists())
-        self.assertTrue((installed / "contents" / "ui" / "main.qml").exists())
-        # Only the widget's own files are installed
-        self.assertFalse((installed / "README.md").exists())
-        self.assertFalse((installed / "ChatAI-Plasmoid.plasmoid").exists())
-        # A private root never touches the user's panels
-        add.assert_not_called()
-
-    @unittest.skipUnless(
-        __import__("shutil").which("kpackagetool6"), "kpackagetool6 not installed"
-    )
-    def test_tampered_archive_is_not_installed(self):
-        archive, _digest = make_plasmoid_archive(
-            self.tmp, extra={"evil.sh": "rm -rf ~"}
-        )
-        job = self.run_plasmoid_job(archive, "0" * 64)
-        self.assertIs(job.state, JobState.FAILED)
-        self.assertIs(job.failure, Failure.INTEGRITY)
-        self.assertFalse((self.tmp / "root").exists())
-
-    def test_path_traversal_archive_rejected(self):
-        archive = self.tmp / "evil.tar.gz"
-        with tarfile.open(archive, "w:gz") as tar:
-            data = b"owned"
-            info = tarfile.TarInfo("../../escape.txt")
-            info.size = len(data)
-            tar.addfile(info, io.BytesIO(data))
-        _dir, error = PlasmoidInstallJob._extract(str(archive), str(self.tmp / "out"))
-        self.assertTrue(error)
-        self.assertFalse((self.tmp.parent / "escape.txt").exists())
-
-    @unittest.skipUnless(os.environ.get("RUN_NETWORK_TESTS"), "set RUN_NETWORK_TESTS=1")
-    @unittest.skipUnless(
-        __import__("shutil").which("kpackagetool6"), "kpackagetool6 not installed"
-    )
-    def test_real_chatai_download_matches_pinned_hash(self):
-        job = PlasmoidInstallJob(install_backend.CHATAI_SOURCE, "ChatAI")
-        job.package_root = str(self.tmp / "root")
-        run_job(job, timeout=120)
-        self.assertIs(job.state, JobState.SUCCEEDED, job.log_lines)
 
 
 if __name__ == "__main__":

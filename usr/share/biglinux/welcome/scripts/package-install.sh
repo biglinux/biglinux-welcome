@@ -25,11 +25,6 @@ set -u
 readonly ALLOWED_PACKAGES=(
 	biglinux-driver-manager
 	tts-biglinux
-	big-advogados
-	bigame-mode
-	big-remote-play
-	bigcam
-	biglinux-body-tracker
 	brave-browser
 	chromium
 	falkon
