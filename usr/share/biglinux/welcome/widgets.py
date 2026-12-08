@@ -162,6 +162,8 @@ class AnimatedLogo(Gtk.DrawingArea):
         self.timer_id: int | None = None
         self._window: Gtk.Window | None = None
         self._active_handler = 0
+        self._settings: Gtk.Settings | None = None
+        self._animations_handler = 0
         self.connect("map", self._on_map)
         self.connect("unmap", self._on_unmap)
 
@@ -173,12 +175,21 @@ class AnimatedLogo(Gtk.DrawingArea):
         self._active_handler = self._window.connect(
             "notify::is-active", self._on_window_active_changed
         )
+        self._settings = Gtk.Settings.get_default()
+        if self._settings is not None:
+            self._animations_handler = self._settings.connect(
+                "notify::gtk-enable-animations",
+                lambda *_: self._on_window_active_changed(self._window),
+            )
         self._on_window_active_changed(self._window)
 
     def _on_unmap(self, _widget: Gtk.Widget) -> None:
         if self._window is not None:
             self._window.disconnect(self._active_handler)
             self._window = None
+        if self._settings is not None:
+            self._settings.disconnect(self._animations_handler)
+            self._settings = None
         self.stop()
 
     def _on_window_active_changed(self, window: Gtk.Window, *_args) -> None:
@@ -191,7 +202,7 @@ class AnimatedLogo(Gtk.DrawingArea):
     def _on_tick(self, _widget: Gtk.Widget, clock: Gdk.FrameClock) -> bool:
         now = clock.get_frame_time()
         last, self._last_frame_time = self._last_frame_time, now
-        if not animations_enabled() or last is None:
+        if last is None:
             return GLib.SOURCE_CONTINUE
         # Same speed as the original 50 ms timer, but at the display's rate
         step = min(now - last, 100_000) / 1_000_000

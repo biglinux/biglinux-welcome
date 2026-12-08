@@ -345,6 +345,34 @@ class TestCheckApps(unittest.TestCase):
 
 
 @unittest.skipUnless(HAS_DISPLAY, "no display")
+class TestAnimatedLogo(unittest.TestCase):
+    def test_follows_the_animation_setting(self):
+        from gi.repository import Gsk
+        from widgets import AnimatedLogo
+
+        settings = Gtk.Settings.get_default()
+        enabled = settings.get_property("gtk-enable-animations")
+        self.addCleanup(settings.set_property, "gtk-enable-animations", enabled)
+        win = Gtk.Window()
+        self.addCleanup(win.destroy)
+        logo = AnimatedLogo(Gtk.Image())
+        win.set_child(logo)
+        with patch.object(Gtk.Window, "is_active", return_value=True):
+            settings.set_property("gtk-enable-animations", True)
+            win.present()
+            context = GLib.MainContext.default()
+            while not logo.get_mapped():
+                context.iteration(True)
+            if isinstance(win.get_renderer(), Gsk.CairoRenderer):
+                self.skipTest("the logo stays static under the Cairo renderer")
+            self.assertIsNotNone(logo.timer_id)
+            settings.set_property("gtk-enable-animations", False)
+            self.assertIsNone(logo.timer_id)
+            settings.set_property("gtk-enable-animations", True)
+            self.assertIsNotNone(logo.timer_id)
+
+
+@unittest.skipUnless(HAS_DISPLAY, "no display")
 class TestWindow(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
