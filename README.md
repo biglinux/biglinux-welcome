@@ -68,17 +68,10 @@
 | *Initial settings* | *Default browser* |
 | ![KDE Connect](docs/screenshots/kde-connect.png) | ![Hardware](docs/screenshots/hardware.png) |
 | *KDE Connect* | *Drivers and hardware* |
-| ![Discover](docs/screenshots/discover.png) | |
-| *BigLinux features* | |
-| ![Install confirmation](docs/screenshots/install-confirm.png) | ![Applications, dark, pt-BR](docs/screenshots/apps-dark-pt_BR.png) |
-| *Confirmation with the real transaction preview* | *Dark theme, Brazilian Portuguese* |
-| ![Start page, dark, pt-BR](docs/screenshots/welcome-dark-pt_BR.png) | ![About](docs/screenshots/about-pt_BR.png) |
-| *Start page, dark theme* | *About dialog* |
-
-<p align="center">
-  <img src="docs/screenshots/apps-narrow-de.png" width="280" alt="Narrow window, German"><br>
-  <em>Narrow window, German</em>
-</p>
+| ![Discover](docs/screenshots/discover.png) | ![Start page, dark, pt-BR](docs/screenshots/welcome-dark-pt_BR.png) |
+| *BigLinux features* | *Start page, dark theme* |
+| ![About](docs/screenshots/about-pt_BR.png) | |
+| *About dialog* | |
 
 All screenshots are real renders of version 3.0, made with GTK's headless Broadway backend on a BigLinux system.
 
