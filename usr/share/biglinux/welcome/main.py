@@ -42,7 +42,8 @@ def main() -> None:
             pass
 
     app = BigLinuxWelcomeApp(start_page=start_page)
-    app.run(sys.argv)
+    status = app.run(sys.argv)
+    sys.exit(1 if app.window_failed else status)
 
 
 if __name__ == "__main__":

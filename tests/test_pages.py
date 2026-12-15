@@ -4,7 +4,6 @@ import subprocess
 import sys
 import unittest
 from pathlib import Path
-from typing import ClassVar
 
 import yaml
 
@@ -72,60 +71,6 @@ class TestTextNarrator(unittest.TestCase):
         self.assertNotIn("Configure voice", [a["label"] for a in discover["actions"]])
 
 
-class TestApplicationsPage(unittest.TestCase):
-    EXPECTED: ClassVar[dict] = {
-        "Big Game Mode": ("bigame-mode", "bigame-ui"),
-        "Big Remote Play": ("big-remote-play", "big-remote-play"),
-        "BigCam": ("bigcam", "bigcam"),
-        "BigLinux Body Tracker": ("biglinux-body-tracker", "big-head-tracker"),
-        "Big Advogados": ("big-advogados", "big-advogados"),
-    }
-
-    def setUp(self):
-        self.titles = [p["title"] for p in PAGES]
-        self.page = page("Applications to Install")
-
-    def test_position_right_after_discover(self):
-        self.assertEqual(
-            self.titles.index("Applications to Install"),
-            self.titles.index("Discover some features") + 1,
-        )
-
-    def test_page_type(self):
-        self.assertEqual(self.page["page_type"], "apps")
-        self.assertTrue(self.page["subtitle"])
-
-    def test_six_apps_with_name_icon_description(self):
-        apps = self.page["actions"]
-        self.assertEqual(len(apps), 6)
-        for app in apps:
-            self.assertTrue(app["label"])
-            self.assertTrue(app["description"])
-            self.assertTrue((APP_DIR / "image" / app["icon"]).is_file(), app["icon"])
-
-    def test_packages_and_commands(self):
-        apps = {a["label"]: a for a in self.page["actions"]}
-        for label, (package, command) in self.EXPECTED.items():
-            self.assertEqual(apps[label]["package"], package)
-            self.assertEqual(apps[label]["command"], command)
-            self.assertTrue(install_backend.is_allowed_package(package))
-
-    def test_body_tracker_never_from_testing(self):
-        tracker = next(
-            a for a in self.page["actions"] if a["label"] == "BigLinux Body Tracker"
-        )
-        self.assertEqual(tracker["repository"], "biglinux-stable")
-        self.assertEqual(
-            install_backend.install_target(tracker["package"], tracker["repository"]),
-            "biglinux-stable/biglinux-body-tracker",
-        )
-
-    def test_chatai_is_a_pinned_plasmoid(self):
-        chatai = next(a for a in self.page["actions"] if a["label"] == "ChatAI")
-        self.assertNotIn("package", chatai)
-        self.assertIn(chatai["plasmoid"], install_backend.PLASMOID_SOURCES)
-
-
 class TestBrowsers(unittest.TestCase):
     def test_installable_browsers_are_allowlisted_or_unavailable(self):
         browsers = page("Choose your default browser")["actions"]
@@ -153,7 +98,7 @@ class TestImages(unittest.TestCase):
 
     def test_no_unreferenced_images_in_page_folders(self):
         referenced = {a.get("icon") for a in all_actions()}
-        for folder in ("applications", "driverAndHardware", "discover"):
+        for folder in ("driverAndHardware", "discover"):
             for image in (APP_DIR / "image" / folder).iterdir():
                 self.assertIn(f"{folder}/{image.name}", referenced, image)
 
@@ -168,7 +113,7 @@ class TestTranslations(unittest.TestCase):
 
     def test_pot_contains_every_yaml_string(self):
         pot = (ROOT / "locale" / "biglinux-welcome.pot").read_text(encoding="utf-8")
-        for key in ("Applications to Install", "Hardware Management", "Text Narrator"):
+        for key in ("Hardware Management", "Text Narrator"):
             self.assertIn(f'msgid "{key}"', pot)
 
     def test_catalogs_compile(self):
@@ -207,8 +152,9 @@ class TestTranslations(unittest.TestCase):
             t = gettext.GNUTranslations(f)
         self.assertEqual(t.gettext("Hardware Management"), "Gerenciamento de Hardware")
         self.assertEqual(t.gettext("Text Narrator"), "Narrador de Texto")
-        self.assertEqual(t.gettext("Applications to Install"), "Opções para Instalar")
-        self.assertEqual(t.gettext("Installation failed"), "Falha na instalação")
+        self.assertEqual(
+            t.gettext("Waiting for authentication…"), "Aguardando autenticação…"
+        )
 
 
 class TestPackaging(unittest.TestCase):

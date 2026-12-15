@@ -14,7 +14,6 @@ license=('GPL-3.0-or-later')
 pkgdesc="Guided setup and feature discovery for BigLinux"
 depends=('gtk4' 'libadwaita' 'python' 'python-gobject' 'python-cairo' 'python-yaml'
          'polkit' 'pacman' 'xdg-utils' 'hicolor-icon-theme')
-optdepends=('kpackage: install the ChatAI widget for KDE Plasma (kpackagetool6)')
 makedepends=('git')
 url="https://github.com/biglinux/$pkgname"
 # conflicts=('')

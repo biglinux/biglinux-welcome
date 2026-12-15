@@ -12,7 +12,6 @@ import gi
 gi.require_version("Gtk", "4.0")
 gi.require_version("Adw", "1")
 
-from apps_page import AppsPage
 from gi.repository import Adw, Gio, GLib, Gtk
 from install_backend import InstallJob, InstallManager, JobState, repo_packages
 from install_flow import InstallRequest, request_install
@@ -127,8 +126,6 @@ class WelcomeWindow(Adw.ApplicationWindow):
             page_type = data.get("page_type")
             if page_type == "browsers":
                 page = self._build_browser_page(data)
-            elif page_type == "apps":
-                page = AppsPage(data)
             else:
                 page = self._build_action_page(data)
         self.stack.add_named(page, f"page_{index}")
@@ -374,7 +371,7 @@ class WelcomeWindow(Adw.ApplicationWindow):
             return
 
         if selected_card.available is False:
-            self._explain_unavailable_browser(label)
+            self._explain_unavailable_browser(label, browser.get("package", ""))
             return
 
         request = InstallRequest(
@@ -390,7 +387,7 @@ class WelcomeWindow(Adw.ApplicationWindow):
             lambda: selected_card.set_loading(False),
         )
 
-    def _explain_unavailable_browser(self, label: str) -> None:
+    def _explain_unavailable_browser(self, label: str, package: str) -> None:
         responses = [("close", _("Close"), Adw.ResponseAppearance.DEFAULT)]
         if command_available("pamac-manager"):
             responses.append(
@@ -400,7 +397,9 @@ class WelcomeWindow(Adw.ApplicationWindow):
         def on_response(response: str) -> None:
             if response == "store":
                 try:
-                    launch_command("pamac-manager", self)
+                    launch_command(
+                        f"pamac-manager --search {GLib.shell_quote(package)}", self
+                    )
                 except GLib.Error as e:
                     print(f"Could not open Pamac: {e}")
 
@@ -638,12 +637,7 @@ class WelcomeWindow(Adw.ApplicationWindow):
             self.close()
 
     def _navigate(self) -> None:
-        built = self.page_widgets[self.current_page] is not None
-        page = self._page(self.current_page)
-        self.stack.set_visible_child(page)
-        if built and isinstance(page, AppsPage):
-            # Apps may have been installed or removed elsewhere meanwhile
-            page.refresh()
+        self.stack.set_visible_child(self._page(self.current_page))
         # After the transition, so preparing it never delays the animation
         GLib.timeout_add(
             self.stack.get_transition_duration() + 100, self._prepare_next_page

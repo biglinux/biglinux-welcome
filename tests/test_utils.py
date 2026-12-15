@@ -93,7 +93,7 @@ class TestLoadPages(unittest.TestCase):
         from utils import APP_PATH, load_pages
 
         pages = load_pages(os.path.join(APP_PATH, "pages.yaml"))
-        self.assertGreaterEqual(len(pages), 8)
+        self.assertGreaterEqual(len(pages), 7)
         self.assertTrue(all(p["actions"] for p in pages))
 
     def test_invalid_yaml_returns_empty(self):

@@ -14,10 +14,12 @@ from typing import ClassVar
 import gi
 
 gi.require_version("Gtk", "4.0")
+gi.require_version("Gsk", "4.0")
 gi.require_version("Adw", "1")
+gi.require_version("GioUnix", "2.0")
 
 import cairo
-from gi.repository import Adw, Gdk, Gio, GLib, Gtk
+from gi.repository import Adw, Gdk, Gio, GioUnix, GLib, Gsk, Gtk
 from install_backend import InstallJob, JobState
 from utils import APP_PATH, get_desktop, load_browser_icon, load_icon
 
@@ -131,10 +133,11 @@ def command_available(command: str) -> bool:
 # AnimatedLogo
 # ---------------------------------------------------------------------------
 class AnimatedLogo(Gtk.DrawingArea):
-    """Animated glow effect around logo using Cairo.
+    """Animated glow around the logo, drawn with Cairo.
 
-    Driven by the frame clock, so it only runs while visible, and static
-    when the user disabled animations."""
+    Runs on the frame clock only while mapped in the active window; static
+    when animations are disabled or GTK renders with Cairo (software
+    compositing)."""
 
     def __init__(self, logo_widget: Gtk.Widget) -> None:
         super().__init__(accessible_role=Gtk.AccessibleRole.PRESENTATION)
@@ -157,12 +160,50 @@ class AnimatedLogo(Gtk.DrawingArea):
 
         self.set_size_request(185, 185)
         self.set_draw_func(self._draw)
-        self.timer_id: int | None = self.add_tick_callback(self._on_tick)
+        self.timer_id: int | None = None
+        self._window: Gtk.Window | None = None
+        self._active_handler = 0
+        self._settings: Gtk.Settings | None = None
+        self._animations_handler = 0
+        self.connect("map", self._on_map)
+        self.connect("unmap", self._on_unmap)
+
+    def _on_map(self, _widget: Gtk.Widget) -> None:
+        native = self.get_native()
+        if isinstance(native.get_renderer(), Gsk.CairoRenderer):
+            return
+        self._window = self.get_root()
+        self._active_handler = self._window.connect(
+            "notify::is-active", self._on_window_active_changed
+        )
+        self._settings = Gtk.Settings.get_default()
+        if self._settings is not None:
+            self._animations_handler = self._settings.connect(
+                "notify::gtk-enable-animations",
+                lambda *_: self._on_window_active_changed(self._window),
+            )
+        self._on_window_active_changed(self._window)
+
+    def _on_unmap(self, _widget: Gtk.Widget) -> None:
+        if self._window is not None:
+            self._window.disconnect(self._active_handler)
+            self._window = None
+        if self._settings is not None:
+            self._settings.disconnect(self._animations_handler)
+            self._settings = None
+        self.stop()
+
+    def _on_window_active_changed(self, window: Gtk.Window, *_args) -> None:
+        if window.is_active() and animations_enabled():
+            if self.timer_id is None:
+                self.timer_id = self.add_tick_callback(self._on_tick)
+        else:
+            self.stop()
 
     def _on_tick(self, _widget: Gtk.Widget, clock: Gdk.FrameClock) -> bool:
         now = clock.get_frame_time()
         last, self._last_frame_time = self._last_frame_time, now
-        if not animations_enabled() or last is None:
+        if last is None:
             return GLib.SOURCE_CONTINUE
         # Same speed as the original 50 ms timer, but at the display's rate
         step = min(now - last, 100_000) / 1_000_000
@@ -211,6 +252,8 @@ class AnimatedLogo(Gtk.DrawingArea):
         if self.timer_id:
             self.remove_tick_callback(self.timer_id)
             self.timer_id = None
+            # A pause must not count as elapsed time on the next frame.
+            self._last_frame_time = None
 
 
 # ---------------------------------------------------------------------------
@@ -275,7 +318,18 @@ class ActionCard(Gtk.Button):
         self.action = action
         self._launching = False
 
-        label_text = _(action.get("label", ""))
+        # An action naming a desktop entry shows the name and icon the
+        # application menu shows for it.
+        app_info = None
+        if desktop_id := action.get("desktop"):
+            try:
+                app_info = GioUnix.DesktopAppInfo.new(desktop_id)
+            except TypeError:  # PyGObject's answer for an entry not installed
+                app_info = None
+        if app_info:
+            label_text = app_info.get_name()
+        else:
+            label_text = _(action.get("label", ""))
         self.label_text = label_text
 
         self.add_css_class("flat")
@@ -303,8 +357,11 @@ class ActionCard(Gtk.Button):
         icon_box.set_halign(Gtk.Align.CENTER)
         overlay.set_child(icon_box)
 
-        icon_name = action.get("icon", "")
-        icon = load_icon(icon_name, 200 if is_qrcode else 64)
+        if app_info and app_info.get_icon():
+            icon = Gtk.Image.new_from_gicon(app_info.get_icon())
+            icon.set_pixel_size(64)
+        else:
+            icon = load_icon(action.get("icon", ""), 200 if is_qrcode else 64)
         icon.add_css_class("action-icon")
         # Accessibility: describe QR code images
         if is_qrcode:

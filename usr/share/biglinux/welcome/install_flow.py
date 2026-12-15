@@ -26,8 +26,6 @@ from install_backend import (
     InstallManager,
     JobState,
     PackageInstallJob,
-    PlasmoidInstallJob,
-    PlasmoidSource,
     TransactionPreview,
     failure_message,
     format_size,
@@ -49,7 +47,6 @@ class InstallRequest:
     label: str
     icon: str = ""
     package: str = ""
-    plasmoid: PlasmoidSource | None = None
     upgrade: bool = False
     repository: str = ""
 
@@ -92,10 +89,6 @@ def request_install(
             failure_message(Failure.OFFLINE),
         )
         not_started()
-        return
-
-    if request.plasmoid is not None:
-        _confirm_plasmoid(widget, request, on_started, not_started)
         return
 
     if is_pacman_locked():
@@ -283,43 +276,6 @@ def _confirm_upgrade(
         [
             ("cancel", _("Cancel"), Adw.ResponseAppearance.DEFAULT),
             ("upgrade", _("Update and Install"), Adw.ResponseAppearance.SUGGESTED),
-        ],
-        on_response,
-    )
-
-
-def _confirm_plasmoid(
-    widget: Gtk.Widget,
-    request: InstallRequest,
-    on_started: Callable[[InstallJob], None],
-    not_started: Callable[[], None],
-) -> None:
-    source = request.plasmoid
-    assert source is not None
-
-    def on_response(response: str) -> None:
-        if response != "install":
-            not_started()
-            return
-        job = PlasmoidInstallJob(source, request.label)
-        _start(widget, request, job, on_started, not_started)
-
-    show_alert(
-        widget,
-        _("Install %s?") % request.label,
-        _(
-            "%s is a Plasma widget and is not available as a package. It will be "
-            "downloaded from the official BigLinux repository on GitHub, checked "
-            "against a known checksum and installed for your user only."
-        )
-        % request.label
-        + "\n\n"
-        + _("No administrator password is required.")
-        + "\n\n"
-        + source.url,
-        [
-            ("cancel", _("Cancel"), Adw.ResponseAppearance.DEFAULT),
-            ("install", _("Install"), Adw.ResponseAppearance.SUGGESTED),
         ],
         on_response,
     )

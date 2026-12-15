@@ -68,7 +68,6 @@ class TestLocalization(unittest.TestCase):
 
     EXPECTED: ClassVar[dict] = {
         "pt_BR": {
-            "Applications to Install": "Opções para Instalar",
             "Hardware Management": "Gerenciamento de Hardware",
             "Text Narrator": "Narrador de Texto",
             "Install": "Instalar",
@@ -105,9 +104,7 @@ class TestLocalization(unittest.TestCase):
 
     def test_unknown_language_falls_back_to_english(self):
         t = self.translation("xx")
-        self.assertEqual(
-            t.gettext("Applications to Install"), "Applications to Install"
-        )
+        self.assertEqual(t.gettext("Text Narrator"), "Text Narrator")
 
     def test_every_catalog_is_compiled_and_current(self):
         for po in sorted((ROOT / "locale").glob("*.po")):

@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-welcome\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-01 06:50-0300\n"
+"POT-Creation-Date: 2026-12-05 00:25-0300\n"
 "PO-Revision-Date: 2026-10-03 09:00-0300\n"
 "Last-Translator: \n"
 "Language-Team: cs\n"
@@ -14,46 +14,44 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 
-#: usr/share/biglinux/welcome/widgets.py:53
+#: usr/share/biglinux/welcome/widgets.py:54
 msgid "OK"
 msgstr "OK"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/welcome_logo_page.py,
 # line: 248
-#: usr/share/biglinux/welcome/widgets.py:230
+#: usr/share/biglinux/welcome/widgets.py:261
 msgid "Kernel"
 msgstr "Jádro"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/welcome_logo_page.py,
 # line: 258
-#: usr/share/biglinux/welcome/widgets.py:231
+#: usr/share/biglinux/welcome/widgets.py:262
 msgid "Desktop"
 msgstr "Pracovní prostředí"
 
-#: usr/share/biglinux/welcome/widgets.py:231
-#: usr/share/biglinux/welcome/widgets.py:232
+#: usr/share/biglinux/welcome/widgets.py:262
+#: usr/share/biglinux/welcome/widgets.py:263
 msgid "Unknown"
 msgstr "Neznámé"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/main_testing.py, line: 439
-#: usr/share/biglinux/welcome/widgets.py:232
+#: usr/share/biglinux/welcome/widgets.py:263
 msgid "Display"
 msgstr "Displej"
 
-#: usr/share/biglinux/welcome/widgets.py:313
+#: usr/share/biglinux/welcome/widgets.py:344
 #, python-format
 msgid "QR code: %s"
 msgstr "QR kód: %s"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 237
-#: usr/share/biglinux/welcome/widgets.py:391
-#: usr/share/biglinux/welcome/apps_page.py:601
+#: usr/share/biglinux/welcome/widgets.py:422
 msgid "Could not open application"
 msgstr "Nelze otevřít aplikaci."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 228
-#: usr/share/biglinux/welcome/widgets.py:392
-#: usr/share/biglinux/welcome/apps_page.py:602
+#: usr/share/biglinux/welcome/widgets.py:423
 #, python-format
 msgid "Could not open %s. It may not be installed."
 msgstr "Nelze otevřít %s. Aplikace možná není nainstalovaná."
@@ -83,95 +81,90 @@ msgstr "Nelze otevřít %s. Aplikace možná není nainstalovaná."
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 240
 #
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 324
-#: usr/share/biglinux/welcome/widgets.py:482
+#: usr/share/biglinux/welcome/widgets.py:513
 msgid "installed"
 msgstr "nainstalováno"
 
-#: usr/share/biglinux/welcome/widgets.py:484
+#: usr/share/biglinux/welcome/widgets.py:515
 msgid "unavailable"
 msgstr "nedostupné"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 326
-#: usr/share/biglinux/welcome/widgets.py:486
+#: usr/share/biglinux/welcome/widgets.py:517
 msgid "not installed"
 msgstr "není nainstalováno"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 328
-#: usr/share/biglinux/welcome/widgets.py:488
+#: usr/share/biglinux/welcome/widgets.py:519
 msgid "default browser"
 msgstr "výchozí prohlížeč"
 
-#: usr/share/biglinux/welcome/widgets.py:511
+#: usr/share/biglinux/welcome/widgets.py:542
 #, python-format
 msgid "%s is not available in the configured repositories"
 msgstr "%s není k dispozici v nastavených repozitářích"
 
-#: usr/share/biglinux/welcome/widgets.py:514
-#: usr/share/biglinux/welcome/apps_page.py:440
+#: usr/share/biglinux/welcome/widgets.py:545
 #, python-format
 msgid "Install %s"
 msgstr "Nainstalovat %s"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 485
-#: usr/share/biglinux/welcome/widgets.py:643
+#: usr/share/biglinux/welcome/widgets.py:674
 #, python-format
 msgid "Installing %s…"
 msgstr "Instalace %s…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 491
-#: usr/share/biglinux/welcome/widgets.py:651
+#: usr/share/biglinux/welcome/widgets.py:682
 msgid "Preparing download…"
 msgstr "Připravuje se stahování…"
 
-#: usr/share/biglinux/welcome/widgets.py:671
+#: usr/share/biglinux/welcome/widgets.py:702
 msgid "Installation progress"
 msgstr "Průběh instalace"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 518
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 785
-#: usr/share/biglinux/welcome/widgets.py:683
-#: usr/share/biglinux/welcome/widgets.py:958
+#: usr/share/biglinux/welcome/widgets.py:714
+#: usr/share/biglinux/welcome/widgets.py:989
 msgid "View details"
 msgstr "Zobrazit podrobnosti"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 525
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 791
-#: usr/share/biglinux/welcome/widgets.py:690
-#: usr/share/biglinux/welcome/widgets.py:964
+#: usr/share/biglinux/welcome/widgets.py:721
+#: usr/share/biglinux/welcome/widgets.py:995
 msgid "Show installation details"
 msgstr "Zobrazit podrobnosti instalace"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 553
-#: usr/share/biglinux/welcome/widgets.py:718
+#: usr/share/biglinux/welcome/widgets.py:749
 msgid "Installation log output"
 msgstr "Výstup instalačního protokolu"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 572
-#: usr/share/biglinux/welcome/widgets.py:739
-#: usr/share/biglinux/welcome/apps_page.py:312
-#: usr/share/biglinux/welcome/install_flow.py:237
-#: usr/share/biglinux/welcome/install_flow.py:284
-#: usr/share/biglinux/welcome/install_flow.py:321
+#: usr/share/biglinux/welcome/widgets.py:770
+#: usr/share/biglinux/welcome/install_flow.py:230
+#: usr/share/biglinux/welcome/install_flow.py:277
 msgid "Cancel"
 msgstr "Zrušit"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 576
-#: usr/share/biglinux/welcome/widgets.py:744
+#: usr/share/biglinux/welcome/widgets.py:775
 msgid "Cancel installation"
 msgstr "Zrušit instalaci"
 
-#: usr/share/biglinux/welcome/widgets.py:749
-#: usr/share/biglinux/welcome/apps_page.py:453
+#: usr/share/biglinux/welcome/widgets.py:780
 msgid "Open"
 msgstr "Otevřít"
 
-#: usr/share/biglinux/welcome/widgets.py:753
-#: usr/share/biglinux/welcome/apps_page.py:455
+#: usr/share/biglinux/welcome/widgets.py:784
 #, python-format
 msgid "Open %s"
 msgstr "Otevřít %s"
 
-#: usr/share/biglinux/welcome/widgets.py:758
+#: usr/share/biglinux/welcome/widgets.py:789
 msgid "Done"
 msgstr "Hotovo"
 
@@ -200,131 +193,128 @@ msgstr "Hotovo"
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 581
 #
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 586
-#: usr/share/biglinux/welcome/widgets.py:763
+#: usr/share/biglinux/welcome/widgets.py:794
 msgid "Close installation panel"
 msgstr "Zavřít instalační panel"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 594
-#: usr/share/biglinux/welcome/widgets.py:771
-#: usr/share/biglinux/welcome/apps_page.py:302
+#: usr/share/biglinux/welcome/widgets.py:802
 #, python-format
 msgid "Installing %s"
 msgstr "Instalace %s"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 752
-#: usr/share/biglinux/welcome/widgets.py:815
-#: usr/share/biglinux/welcome/apps_page.py:556
+#: usr/share/biglinux/welcome/widgets.py:846
 msgid "Cannot cancel during installation"
 msgstr "Nelze zrušit během instalace"
 
-#: usr/share/biglinux/welcome/widgets.py:889
-#: usr/share/biglinux/welcome/window.py:495
+#: usr/share/biglinux/welcome/widgets.py:920
+#: usr/share/biglinux/welcome/window.py:492
 msgid "The application is ready to use."
 msgstr "Aplikace je připravena k použití."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 664
-#: usr/share/biglinux/welcome/widgets.py:890
+#: usr/share/biglinux/welcome/widgets.py:921
 #, python-format
 msgid "%s installed successfully!"
 msgstr "%s bylo úspěšně nainstalováno!"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 672
-#: usr/share/biglinux/welcome/widgets.py:899
+#: usr/share/biglinux/welcome/widgets.py:930
 #, python-format
 msgid "%s installed successfully"
 msgstr "%s bylo úspěšně nainstalováno"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 680
-#: usr/share/biglinux/welcome/widgets.py:907
+#: usr/share/biglinux/welcome/widgets.py:938
 #, python-format
 msgid "Failed to install %s"
 msgstr "Instalace %s se nezdařila."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 683
-#: usr/share/biglinux/welcome/widgets.py:911
+#: usr/share/biglinux/welcome/widgets.py:942
 msgid "Check the details below for more information."
 msgstr "Další informace najdete v podrobnostech níže."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 690
-#: usr/share/biglinux/welcome/widgets.py:919
+#: usr/share/biglinux/welcome/widgets.py:950
 #, python-format
 msgid "Installation of %s failed"
 msgstr "Instalace %s selhala"
 
-#: usr/share/biglinux/welcome/widgets.py:927
-#: usr/share/biglinux/welcome/widgets.py:937
+#: usr/share/biglinux/welcome/widgets.py:958
+#: usr/share/biglinux/welcome/widgets.py:968
 msgid "Installation cancelled"
 msgstr "Instalace zrušena"
 
-#: usr/share/biglinux/welcome/widgets.py:929
-#: usr/share/biglinux/welcome/install_flow.py:150
+#: usr/share/biglinux/welcome/widgets.py:960
+#: usr/share/biglinux/welcome/install_flow.py:143
 msgid "Authentication was cancelled. Nothing was installed."
 msgstr "Ověření bylo zrušeno. Nic nebylo nainstalováno."
 
-#: usr/share/biglinux/welcome/widgets.py:931
+#: usr/share/biglinux/welcome/widgets.py:962
 msgid "Nothing was installed."
 msgstr "Nic nebylo nainstalováno."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 785
-#: usr/share/biglinux/welcome/widgets.py:958
+#: usr/share/biglinux/welcome/widgets.py:989
 msgid "Hide details"
 msgstr "Skrýt podrobnosti"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 789
-#: usr/share/biglinux/welcome/widgets.py:962
+#: usr/share/biglinux/welcome/widgets.py:993
 msgid "Hide installation details"
 msgstr "Skrýt podrobnosti instalace"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 798
-#: usr/share/biglinux/welcome/widgets.py:971
+#: usr/share/biglinux/welcome/widgets.py:1002
 msgid "Cancelling…"
 msgstr "Rušení…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 799
-#: usr/share/biglinux/welcome/widgets.py:972
-#: usr/share/biglinux/welcome/apps_page.py:561
-#: usr/share/biglinux/welcome/install_backend.py:725
+#: usr/share/biglinux/welcome/widgets.py:1003
+#: usr/share/biglinux/welcome/install_backend.py:710
 msgid "Cancelling installation…"
 msgstr "Rušení instalace…"
 
-#: usr/share/biglinux/welcome/window.py:94
+#: usr/share/biglinux/welcome/window.py:93
 msgid "About BigLinux Welcome"
 msgstr "O aplikaci BigLinux Welcome"
 
+#: usr/share/biglinux/welcome/window.py:95
 #: usr/share/biglinux/welcome/window.py:96
-#: usr/share/biglinux/welcome/window.py:97
 msgid "Main Menu"
 msgstr "Hlavní nabídka"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 155
-#: usr/share/biglinux/welcome/window.py:181
+#: usr/share/biglinux/welcome/window.py:178
 msgid "In search of the perfect system!"
 msgstr "Hledáme dokonalý systém!"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/main_testing.py, line: 763
-#: usr/share/biglinux/welcome/window.py:185
+#: usr/share/biglinux/welcome/window.py:182
 msgid "Welcome to your new system"
 msgstr "Vítejte ve svém novém systému"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 316
-#: usr/share/biglinux/welcome/window.py:306
+#: usr/share/biglinux/welcome/window.py:303
 msgid "Changing default browser"
 msgstr "Změna výchozího prohlížeče"
 
-#: usr/share/biglinux/welcome/window.py:394
+#: usr/share/biglinux/welcome/window.py:391
 msgid "Close"
 msgstr "Zavřít"
 
-#: usr/share/biglinux/welcome/window.py:397
+#: usr/share/biglinux/welcome/window.py:394
 msgid "Open Pamac"
 msgstr "Otevřít Pamac"
 
-#: usr/share/biglinux/welcome/window.py:409
+#: usr/share/biglinux/welcome/window.py:406
 #, python-format
 msgid "%s is not available"
 msgstr "%s není k dispozici"
 
-#: usr/share/biglinux/welcome/window.py:411
+#: usr/share/biglinux/welcome/window.py:408
 #, python-format
 msgid ""
 "%s is not in the configured repositories, so it cannot be installed safely "
@@ -336,62 +326,62 @@ msgstr ""
 "balíčky pocházejí."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 399
-#: usr/share/biglinux/welcome/window.py:438
+#: usr/share/biglinux/welcome/window.py:435
 #, python-format
 msgid "Setting %s as default…"
 msgstr "Nastavení %s jako výchozí…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 412
-#: usr/share/biglinux/welcome/window.py:451
+#: usr/share/biglinux/welcome/window.py:448
 #, python-format
 msgid "%s set as default"
 msgstr "%s nastaveno jako výchozí"
 
-#: usr/share/biglinux/welcome/window.py:488
+#: usr/share/biglinux/welcome/window.py:485
 msgid "Setting it as your default browser…"
 msgstr "Nastavování jako výchozího prohlížeče…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 663
-#: usr/share/biglinux/welcome/window.py:493
+#: usr/share/biglinux/welcome/window.py:490
 msgid "It has been set as your default browser."
 msgstr "Byl nastaven jako váš výchozí prohlížeč."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/main.py, line: 57
-#: usr/share/biglinux/welcome/window.py:533
+#: usr/share/biglinux/welcome/window.py:530
 msgid "Show on startup"
 msgstr "Zobrazit při spuštění"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 574
-#: usr/share/biglinux/welcome/window.py:540
+#: usr/share/biglinux/welcome/window.py:537
 msgid "Welcome"
 msgstr "Vítejte"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 595
+#: usr/share/biglinux/welcome/window.py:551
 #: usr/share/biglinux/welcome/window.py:554
-#: usr/share/biglinux/welcome/window.py:557
 msgid "Previous page"
 msgstr "Předchozí stránka"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 607
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 633
-#: usr/share/biglinux/welcome/window.py:568
-#: usr/share/biglinux/welcome/window.py:570
-#: usr/share/biglinux/welcome/window.py:617
-#: usr/share/biglinux/welcome/window.py:619
+#: usr/share/biglinux/welcome/window.py:565
+#: usr/share/biglinux/welcome/window.py:567
+#: usr/share/biglinux/welcome/window.py:614
+#: usr/share/biglinux/welcome/window.py:616
 msgid "Next page"
 msgstr "Další stránka"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/main_testing.py, line: 951
+#: usr/share/biglinux/welcome/window.py:602
 #: usr/share/biglinux/welcome/window.py:605
-#: usr/share/biglinux/welcome/window.py:608
 msgid "Get Started"
 msgstr "Začít"
 
-#: usr/share/biglinux/welcome/window.py:670
+#: usr/share/biglinux/welcome/window.py:662
 msgid "An installation is in progress"
 msgstr "Probíhá instalace"
 
-#: usr/share/biglinux/welcome/window.py:672
+#: usr/share/biglinux/welcome/window.py:664
 msgid ""
 "If you close the window now, the installation will continue in the "
 "background, but you will not see its result."
@@ -399,212 +389,169 @@ msgstr ""
 "Pokud nyní zavřete okno, instalace bude pokračovat na pozadí, ale neuvidíte "
 "její výsledek."
 
-#: usr/share/biglinux/welcome/window.py:676
+#: usr/share/biglinux/welcome/window.py:668
 msgid "Keep Open"
 msgstr "Nechat otevřené"
 
-#: usr/share/biglinux/welcome/window.py:677
+#: usr/share/biglinux/welcome/window.py:669
 msgid "Close Anyway"
 msgstr "Přesto zavřít"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:13
-msgid ""
-"Access different artificial intelligence services directly from KDE Plasma."
-msgstr "Využívejte různé služby umělé inteligence přímo z KDE Plasma."
-
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 13
-#: usr/share/biglinux/welcome/translatable_strings.py:14
+#: usr/share/biglinux/welcome/translatable_strings.py:13
 msgid "Accessibility"
 msgstr "Přístupnost"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 13
-#: usr/share/biglinux/welcome/translatable_strings.py:15
+#: usr/share/biglinux/welcome/translatable_strings.py:14
 msgid "AppStore"
 msgstr "App Store"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:16
-msgid "Applications to Install"
-msgstr "Aplikace k instalaci"
-
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 15
-#: usr/share/biglinux/welcome/translatable_strings.py:17
+#: usr/share/biglinux/welcome/translatable_strings.py:15
 msgid "Ashy Terminal"
 msgstr "Ashy Terminal"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 14
-#: usr/share/biglinux/welcome/translatable_strings.py:18
+#: usr/share/biglinux/welcome/translatable_strings.py:16
 msgid "Audio Converter"
 msgstr "Převodník zvuku"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:19
-msgid "Big Advogados"
-msgstr "Big Advogados"
-
-#: usr/share/biglinux/welcome/translatable_strings.py:20
-msgid "Big Game Mode"
-msgstr "Big Game Mode"
-
-#: usr/share/biglinux/welcome/translatable_strings.py:21
-msgid "Big Remote Play"
-msgstr "Big Remote Play"
-
-#: usr/share/biglinux/welcome/translatable_strings.py:22
-msgid "BigCam"
-msgstr "BigCam"
-
-#: usr/share/biglinux/welcome/translatable_strings.py:23
-msgid "BigLinux Body Tracker"
-msgstr "BigLinux Body Tracker"
-
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 15
-#: usr/share/biglinux/welcome/translatable_strings.py:24
+#: usr/share/biglinux/welcome/translatable_strings.py:17
 msgid "BigLinux Info"
 msgstr "Informace o BigLinuxu"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 16
-#: usr/share/biglinux/welcome/translatable_strings.py:25
+#: usr/share/biglinux/welcome/translatable_strings.py:18
 msgid "BigLinux Settings"
 msgstr "Nastavení BigLinuxu"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:26
+#: usr/share/biglinux/welcome/translatable_strings.py:19
 msgid "BigSound"
 msgstr "BigSound"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 16
-#: usr/share/biglinux/welcome/translatable_strings.py:27
+#: usr/share/biglinux/welcome/translatable_strings.py:20
 msgid "Brave"
 msgstr "Brave"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:28
-msgid "ChatAI"
-msgstr "ChatAI"
-
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 16
-#: usr/share/biglinux/welcome/translatable_strings.py:29
+#: usr/share/biglinux/welcome/translatable_strings.py:21
 msgid "Choose Your Avatar"
 msgstr "Vyberte si svůj avatar"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 17
-#: usr/share/biglinux/welcome/translatable_strings.py:30
+#: usr/share/biglinux/welcome/translatable_strings.py:22
 msgid "Choose your default browser"
 msgstr "Vyberte si svůj výchozí prohlížeč"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 19
-#: usr/share/biglinux/welcome/translatable_strings.py:31
+#: usr/share/biglinux/welcome/translatable_strings.py:23
 msgid "Chrome"
 msgstr "Chrome"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 20
-#: usr/share/biglinux/welcome/translatable_strings.py:32
+#: usr/share/biglinux/welcome/translatable_strings.py:24
 msgid "Chromium"
 msgstr "Chromium"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 19
-#: usr/share/biglinux/welcome/translatable_strings.py:33
+#: usr/share/biglinux/welcome/translatable_strings.py:25
 msgid "Control Center"
 msgstr "Ovládací centrum"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:34
-msgid ""
-"Discover and install powerful applications created for BigLinux. Enhance "
-"gaming, remote access, multimedia, productivity, and accessibility with just "
-"one click."
-msgstr ""
-"Objevte a nainstalujte výkonné aplikace vytvořené pro BigLinux. Vylepšete "
-"hraní, vzdálený přístup, multimédia, produktivitu a přístupnost jediným "
-"kliknutím."
-
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 20
-#: usr/share/biglinux/welcome/translatable_strings.py:35
+#: usr/share/biglinux/welcome/translatable_strings.py:26
 msgid "Discover some features"
 msgstr "Objevte některé funkce"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 21
-#: usr/share/biglinux/welcome/translatable_strings.py:36
+#: usr/share/biglinux/welcome/translatable_strings.py:27
 msgid "Display Settings"
 msgstr "Nastavení zobrazení"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 22
-#: usr/share/biglinux/welcome/translatable_strings.py:37
+#: usr/share/biglinux/welcome/translatable_strings.py:28
 msgid "Donate"
 msgstr "Darovat"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 23
-#: usr/share/biglinux/welcome/translatable_strings.py:38
+#: usr/share/biglinux/welcome/translatable_strings.py:29
 msgid "Donation and Social Networks"
 msgstr "Dary a sociální sítě"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 24
-#: usr/share/biglinux/welcome/translatable_strings.py:39
+#: usr/share/biglinux/welcome/translatable_strings.py:30
 msgid "Driver Installation and Hardware Information"
 msgstr "Instalace ovladačů a informace o hardwaru"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 29
-#: usr/share/biglinux/welcome/translatable_strings.py:40
+#: usr/share/biglinux/welcome/translatable_strings.py:31
 msgid "Edge"
 msgstr "Edge"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 30
-#: usr/share/biglinux/welcome/translatable_strings.py:41
+#: usr/share/biglinux/welcome/translatable_strings.py:32
 msgid "Falkon"
 msgstr "Falkon"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 35
-#: usr/share/biglinux/welcome/translatable_strings.py:42
+#: usr/share/biglinux/welcome/translatable_strings.py:33
 msgid "Family Safety"
 msgstr "Rodinná bezpečnost"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 26
-#: usr/share/biglinux/welcome/translatable_strings.py:43
+#: usr/share/biglinux/welcome/translatable_strings.py:34
 msgid "Firefox"
 msgstr "Firefox"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 27
-#: usr/share/biglinux/welcome/translatable_strings.py:44
+#: usr/share/biglinux/welcome/translatable_strings.py:35
 msgid "Forum"
 msgstr "Fórum"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:45
+#: usr/share/biglinux/welcome/translatable_strings.py:36
 msgid "Hardware Management"
 msgstr "Správa hardwaru"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 29
-#: usr/share/biglinux/welcome/translatable_strings.py:46
+#: usr/share/biglinux/welcome/translatable_strings.py:37
 msgid "Initial Settings"
 msgstr "Počáteční nastavení"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 31
-#: usr/share/biglinux/welcome/translatable_strings.py:47
+#: usr/share/biglinux/welcome/translatable_strings.py:38
 msgid "KDE Connect"
 msgstr "KDE Connect"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 32
-#: usr/share/biglinux/welcome/translatable_strings.py:48
+#: usr/share/biglinux/welcome/translatable_strings.py:39
 msgid ""
 "KDE Connect is an application that facilitates wireless communication and "
 "data transfer between devices on local networks. Available on the Google "
@@ -616,98 +563,74 @@ msgstr ""
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 33
-#: usr/share/biglinux/welcome/translatable_strings.py:49
+#: usr/share/biglinux/welcome/translatable_strings.py:40
 msgid "Language Packs"
 msgstr "Jazykové balíčky"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:50
-msgid ""
-"Legal toolkit for Brazilian lawyers: digital certificates (A1/A3), PDF "
-"signing, WebSigner, and access to court systems."
-msgstr ""
-"Právnické nástroje pro brazilské advokáty: digitální certifikáty (A1/A3), "
-"podepisování PDF, WebSigner a přístup k soudním systémům."
-
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 38
-#: usr/share/biglinux/welcome/translatable_strings.py:51
+#: usr/share/biglinux/welcome/translatable_strings.py:41
 msgid "Librewolf"
 msgstr "Librewolf"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:52
+#: usr/share/biglinux/welcome/translatable_strings.py:42
 msgid ""
 "Manage drivers, firmware, and kernels, and check information about your "
 "hardware."
 msgstr ""
 "Spravujte ovladače, firmware a jádra a zobrazujte informace o svém hardwaru."
 
-#: usr/share/biglinux/welcome/translatable_strings.py:53
-msgid ""
-"Manage webcams, video sources, and multimedia features in one central "
-"interface."
-msgstr ""
-"Spravujte webkamery, zdroje videa a multimediální funkce v jednom centrálním "
-"rozhraní."
-
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 43
-#: usr/share/biglinux/welcome/translatable_strings.py:54
+#: usr/share/biglinux/welcome/translatable_strings.py:43
 msgid "Network Info"
 msgstr "Informace o síti"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 35
-#: usr/share/biglinux/welcome/translatable_strings.py:55
+#: usr/share/biglinux/welcome/translatable_strings.py:44
 msgid "OCR to PDF"
 msgstr "OCR do PDF"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 48
-#: usr/share/biglinux/welcome/translatable_strings.py:56
+#: usr/share/biglinux/welcome/translatable_strings.py:45
 msgid "Open Parental Controls"
 msgstr "Otevřít rodičovskou kontrolu"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 41
-#: usr/share/biglinux/welcome/translatable_strings.py:57
+#: usr/share/biglinux/welcome/translatable_strings.py:46
 msgid "Opera"
 msgstr "Opera"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:58
-msgid ""
-"Optimize your games with performance profiles, graphics features, "
-"monitoring, and advanced settings."
-msgstr ""
-"Optimalizujte své hry pomocí výkonnostních profilů, grafických funkcí, "
-"monitorování a pokročilých nastavení."
-
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 36
-#: usr/share/biglinux/welcome/translatable_strings.py:59
+#: usr/share/biglinux/welcome/translatable_strings.py:47
 msgid "Our platform is collaborative, join this evolution."
 msgstr "Naše platforma vzniká díky spolupráci. Připojte se k jejímu rozvoji."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 14
-#: usr/share/biglinux/welcome/translatable_strings.py:60
+#: usr/share/biglinux/welcome/translatable_strings.py:48
 msgid "Pamac"
 msgstr "Pamac"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 37
-#: usr/share/biglinux/welcome/translatable_strings.py:61
+#: usr/share/biglinux/welcome/translatable_strings.py:49
 msgid "PlayStore"
 msgstr "Play Store"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 38
-#: usr/share/biglinux/welcome/translatable_strings.py:62
+#: usr/share/biglinux/welcome/translatable_strings.py:50
 msgid "Printers"
 msgstr "Tiskárny"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 53
-#: usr/share/biglinux/welcome/translatable_strings.py:63
+#: usr/share/biglinux/welcome/translatable_strings.py:51
 msgid ""
 "Protect your children online. Set up supervised accounts, screen time, and "
 "content filters."
@@ -715,55 +638,47 @@ msgstr ""
 "Chraňte své děti na internetu. Nastavte účty pod dohledem, čas u obrazovky a "
 "filtry obsahu."
 
-#: usr/share/biglinux/welcome/translatable_strings.py:64
+#: usr/share/biglinux/welcome/translatable_strings.py:52
 msgid "Restore Points"
 msgstr "Body obnovení"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 50
-#: usr/share/biglinux/welcome/translatable_strings.py:65
+#: usr/share/biglinux/welcome/translatable_strings.py:53
 msgid "Session and Themes"
 msgstr "Relace a motivy"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 40
-#: usr/share/biglinux/welcome/translatable_strings.py:66
+#: usr/share/biglinux/welcome/translatable_strings.py:54
 msgid "Set your default browser."
 msgstr "Nastavte svůj výchozí prohlížeč."
 
-#: usr/share/biglinux/welcome/translatable_strings.py:67
-msgid "Share and play games remotely with other devices and friends."
-msgstr "Sdílejte hry a hrajte vzdáleně s přáteli i na dalších zařízeních."
-
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 40
-#: usr/share/biglinux/welcome/translatable_strings.py:68
+#: usr/share/biglinux/welcome/translatable_strings.py:55
 msgid "Telegram"
 msgstr "Telegram"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:69
+#: usr/share/biglinux/welcome/translatable_strings.py:56
 msgid "Text Narrator"
 msgstr "Předčítač textu"
 
-#: usr/share/biglinux/welcome/translatable_strings.py:70
-msgid "Use movements captured by your webcam to control your computer."
-msgstr "Ovládejte počítač pohyby snímanými webkamerou."
-
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 50
-#: usr/share/biglinux/welcome/translatable_strings.py:71
+#: usr/share/biglinux/welcome/translatable_strings.py:57
 msgid "Video Converter"
 msgstr "Převodník videa"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 48
-#: usr/share/biglinux/welcome/translatable_strings.py:72
+#: usr/share/biglinux/welcome/translatable_strings.py:58
 msgid "Vivaldi"
 msgstr "Vivaldi"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 42
-#: usr/share/biglinux/welcome/translatable_strings.py:73
+#: usr/share/biglinux/welcome/translatable_strings.py:59
 msgid ""
 "We provide comprehensive settings for you to select in an extremely simple "
 "way."
@@ -771,19 +686,19 @@ msgstr "Nabízíme širokou škálu nastavení, ze kterých si snadno vyberete."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 43
-#: usr/share/biglinux/welcome/translatable_strings.py:74
+#: usr/share/biglinux/welcome/translatable_strings.py:60
 msgid "WebApps"
 msgstr "Webové aplikace"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 44
-#: usr/share/biglinux/welcome/translatable_strings.py:75
+#: usr/share/biglinux/welcome/translatable_strings.py:61
 msgid "YouTube"
 msgstr "YouTube"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 45
-#: usr/share/biglinux/welcome/translatable_strings.py:76
+#: usr/share/biglinux/welcome/translatable_strings.py:62
 msgid ""
 "Your donation is very important for the project and follow us on social "
 "media."
@@ -793,252 +708,110 @@ msgstr ""
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/translatable_strings.py,
 # line: 59
-#: usr/share/biglinux/welcome/translatable_strings.py:77
+#: usr/share/biglinux/welcome/translatable_strings.py:63
 msgid "Zen Browser"
 msgstr "Zen Browser"
 
-#: usr/share/biglinux/welcome/app.py:81
+#: usr/share/biglinux/welcome/app.py:91
 msgid "Initial setup and feature introduction for BigLinux"
 msgstr "Počáteční nastavení a představení funkcí BigLinuxu"
 
-#: usr/share/biglinux/welcome/app.py:84
+#: usr/share/biglinux/welcome/app.py:94
 msgid "Source code"
 msgstr "Zdrojový kód"
 
-#: usr/share/biglinux/welcome/apps_page.py:160
-msgid "Checking…"
-msgstr "Kontrola…"
-
-#: usr/share/biglinux/welcome/apps_page.py:161
-msgid "Not installed"
-msgstr "Nenainstalováno"
-
-#: usr/share/biglinux/welcome/apps_page.py:162
-msgid "Installing"
-msgstr "Instalace"
-
-#: usr/share/biglinux/welcome/apps_page.py:163
-#: usr/share/biglinux/welcome/install_backend.py:1180
-msgid "Installed"
-msgstr "Nainstalováno"
-
-#: usr/share/biglinux/welcome/apps_page.py:164
-msgid "Installation failed"
-msgstr "Instalace selhala"
-
-#: usr/share/biglinux/welcome/apps_page.py:165
-msgid "Update available"
-msgstr "Dostupná aktualizace"
-
-#: usr/share/biglinux/welcome/apps_page.py:166
-msgid "Unavailable"
-msgstr "Nedostupné"
-
-#: usr/share/biglinux/welcome/apps_page.py:167
-msgid "Requires KDE Plasma"
-msgstr "Vyžaduje KDE Plasma"
-
-#: usr/share/biglinux/welcome/apps_page.py:317
-#, python-format
-msgid "Cancel installation of %s"
-msgstr "Zrušit instalaci %s"
-
-#: usr/share/biglinux/welcome/apps_page.py:369
-msgid "Details"
-msgstr "Podrobnosti"
-
-#: usr/share/biglinux/welcome/apps_page.py:374
-#, python-format
-msgid "Show installation details for %s"
-msgstr "Zobrazit podrobnosti instalace %s"
-
-#: usr/share/biglinux/welcome/apps_page.py:425
-#: usr/share/biglinux/welcome/install_flow.py:285
-msgid "Update and Install"
-msgstr "Aktualizovat a nainstalovat"
-
-#: usr/share/biglinux/welcome/apps_page.py:427
-msgid "Try Again"
-msgstr "Zkusit znovu"
-
-#: usr/share/biglinux/welcome/apps_page.py:429
-#, python-format
-msgid "Try again to install %s"
-msgstr "Zkusit znovu nainstalovat %s"
-
-#: usr/share/biglinux/welcome/apps_page.py:434
-#: usr/share/biglinux/welcome/apps_page.py:466
-#: usr/share/biglinux/welcome/install_flow.py:82
-#: usr/share/biglinux/welcome/install_flow.py:134
-msgid "Another installation is in progress"
-msgstr "Probíhá jiná instalace"
-
-#: usr/share/biglinux/welcome/apps_page.py:438
-#: usr/share/biglinux/welcome/install_flow.py:238
-#: usr/share/biglinux/welcome/install_flow.py:322
-#: usr/share/biglinux/welcome/install_flow.py:407
-msgid "Install"
-msgstr "Nainstalovat"
-
-#: usr/share/biglinux/welcome/apps_page.py:442
-msgid "Update"
-msgstr "Aktualizovat"
-
-#: usr/share/biglinux/welcome/apps_page.py:444
-#, python-format
-msgid "Update %s"
-msgstr "Aktualizovat %s"
-
-#: usr/share/biglinux/welcome/apps_page.py:447
-msgid "Added to Panel"
-msgstr "Přidáno na panel"
-
-#: usr/share/biglinux/welcome/apps_page.py:450
-msgid "Add to Panel"
-msgstr "Přidat na panel"
-
-#: usr/share/biglinux/welcome/apps_page.py:451
-#, python-format
-msgid "Add %s to the panel"
-msgstr "Přidat %s na panel"
-
-#: usr/share/biglinux/welcome/apps_page.py:478
-msgid "Not available in the configured repositories"
-msgstr "Není k dispozici v nastavených repozitářích"
-
-#: usr/share/biglinux/welcome/apps_page.py:480
-msgid "Plasma widget for KDE Plasma 6"
-msgstr "Widget pro KDE Plasma 6"
-
-#: usr/share/biglinux/welcome/apps_page.py:482
-msgid "Plasma widget"
-msgstr "Widget Plasma"
-
-#: usr/share/biglinux/welcome/apps_page.py:532
-#: usr/share/biglinux/welcome/install_backend.py:739
-msgid "Waiting for authentication…"
-msgstr "Čekání na ověření…"
-
-#: usr/share/biglinux/welcome/apps_page.py:607
-msgid "Opening…"
-msgstr "Otevírání…"
-
-#: usr/share/biglinux/welcome/apps_page.py:620
-#, python-format
-msgid "Could not add %s to the panel"
-msgstr "Nepodařilo se přidat %s na panel"
-
-#: usr/share/biglinux/welcome/apps_page.py:621
-#, python-format
-msgid "Right-click the panel, choose “Add Widgets…” and search for %s."
-msgstr ""
-"Klikněte pravým tlačítkem na panel, zvolte „Přidat widgety…“ a vyhledejte %s."
-
-#: usr/share/biglinux/welcome/apps_page.py:631
-#, python-format
-msgid "%s was added to the panel."
-msgstr "Widget %s byl přidán na panel."
-
-#: usr/share/biglinux/welcome/apps_page.py:644
-msgid "You are offline. Connect to the internet to install applications."
-msgstr "Jste offline. Chcete-li instalovat aplikace, připojte se k internetu."
-
-#: usr/share/biglinux/welcome/install_backend.py:274
-#: usr/share/biglinux/welcome/install_backend.py:499
+#: usr/share/biglinux/welcome/install_backend.py:259
+#: usr/share/biglinux/welcome/install_backend.py:484
 msgid "This package is not allowed."
 msgstr "Tento balíček není povolen."
 
-#: usr/share/biglinux/welcome/install_backend.py:387
+#: usr/share/biglinux/welcome/install_backend.py:372
 msgid "Synchronizing databases…"
 msgstr "Synchronizace databází…"
 
-#: usr/share/biglinux/welcome/install_backend.py:388
+#: usr/share/biglinux/welcome/install_backend.py:373
 msgid "Resolving dependencies…"
 msgstr "Řešení závislostí…"
 
-#: usr/share/biglinux/welcome/install_backend.py:389
-#: usr/share/biglinux/welcome/install_backend.py:394
+#: usr/share/biglinux/welcome/install_backend.py:374
+#: usr/share/biglinux/welcome/install_backend.py:379
 msgid "Checking for conflicts…"
 msgstr "Kontrola konfliktů…"
 
-#: usr/share/biglinux/welcome/install_backend.py:390
-#: usr/share/biglinux/welcome/install_backend.py:1031
-#: usr/share/biglinux/welcome/install_backend.py:1115
+#: usr/share/biglinux/welcome/install_backend.py:375
 msgid "Downloading packages…"
 msgstr "Stahování balíčků…"
 
-#: usr/share/biglinux/welcome/install_backend.py:391
+#: usr/share/biglinux/welcome/install_backend.py:376
 msgid "Verifying signatures…"
 msgstr "Ověřování podpisů…"
 
-#: usr/share/biglinux/welcome/install_backend.py:392
-#: usr/share/biglinux/welcome/install_backend.py:1038
+#: usr/share/biglinux/welcome/install_backend.py:377
 msgid "Verifying integrity…"
 msgstr "Ověřování integrity…"
 
-#: usr/share/biglinux/welcome/install_backend.py:393
+#: usr/share/biglinux/welcome/install_backend.py:378
 msgid "Loading packages…"
 msgstr "Načítání balíčků…"
 
-#: usr/share/biglinux/welcome/install_backend.py:395
+#: usr/share/biglinux/welcome/install_backend.py:380
 msgid "Checking disk space…"
 msgstr "Kontrola místa na disku…"
 
-#: usr/share/biglinux/welcome/install_backend.py:396
+#: usr/share/biglinux/welcome/install_backend.py:381
 msgid "Applying changes…"
 msgstr "Provádění změn…"
 
-#: usr/share/biglinux/welcome/install_backend.py:397
-#: usr/share/biglinux/welcome/install_backend.py:1054
+#: usr/share/biglinux/welcome/install_backend.py:382
 msgid "Installing…"
 msgstr "Instalace…"
 
-#: usr/share/biglinux/welcome/install_backend.py:398
+#: usr/share/biglinux/welcome/install_backend.py:383
 msgid "Upgrading…"
 msgstr "Aktualizace…"
 
-#: usr/share/biglinux/welcome/install_backend.py:399
+#: usr/share/biglinux/welcome/install_backend.py:384
 msgid "Running post-install hooks…"
 msgstr "Spouštění poinstalačních úloh…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 763
-#: usr/share/biglinux/welcome/install_backend.py:430
+#: usr/share/biglinux/welcome/install_backend.py:415
 #, python-brace-format
 msgid "Downloading {name}…"
 msgstr "Stahování {name}…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 775
-#: usr/share/biglinux/welcome/install_backend.py:437
+#: usr/share/biglinux/welcome/install_backend.py:422
 #, python-brace-format
 msgid "Downloading… {pct}% ({speed})"
 msgstr "Stahování… {pct}% ({speed})"
 
-#: usr/share/biglinux/welcome/install_backend.py:470
+#: usr/share/biglinux/welcome/install_backend.py:455
 msgid ""
 "Authentication failed. Administrator permission is required to install "
 "applications."
 msgstr "Ověření selhalo. K instalaci aplikací jsou potřeba oprávnění správce."
 
-#: usr/share/biglinux/welcome/install_backend.py:473
+#: usr/share/biglinux/welcome/install_backend.py:458
 msgid ""
 "Another program is using the package manager. Wait for it to finish and try "
 "again."
 msgstr ""
 "Správce balíčků používá jiný program. Počkejte, až skončí, a zkuste to znovu."
 
-#: usr/share/biglinux/welcome/install_backend.py:476
+#: usr/share/biglinux/welcome/install_backend.py:461
 msgid "No internet connection. Connect to the internet and try again."
 msgstr ""
 "Žádné připojení k internetu. Připojte se k internetu a zkuste to znovu."
 
-#: usr/share/biglinux/welcome/install_backend.py:479
+#: usr/share/biglinux/welcome/install_backend.py:464
 msgid ""
 "Could not download the packages. Check your internet connection and try "
 "again."
 msgstr ""
 "Balíčky nelze stáhnout. Zkontrolujte připojení k internetu a zkuste to znovu."
 
-#: usr/share/biglinux/welcome/install_backend.py:482
+#: usr/share/biglinux/welcome/install_backend.py:467
 msgid ""
 "The package lists are out of date, so the mirrors no longer have the "
 "requested files. Update the system and try again."
@@ -1046,107 +819,103 @@ msgstr ""
 "Seznamy balíčků jsou zastaralé, a zrcadla proto již nemají požadované "
 "soubory. Aktualizujte systém a zkuste to znovu."
 
-#: usr/share/biglinux/welcome/install_backend.py:485
+#: usr/share/biglinux/welcome/install_backend.py:470
 msgid "There is not enough free disk space to install this application."
 msgstr "Na disku není dostatek volného místa pro instalaci této aplikace."
 
-#: usr/share/biglinux/welcome/install_backend.py:487
+#: usr/share/biglinux/welcome/install_backend.py:472
 msgid "The package was not found in the configured repositories."
 msgstr "Balíček nebyl v nastavených repozitářích nalezen."
 
-#: usr/share/biglinux/welcome/install_backend.py:488
+#: usr/share/biglinux/welcome/install_backend.py:473
 msgid "Some dependencies could not be resolved."
 msgstr "Některé závislosti nelze vyřešit."
 
-#: usr/share/biglinux/welcome/install_backend.py:489
+#: usr/share/biglinux/welcome/install_backend.py:474
 msgid "The package conflicts with software already installed."
 msgstr "Balíček je v konfliktu s již nainstalovaným softwarem."
 
-#: usr/share/biglinux/welcome/install_backend.py:491
+#: usr/share/biglinux/welcome/install_backend.py:476
 msgid ""
 "A package signature could not be verified. The keyring may need to be "
 "updated."
 msgstr "Podpis balíčku nelze ověřit. Možná je potřeba aktualizovat klíčenku."
 
-#: usr/share/biglinux/welcome/install_backend.py:494
+#: usr/share/biglinux/welcome/install_backend.py:479
 msgid ""
 "The downloaded files did not pass the integrity check. Nothing was installed."
 msgstr ""
 "Stažené soubory neprošly kontrolou integrity. Nic nebylo nainstalováno."
 
-#: usr/share/biglinux/welcome/install_backend.py:497
+#: usr/share/biglinux/welcome/install_backend.py:482
 msgid ""
 "The installation finished, but the application could not be found on the "
 "system."
 msgstr "Instalace byla dokončena, ale aplikaci se v systému nepodařilo najít."
 
-#: usr/share/biglinux/welcome/install_backend.py:501
+#: usr/share/biglinux/welcome/install_backend.py:486
 msgid "This application is not supported on the current desktop."
 msgstr "Tato aplikace není v aktuálním pracovním prostředí podporována."
 
-#: usr/share/biglinux/welcome/install_backend.py:504
+#: usr/share/biglinux/welcome/install_backend.py:489
 msgid "The installation failed. See the details for more information."
 msgstr "Instalace selhala. Další informace najdete v podrobnostech."
 
-#: usr/share/biglinux/welcome/install_backend.py:757
+#: usr/share/biglinux/welcome/install_backend.py:724
+msgid "Waiting for authentication…"
+msgstr "Čekání na ověření…"
+
+#: usr/share/biglinux/welcome/install_backend.py:742
 msgid "The installer did not finish in time."
 msgstr "Instalační program nedokončil práci včas."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 522
-#: usr/share/biglinux/welcome/install_backend.py:791
+#: usr/share/biglinux/welcome/install_backend.py:776
 msgid "Still working…"
 msgstr "Stále pracuje…"
 
-#: usr/share/biglinux/welcome/install_backend.py:806
+#: usr/share/biglinux/welcome/install_backend.py:791
 msgid "Preparing installation…"
 msgstr "Příprava instalace…"
 
-#: usr/share/biglinux/welcome/install_backend.py:1026
-msgid "kpackagetool6 was not found."
-msgstr "Program kpackagetool6 nebyl nalezen."
+#: usr/share/biglinux/welcome/install_flow.py:79
+#: usr/share/biglinux/welcome/install_flow.py:127
+msgid "Another installation is in progress"
+msgstr "Probíhá jiná instalace"
 
-#: usr/share/biglinux/welcome/install_backend.py:1081
-msgid "Adding to the panel…"
-msgstr "Přidávání na panel…"
-
-#: usr/share/biglinux/welcome/install_backend.py:1117
-#, python-brace-format
-msgid "Downloaded {size}"
-msgstr "Staženo: {size}"
-
-#: usr/share/biglinux/welcome/install_flow.py:83
-#: usr/share/biglinux/welcome/install_flow.py:135
+#: usr/share/biglinux/welcome/install_flow.py:80
+#: usr/share/biglinux/welcome/install_flow.py:128
 msgid "Wait for the current installation to finish, then try again."
 msgstr "Počkejte na dokončení aktuální instalace a zkuste to znovu."
 
-#: usr/share/biglinux/welcome/install_flow.py:91
-#: usr/share/biglinux/welcome/install_flow.py:104
-#: usr/share/biglinux/welcome/install_flow.py:200
+#: usr/share/biglinux/welcome/install_flow.py:88
+#: usr/share/biglinux/welcome/install_flow.py:97
+#: usr/share/biglinux/welcome/install_flow.py:193
 #, python-format
 msgid "Could not install %s"
 msgstr "Nepodařilo se nainstalovat %s"
 
-#: usr/share/biglinux/welcome/install_flow.py:147
+#: usr/share/biglinux/welcome/install_flow.py:140
 #, python-format
 msgid "%s was installed successfully."
 msgstr "Aplikace %s byla úspěšně nainstalována."
 
-#: usr/share/biglinux/welcome/install_flow.py:148
+#: usr/share/biglinux/welcome/install_flow.py:141
 #, python-format
 msgid "Installation of %s was cancelled."
 msgstr "Instalace %s byla zrušena."
 
-#: usr/share/biglinux/welcome/install_flow.py:152
+#: usr/share/biglinux/welcome/install_flow.py:145
 #, python-format
 msgid "Could not install %s."
 msgstr "Nepodařilo se nainstalovat %s."
 
-#: usr/share/biglinux/welcome/install_flow.py:207
+#: usr/share/biglinux/welcome/install_flow.py:200
 #, python-format
 msgid "%s is already installed."
 msgstr "Aplikace %s je již nainstalována."
 
-#: usr/share/biglinux/welcome/install_flow.py:214
+#: usr/share/biglinux/welcome/install_flow.py:207
 #, python-format
 msgid ""
 "%(count)d package will be downloaded from the configured repositories "
@@ -1159,12 +928,12 @@ msgstr[1] ""
 "Z nastavených repozitářů budou staženy %(count)d balíčky (%(size)s)."
 msgstr[2] "Z nastavených repozitářů bude staženo %(count)d balíčků (%(size)s)."
 
-#: usr/share/biglinux/welcome/install_flow.py:219
-#: usr/share/biglinux/welcome/install_flow.py:282
+#: usr/share/biglinux/welcome/install_flow.py:212
+#: usr/share/biglinux/welcome/install_flow.py:275
 msgid "You will be asked for the administrator password."
 msgstr "Budete požádáni o heslo správce."
 
-#: usr/share/biglinux/welcome/install_flow.py:225
+#: usr/share/biglinux/welcome/install_flow.py:218
 #, python-format
 msgid ""
 "The package lists were last updated %d day ago. If the installation fails, "
@@ -1182,18 +951,22 @@ msgstr[2] ""
 "Seznamy balíčků byly naposledy aktualizovány před %d dny. Pokud instalace "
 "selže, nejprve aktualizujte systém."
 
-#: usr/share/biglinux/welcome/install_flow.py:233
-#: usr/share/biglinux/welcome/install_flow.py:309
+#: usr/share/biglinux/welcome/install_flow.py:226
 #, python-format
 msgid "Install %s?"
 msgstr "Nainstalovat %s?"
 
-#: usr/share/biglinux/welcome/install_flow.py:274
+#: usr/share/biglinux/welcome/install_flow.py:231
+#: usr/share/biglinux/welcome/install_flow.py:363
+msgid "Install"
+msgstr "Nainstalovat"
+
+#: usr/share/biglinux/welcome/install_flow.py:267
 #, python-format
 msgid "Update the system and install %s?"
 msgstr "Aktualizovat systém a nainstalovat %s?"
 
-#: usr/share/biglinux/welcome/install_flow.py:276
+#: usr/share/biglinux/welcome/install_flow.py:269
 #, python-format
 msgid ""
 "All installed packages will be updated before %s is installed. Updating "
@@ -1204,35 +977,24 @@ msgstr ""
 "Společná aktualizace všeho zabraňuje částečným aktualizacím, ale může chvíli "
 "trvat a stáhnout velké množství dat."
 
-#: usr/share/biglinux/welcome/install_flow.py:311
-#, python-format
-msgid ""
-"%s is a Plasma widget and is not available as a package. It will be "
-"downloaded from the official BigLinux repository on GitHub, checked against "
-"a known checksum and installed for your user only."
-msgstr ""
-"%s je widget pro Plasma a není dostupný jako balíček. Bude stažen z "
-"oficiálního repozitáře BigLinux na platformě GitHub, ověřen podle známého "
-"kontrolního součtu a nainstalován pouze pro vašeho uživatele."
+#: usr/share/biglinux/welcome/install_flow.py:278
+msgid "Update and Install"
+msgstr "Aktualizovat a nainstalovat"
 
-#: usr/share/biglinux/welcome/install_flow.py:317
-msgid "No administrator password is required."
-msgstr "Heslo správce není potřeba."
-
-#: usr/share/biglinux/welcome/install_flow.py:381
-#: usr/share/biglinux/welcome/install_flow.py:400
+#: usr/share/biglinux/welcome/install_flow.py:337
+#: usr/share/biglinux/welcome/install_flow.py:356
 #, python-format
 msgid "%s is not installed"
 msgstr "Aplikace %s není nainstalována"
 
-#: usr/share/biglinux/welcome/install_flow.py:383
+#: usr/share/biglinux/welcome/install_flow.py:339
 msgid ""
 "The application is not installed and is not available in the configured "
 "repositories."
 msgstr ""
 "Aplikace není nainstalována a není k dispozici v nastavených repozitářích."
 
-#: usr/share/biglinux/welcome/install_flow.py:402
+#: usr/share/biglinux/welcome/install_flow.py:358
 #, python-format
 msgid ""
 "It is available in the configured repositories (package %(package)s, from "
@@ -1241,6 +1003,6 @@ msgstr ""
 "Je k dispozici v nastavených repozitářích (balíček %(package)s z %(repo)s). "
 "Chcete ji nyní nainstalovat?"
 
-#: usr/share/biglinux/welcome/install_flow.py:406
+#: usr/share/biglinux/welcome/install_flow.py:362
 msgid "Not Now"
 msgstr "Teď ne"
