@@ -16,9 +16,10 @@ import gi
 gi.require_version("Gtk", "4.0")
 gi.require_version("Gsk", "4.0")
 gi.require_version("Adw", "1")
+gi.require_version("GioUnix", "2.0")
 
 import cairo
-from gi.repository import Adw, Gdk, Gio, GLib, Gsk, Gtk
+from gi.repository import Adw, Gdk, Gio, GioUnix, GLib, Gsk, Gtk
 from install_backend import InstallJob, JobState
 from utils import APP_PATH, get_desktop, load_browser_icon, load_icon
 
@@ -311,7 +312,7 @@ class ActionCard(Gtk.Button):
         app_info = None
         if desktop_id := action.get("desktop"):
             try:
-                app_info = Gio.DesktopAppInfo.new(desktop_id)
+                app_info = GioUnix.DesktopAppInfo.new(desktop_id)
             except TypeError:  # PyGObject's answer for an entry not installed
                 app_info = None
         if app_info:

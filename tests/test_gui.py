@@ -233,12 +233,12 @@ class TestApplication(unittest.TestCase):
 @unittest.skipUnless(HAS_DISPLAY, "no display")
 class TestActionCardDesktopEntry(unittest.TestCase):
     def test_takes_menu_name_and_icon(self):
-        from gi.repository import Gio
+        from gi.repository import GioUnix
         from widgets import ActionCard
 
         desktop_id = "org.manjaro.pamac.manager.desktop"
         try:
-            app_info = Gio.DesktopAppInfo.new(desktop_id)
+            app_info = GioUnix.DesktopAppInfo.new(desktop_id)
         except TypeError:
             self.skipTest("Pamac is not installed")
         card = ActionCard({"label": "Pamac", "desktop": desktop_id, "type": "app"})
