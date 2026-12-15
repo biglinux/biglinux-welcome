@@ -140,6 +140,23 @@ class TestWindow(unittest.TestCase):
         self.assertEqual(self.win.current_page, 0)
         self.win._set_nav_sensitive(True)
 
+    def test_pamac_searches_unavailable_browser(self):
+        shown = {}
+
+        def fake_alert(_window, _title, _body, _responses, on_response):
+            shown["on_response"] = on_response
+
+        with (
+            patch("window.command_available", return_value=True),
+            patch("window.show_alert", fake_alert),
+            patch("window.launch_command") as launch,
+        ):
+            self.win._explain_unavailable_browser("Chrome", "google-chrome")
+            shown["on_response"]("store")
+        launch.assert_called_once_with(
+            "pamac-manager --search 'google-chrome'", self.win
+        )
+
     def test_header_has_about_menu(self):
         self.app.activate_action("about", None)  # must not raise without startup
         self.assertIsNotNone(self.win.get_content())

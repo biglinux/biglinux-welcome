@@ -8,7 +8,7 @@
       command: "sh -c 'cd /usr/share/biglinux/biglinux-settings/ && exec -a biglinux-settings python main.py'"
 
     - label: "Display Settings"
-      icon: "initialSettings/desktop.svg"
+      icon: "initialSettings/preferences-desktop-display.svg"
       type: "app"
       command: "systemsettings kcm_kscreen"
 

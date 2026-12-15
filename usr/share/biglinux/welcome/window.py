@@ -371,7 +371,7 @@ class WelcomeWindow(Adw.ApplicationWindow):
             return
 
         if selected_card.available is False:
-            self._explain_unavailable_browser(label)
+            self._explain_unavailable_browser(label, browser.get("package", ""))
             return
 
         request = InstallRequest(
@@ -387,7 +387,7 @@ class WelcomeWindow(Adw.ApplicationWindow):
             lambda: selected_card.set_loading(False),
         )
 
-    def _explain_unavailable_browser(self, label: str) -> None:
+    def _explain_unavailable_browser(self, label: str, package: str) -> None:
         responses = [("close", _("Close"), Adw.ResponseAppearance.DEFAULT)]
         if command_available("pamac-manager"):
             responses.append(
@@ -397,7 +397,9 @@ class WelcomeWindow(Adw.ApplicationWindow):
         def on_response(response: str) -> None:
             if response == "store":
                 try:
-                    launch_command("pamac-manager", self)
+                    launch_command(
+                        f"pamac-manager --search {GLib.shell_quote(package)}", self
+                    )
                 except GLib.Error as e:
                     print(f"Could not open Pamac: {e}")
 
