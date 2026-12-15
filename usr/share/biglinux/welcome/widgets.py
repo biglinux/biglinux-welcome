@@ -306,7 +306,18 @@ class ActionCard(Gtk.Button):
         self.action = action
         self._launching = False
 
-        label_text = _(action.get("label", ""))
+        # An action naming a desktop entry shows the name and icon the
+        # application menu shows for it.
+        app_info = None
+        if desktop_id := action.get("desktop"):
+            try:
+                app_info = Gio.DesktopAppInfo.new(desktop_id)
+            except TypeError:  # PyGObject's answer for an entry not installed
+                app_info = None
+        if app_info:
+            label_text = app_info.get_name()
+        else:
+            label_text = _(action.get("label", ""))
         self.label_text = label_text
 
         self.add_css_class("flat")
@@ -334,8 +345,11 @@ class ActionCard(Gtk.Button):
         icon_box.set_halign(Gtk.Align.CENTER)
         overlay.set_child(icon_box)
 
-        icon_name = action.get("icon", "")
-        icon = load_icon(icon_name, 200 if is_qrcode else 64)
+        if app_info and app_info.get_icon():
+            icon = Gtk.Image.new_from_gicon(app_info.get_icon())
+            icon.set_pixel_size(64)
+        else:
+            icon = load_icon(action.get("icon", ""), 200 if is_qrcode else 64)
         icon.add_css_class("action-icon")
         # Accessibility: describe QR code images
         if is_qrcode:

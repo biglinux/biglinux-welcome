@@ -228,3 +228,28 @@ class TestApplication(unittest.TestCase):
         self.assertEqual(lingered, [])
         self.assertEqual(app.get_windows(), [])
         self.assertTrue(app.window_failed)
+
+
+@unittest.skipUnless(HAS_DISPLAY, "no display")
+class TestActionCardDesktopEntry(unittest.TestCase):
+    def test_takes_menu_name_and_icon(self):
+        from gi.repository import Gio
+        from widgets import ActionCard
+
+        desktop_id = "org.manjaro.pamac.manager.desktop"
+        try:
+            app_info = Gio.DesktopAppInfo.new(desktop_id)
+        except TypeError:
+            self.skipTest("Pamac is not installed")
+        card = ActionCard({"label": "Pamac", "desktop": desktop_id, "type": "app"})
+        self.assertEqual(card.label_text, app_info.get_name())
+        image = card.get_child().get_first_child().get_child().get_first_child()
+        self.assertTrue(image.get_gicon().equal(app_info.get_icon()))
+
+    def test_missing_entry_keeps_label(self):
+        from widgets import ActionCard
+
+        card = ActionCard(
+            {"label": "Pamac", "desktop": "no-such-app.desktop", "type": "app"}
+        )
+        self.assertEqual(card.label_text, "Pamac")

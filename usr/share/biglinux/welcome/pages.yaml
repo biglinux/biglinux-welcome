@@ -166,7 +166,8 @@
       command: "bigcontrolcenter"
 
     - label: "Pamac"
-      icon: "discover/pamac.svg"
+      desktop: "org.manjaro.pamac.manager.desktop"
+      icon: "system-software-install"
       type: "app"
       command: "pamac-manager"
 
