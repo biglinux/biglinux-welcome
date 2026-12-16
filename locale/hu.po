@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-welcome\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-05 00:25-0300\n"
+"POT-Creation-Date: 2026-12-16 14:36-0300\n"
 "PO-Revision-Date: 2026-10-03 09:00-0300\n"
 "Last-Translator: \n"
 "Language-Team: hu\n"
@@ -15,260 +15,273 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 240
-#: usr/share/biglinux/welcome/widgets.py:54
+#: usr/share/biglinux/welcome/widgets.py:55
 msgid "OK"
 msgstr "Rendben"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/welcome_logo_page.py,
 # line: 248
-#: usr/share/biglinux/welcome/widgets.py:261
+#: usr/share/biglinux/welcome/widgets.py:273
 msgid "Kernel"
 msgstr "Kernel"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/welcome_logo_page.py,
 # line: 258
-#: usr/share/biglinux/welcome/widgets.py:262
+#: usr/share/biglinux/welcome/widgets.py:274
 msgid "Desktop"
 msgstr "Asztal"
 
-#: usr/share/biglinux/welcome/widgets.py:262
-#: usr/share/biglinux/welcome/widgets.py:263
+#: usr/share/biglinux/welcome/widgets.py:274
+#: usr/share/biglinux/welcome/widgets.py:275
 msgid "Unknown"
 msgstr "Ismeretlen"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/main_testing.py, line: 439
-#: usr/share/biglinux/welcome/widgets.py:263
+#: usr/share/biglinux/welcome/widgets.py:275
 msgid "Display"
 msgstr "Kijelző"
 
-#: usr/share/biglinux/welcome/widgets.py:344
+#: usr/share/biglinux/welcome/widgets.py:370
 #, python-format
 msgid "QR code: %s"
 msgstr "QR-kód: %s"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 237
-#: usr/share/biglinux/welcome/widgets.py:422
+#: usr/share/biglinux/welcome/widgets.py:448
 msgid "Could not open application"
 msgstr "Nem sikerült megnyitni az alkalmazást."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 228
-#: usr/share/biglinux/welcome/widgets.py:423
+#: usr/share/biglinux/welcome/widgets.py:449
 #, python-format
 msgid "Could not open %s. It may not be installed."
 msgstr "Nem sikerült megnyitni: %s. Lehet, hogy nincs telepítve."
 
+#: usr/share/biglinux/welcome/widgets.py:539
+#: usr/share/biglinux/welcome/widgets.py:541
+#, python-format
+msgid "Remove %s"
+msgstr ""
+
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 324
-#: usr/share/biglinux/welcome/widgets.py:513
+#: usr/share/biglinux/welcome/widgets.py:576
 msgid "installed"
 msgstr "telepítve"
 
-#: usr/share/biglinux/welcome/widgets.py:515
+#: usr/share/biglinux/welcome/widgets.py:578
 msgid "unavailable"
 msgstr "nem érhető el"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 326
-#: usr/share/biglinux/welcome/widgets.py:517
+#: usr/share/biglinux/welcome/widgets.py:580
 msgid "not installed"
 msgstr "nincs telepítve"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 328
-#: usr/share/biglinux/welcome/widgets.py:519
+#: usr/share/biglinux/welcome/widgets.py:582
 msgid "default browser"
 msgstr "alapértelmezett böngésző"
 
-#: usr/share/biglinux/welcome/widgets.py:542
+#: usr/share/biglinux/welcome/widgets.py:605
 #, python-format
 msgid "%s is not available in the configured repositories"
 msgstr "A(z) %s alkalmazás nem érhető el a beállított tárolókban"
 
-#: usr/share/biglinux/welcome/widgets.py:545
+#: usr/share/biglinux/welcome/widgets.py:608
 #, python-format
 msgid "Install %s"
 msgstr "%s telepítése"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 485
-#: usr/share/biglinux/welcome/widgets.py:674
+#: usr/share/biglinux/welcome/widgets.py:737
 #, python-format
 msgid "Installing %s…"
 msgstr "%s telepítése…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 491
-#: usr/share/biglinux/welcome/widgets.py:682
+#: usr/share/biglinux/welcome/widgets.py:745
 msgid "Preparing download…"
 msgstr "Letöltés előkészítése…"
 
-#: usr/share/biglinux/welcome/widgets.py:702
+#: usr/share/biglinux/welcome/widgets.py:765
 msgid "Installation progress"
 msgstr "Telepítési folyamat"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 518
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 785
-#: usr/share/biglinux/welcome/widgets.py:714
-#: usr/share/biglinux/welcome/widgets.py:989
+#: usr/share/biglinux/welcome/widgets.py:777
+#: usr/share/biglinux/welcome/widgets.py:1062
 msgid "View details"
 msgstr "Részletek megtekintése"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 525
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 791
-#: usr/share/biglinux/welcome/widgets.py:721
-#: usr/share/biglinux/welcome/widgets.py:995
+#: usr/share/biglinux/welcome/widgets.py:784
+#: usr/share/biglinux/welcome/widgets.py:1068
 msgid "Show installation details"
 msgstr "Telepítési részletek megjelenítése"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 553
-#: usr/share/biglinux/welcome/widgets.py:749
+#: usr/share/biglinux/welcome/widgets.py:812
 msgid "Installation log output"
 msgstr "A telepítési napló kimenete"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 572
-#: usr/share/biglinux/welcome/widgets.py:770
-#: usr/share/biglinux/welcome/install_flow.py:230
-#: usr/share/biglinux/welcome/install_flow.py:277
+#: usr/share/biglinux/welcome/widgets.py:833
+#: usr/share/biglinux/welcome/install_flow.py:309
+#: usr/share/biglinux/welcome/install_flow.py:356
 msgid "Cancel"
 msgstr "Mégse"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 576
-#: usr/share/biglinux/welcome/widgets.py:775
+#: usr/share/biglinux/welcome/widgets.py:838
 msgid "Cancel installation"
 msgstr "Telepítés megszakítása"
 
-#: usr/share/biglinux/welcome/widgets.py:780
+#: usr/share/biglinux/welcome/widgets.py:843
 msgid "Open"
 msgstr "Megnyitás"
 
-#: usr/share/biglinux/welcome/widgets.py:784
+#: usr/share/biglinux/welcome/widgets.py:847
 #, python-format
 msgid "Open %s"
 msgstr "%s megnyitása"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 581
-#: usr/share/biglinux/welcome/widgets.py:789
+#: usr/share/biglinux/welcome/widgets.py:852
 msgid "Done"
 msgstr "Kész"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 586
-#: usr/share/biglinux/welcome/widgets.py:794
+#: usr/share/biglinux/welcome/widgets.py:857
 msgid "Close installation panel"
 msgstr "Telepítési panel bezárása"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 594
-#: usr/share/biglinux/welcome/widgets.py:802
+#: usr/share/biglinux/welcome/widgets.py:865
 #, python-format
 msgid "Installing %s"
 msgstr "%s telepítése"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 752
-#: usr/share/biglinux/welcome/widgets.py:846
+#: usr/share/biglinux/welcome/widgets.py:909
 msgid "Cannot cancel during installation"
 msgstr "Telepítés közben nem lehet megszakítani."
 
-#: usr/share/biglinux/welcome/widgets.py:920
-#: usr/share/biglinux/welcome/window.py:492
+#: usr/share/biglinux/welcome/widgets.py:991
+#: usr/share/biglinux/welcome/window.py:595
 msgid "The application is ready to use."
 msgstr "Az alkalmazás használatra kész."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 664
-#: usr/share/biglinux/welcome/widgets.py:921
+#: usr/share/biglinux/welcome/widgets.py:992
 #, python-format
 msgid "%s installed successfully!"
 msgstr "%s sikeresen telepítve!"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 672
-#: usr/share/biglinux/welcome/widgets.py:930
+#: usr/share/biglinux/welcome/widgets.py:1001
 #, python-format
 msgid "%s installed successfully"
 msgstr "%s sikeresen telepítve"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 680
-#: usr/share/biglinux/welcome/widgets.py:938
+#: usr/share/biglinux/welcome/widgets.py:1009
 #, python-format
 msgid "Failed to install %s"
 msgstr "Nem sikerült telepíteni: %s"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 683
-#: usr/share/biglinux/welcome/widgets.py:942
+#: usr/share/biglinux/welcome/widgets.py:1013
 msgid "Check the details below for more information."
 msgstr "Ellenőrizze az alábbi részleteket a további információkért."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 690
-#: usr/share/biglinux/welcome/widgets.py:950
+#: usr/share/biglinux/welcome/widgets.py:1023
 #, python-format
 msgid "Installation of %s failed"
 msgstr "A(z) %s telepítése meghiúsult."
 
-#: usr/share/biglinux/welcome/widgets.py:958
-#: usr/share/biglinux/welcome/widgets.py:968
+#: usr/share/biglinux/welcome/widgets.py:1031
+#: usr/share/biglinux/welcome/widgets.py:1041
 msgid "Installation cancelled"
 msgstr "Telepítés megszakítva"
 
-#: usr/share/biglinux/welcome/widgets.py:960
-#: usr/share/biglinux/welcome/install_flow.py:143
+#: usr/share/biglinux/welcome/widgets.py:1033
+#: usr/share/biglinux/welcome/install_flow.py:222
 msgid "Authentication was cancelled. Nothing was installed."
 msgstr "A hitelesítés megszakadt. Semmi sem lett telepítve."
 
-#: usr/share/biglinux/welcome/widgets.py:962
+#: usr/share/biglinux/welcome/widgets.py:1035
 msgid "Nothing was installed."
 msgstr "Semmi sem lett telepítve."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 785
-#: usr/share/biglinux/welcome/widgets.py:989
+#: usr/share/biglinux/welcome/widgets.py:1062
 msgid "Hide details"
 msgstr "Részletek elrejtése"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 789
-#: usr/share/biglinux/welcome/widgets.py:993
+#: usr/share/biglinux/welcome/widgets.py:1066
 msgid "Hide installation details"
 msgstr "Telepítési részletek elrejtése"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 798
-#: usr/share/biglinux/welcome/widgets.py:1002
+#: usr/share/biglinux/welcome/widgets.py:1075
 msgid "Cancelling…"
 msgstr "Megszakítás…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 799
-#: usr/share/biglinux/welcome/widgets.py:1003
-#: usr/share/biglinux/welcome/install_backend.py:710
+#: usr/share/biglinux/welcome/widgets.py:1076
+#: usr/share/biglinux/welcome/install_backend.py:766
 msgid "Cancelling installation…"
 msgstr "Telepítés megszakítása…"
 
-#: usr/share/biglinux/welcome/window.py:93
+#: usr/share/biglinux/welcome/window.py:110
 msgid "About BigLinux Welcome"
 msgstr "A BigLinux Welcome névjegye"
 
-#: usr/share/biglinux/welcome/window.py:95
-#: usr/share/biglinux/welcome/window.py:96
+#: usr/share/biglinux/welcome/window.py:112
+#: usr/share/biglinux/welcome/window.py:113
 msgid "Main Menu"
 msgstr "Főmenü"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 155
-#: usr/share/biglinux/welcome/window.py:178
+#: usr/share/biglinux/welcome/window.py:195
 msgid "In search of the perfect system!"
 msgstr "A tökéletes rendszer nyomában!"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/main_testing.py, line: 763
-#: usr/share/biglinux/welcome/window.py:182
+#: usr/share/biglinux/welcome/window.py:199
 msgid "Welcome to your new system"
 msgstr "Üdvözöljük az új rendszerében"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 316
-#: usr/share/biglinux/welcome/window.py:303
+#: usr/share/biglinux/welcome/window.py:320
 msgid "Changing default browser"
 msgstr "Alapértelmezett böngésző megváltoztatása"
 
-#: usr/share/biglinux/welcome/window.py:391
+#: usr/share/biglinux/welcome/window.py:438
+#, python-format
+msgid "%s is now your default browser."
+msgstr ""
+
+#: usr/share/biglinux/welcome/window.py:482
 msgid "Close"
 msgstr "Bezárás"
 
-#: usr/share/biglinux/welcome/window.py:394
+#: usr/share/biglinux/welcome/window.py:485
 msgid "Open Pamac"
 msgstr "Pamac megnyitása"
 
-#: usr/share/biglinux/welcome/window.py:406
+#: usr/share/biglinux/welcome/window.py:492
 #, python-format
-msgid "%s is not available"
-msgstr "A(z) %s alkalmazás nem érhető el"
+msgid ""
+"%s comes from the AUR. Turn on AUR support in the Pamac preferences, then "
+"try again."
+msgstr ""
 
-#: usr/share/biglinux/welcome/window.py:408
+#: usr/share/biglinux/welcome/window.py:498
 #, python-format
 msgid ""
 "%s is not in the configured repositories, so it cannot be installed safely "
@@ -279,63 +292,72 @@ msgstr ""
 "telepíthető biztonságosan. Rákereshet a Pamac-ban, amely minden csomagnál "
 "megmutatja, honnan származik."
 
+#: usr/share/biglinux/welcome/window.py:512
+#, python-format
+msgid "%s is not available"
+msgstr "A(z) %s alkalmazás nem érhető el"
+
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 399
-#: usr/share/biglinux/welcome/window.py:435
+#: usr/share/biglinux/welcome/window.py:536
 #, python-format
 msgid "Setting %s as default…"
 msgstr "%s beállítása alapértelmezettként…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 412
-#: usr/share/biglinux/welcome/window.py:448
+#: usr/share/biglinux/welcome/window.py:549
 #, python-format
 msgid "%s set as default"
 msgstr "%s alapértelmezettként beállítva"
 
-#: usr/share/biglinux/welcome/window.py:485
+#: usr/share/biglinux/welcome/window.py:569
+msgid "Continue in the Pamac window…"
+msgstr ""
+
+#: usr/share/biglinux/welcome/window.py:588
 msgid "Setting it as your default browser…"
 msgstr "Beállítás alapértelmezett böngészőként…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 663
-#: usr/share/biglinux/welcome/window.py:490
+#: usr/share/biglinux/welcome/window.py:593
 msgid "It has been set as your default browser."
 msgstr "Alapértelmezett böngészőként lett beállítva."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/main.py, line: 57
-#: usr/share/biglinux/welcome/window.py:530
+#: usr/share/biglinux/welcome/window.py:633
 msgid "Show on startup"
 msgstr "Indításkor megjelenítés"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 574
-#: usr/share/biglinux/welcome/window.py:537
+#: usr/share/biglinux/welcome/window.py:640
 msgid "Welcome"
 msgstr "Üdvözöljük"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 595
-#: usr/share/biglinux/welcome/window.py:551
-#: usr/share/biglinux/welcome/window.py:554
+#: usr/share/biglinux/welcome/window.py:654
+#: usr/share/biglinux/welcome/window.py:657
 msgid "Previous page"
 msgstr "Előző oldal"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 607
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 633
-#: usr/share/biglinux/welcome/window.py:565
-#: usr/share/biglinux/welcome/window.py:567
-#: usr/share/biglinux/welcome/window.py:614
-#: usr/share/biglinux/welcome/window.py:616
+#: usr/share/biglinux/welcome/window.py:668
+#: usr/share/biglinux/welcome/window.py:670
+#: usr/share/biglinux/welcome/window.py:717
+#: usr/share/biglinux/welcome/window.py:719
 msgid "Next page"
 msgstr "Következő oldal"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/main_testing.py, line: 951
-#: usr/share/biglinux/welcome/window.py:602
-#: usr/share/biglinux/welcome/window.py:605
+#: usr/share/biglinux/welcome/window.py:705
+#: usr/share/biglinux/welcome/window.py:708
 msgid "Get Started"
 msgstr "Kezdjük el"
 
-#: usr/share/biglinux/welcome/window.py:662
+#: usr/share/biglinux/welcome/window.py:771
 msgid "An installation is in progress"
 msgstr "Telepítés van folyamatban"
 
-#: usr/share/biglinux/welcome/window.py:664
+#: usr/share/biglinux/welcome/window.py:773
 msgid ""
 "If you close the window now, the installation will continue in the "
 "background, but you will not see its result."
@@ -343,11 +365,11 @@ msgstr ""
 "Ha most bezárja az ablakot, a telepítés a háttérben folytatódik, de nem "
 "fogja látni az eredményét."
 
-#: usr/share/biglinux/welcome/window.py:668
+#: usr/share/biglinux/welcome/window.py:777
 msgid "Keep Open"
 msgstr "Nyitva tartás"
 
-#: usr/share/biglinux/welcome/window.py:669
+#: usr/share/biglinux/welcome/window.py:778
 msgid "Close Anyway"
 msgstr "Bezárás így is"
 
@@ -675,73 +697,73 @@ msgstr "Kezdeti beállítások és a BigLinux funkcióinak bemutatása"
 msgid "Source code"
 msgstr "Forráskód"
 
-#: usr/share/biglinux/welcome/install_backend.py:259
-#: usr/share/biglinux/welcome/install_backend.py:484
+#: usr/share/biglinux/welcome/install_backend.py:315
+#: usr/share/biglinux/welcome/install_backend.py:540
 msgid "This package is not allowed."
 msgstr "Ez a csomag nem engedélyezett."
 
-#: usr/share/biglinux/welcome/install_backend.py:372
+#: usr/share/biglinux/welcome/install_backend.py:428
 msgid "Synchronizing databases…"
 msgstr "Adatbázisok szinkronizálása…"
 
-#: usr/share/biglinux/welcome/install_backend.py:373
+#: usr/share/biglinux/welcome/install_backend.py:429
 msgid "Resolving dependencies…"
 msgstr "Függőségek feloldása…"
 
-#: usr/share/biglinux/welcome/install_backend.py:374
-#: usr/share/biglinux/welcome/install_backend.py:379
+#: usr/share/biglinux/welcome/install_backend.py:430
+#: usr/share/biglinux/welcome/install_backend.py:435
 msgid "Checking for conflicts…"
 msgstr "Ütközések ellenőrzése…"
 
-#: usr/share/biglinux/welcome/install_backend.py:375
+#: usr/share/biglinux/welcome/install_backend.py:431
 msgid "Downloading packages…"
 msgstr "Csomagok letöltése…"
 
-#: usr/share/biglinux/welcome/install_backend.py:376
+#: usr/share/biglinux/welcome/install_backend.py:432
 msgid "Verifying signatures…"
 msgstr "Aláírások ellenőrzése…"
 
-#: usr/share/biglinux/welcome/install_backend.py:377
+#: usr/share/biglinux/welcome/install_backend.py:433
 msgid "Verifying integrity…"
 msgstr "Sértetlenség ellenőrzése…"
 
-#: usr/share/biglinux/welcome/install_backend.py:378
+#: usr/share/biglinux/welcome/install_backend.py:434
 msgid "Loading packages…"
 msgstr "Csomagok betöltése…"
 
-#: usr/share/biglinux/welcome/install_backend.py:380
+#: usr/share/biglinux/welcome/install_backend.py:436
 msgid "Checking disk space…"
 msgstr "Lemezterület ellenőrzése…"
 
-#: usr/share/biglinux/welcome/install_backend.py:381
+#: usr/share/biglinux/welcome/install_backend.py:437
 msgid "Applying changes…"
 msgstr "Változtatások alkalmazása…"
 
-#: usr/share/biglinux/welcome/install_backend.py:382
+#: usr/share/biglinux/welcome/install_backend.py:438
 msgid "Installing…"
 msgstr "Telepítés…"
 
-#: usr/share/biglinux/welcome/install_backend.py:383
+#: usr/share/biglinux/welcome/install_backend.py:439
 msgid "Upgrading…"
 msgstr "Frissítés…"
 
-#: usr/share/biglinux/welcome/install_backend.py:384
+#: usr/share/biglinux/welcome/install_backend.py:440
 msgid "Running post-install hooks…"
 msgstr "Telepítés utáni műveletek futtatása…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 763
-#: usr/share/biglinux/welcome/install_backend.py:415
+#: usr/share/biglinux/welcome/install_backend.py:471
 #, python-brace-format
 msgid "Downloading {name}…"
 msgstr "{name} letöltése…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 775
-#: usr/share/biglinux/welcome/install_backend.py:422
+#: usr/share/biglinux/welcome/install_backend.py:478
 #, python-brace-format
 msgid "Downloading… {pct}% ({speed})"
 msgstr "Letöltés… {pct}% ({speed})"
 
-#: usr/share/biglinux/welcome/install_backend.py:455
+#: usr/share/biglinux/welcome/install_backend.py:511
 msgid ""
 "Authentication failed. Administrator permission is required to install "
 "applications."
@@ -749,7 +771,7 @@ msgstr ""
 "A hitelesítés sikertelen. Az alkalmazások telepítéséhez rendszergazdai "
 "jogosultság szükséges."
 
-#: usr/share/biglinux/welcome/install_backend.py:458
+#: usr/share/biglinux/welcome/install_backend.py:514
 msgid ""
 "Another program is using the package manager. Wait for it to finish and try "
 "again."
@@ -757,12 +779,12 @@ msgstr ""
 "Egy másik program használja a csomagkezelőt. Várja meg, amíg befejeződik, "
 "majd próbálja újra."
 
-#: usr/share/biglinux/welcome/install_backend.py:461
+#: usr/share/biglinux/welcome/install_backend.py:517
 msgid "No internet connection. Connect to the internet and try again."
 msgstr ""
 "Nincs internetkapcsolat. Csatlakozzon az internethez, és próbálja újra."
 
-#: usr/share/biglinux/welcome/install_backend.py:464
+#: usr/share/biglinux/welcome/install_backend.py:520
 msgid ""
 "Could not download the packages. Check your internet connection and try "
 "again."
@@ -770,7 +792,7 @@ msgstr ""
 "Nem sikerült letölteni a csomagokat. Ellenőrizze az internetkapcsolatot, és "
 "próbálja újra."
 
-#: usr/share/biglinux/welcome/install_backend.py:467
+#: usr/share/biglinux/welcome/install_backend.py:523
 msgid ""
 "The package lists are out of date, so the mirrors no longer have the "
 "requested files. Update the system and try again."
@@ -778,23 +800,23 @@ msgstr ""
 "A csomaglisták elavultak, ezért a tükrökön már nem találhatók meg a kért "
 "fájlok. Frissítse a rendszert, és próbálja újra."
 
-#: usr/share/biglinux/welcome/install_backend.py:470
+#: usr/share/biglinux/welcome/install_backend.py:526
 msgid "There is not enough free disk space to install this application."
 msgstr "Nincs elég szabad lemezterület az alkalmazás telepítéséhez."
 
-#: usr/share/biglinux/welcome/install_backend.py:472
+#: usr/share/biglinux/welcome/install_backend.py:528
 msgid "The package was not found in the configured repositories."
 msgstr "A csomag nem található a beállított tárolókban."
 
-#: usr/share/biglinux/welcome/install_backend.py:473
+#: usr/share/biglinux/welcome/install_backend.py:529
 msgid "Some dependencies could not be resolved."
 msgstr "Néhány függőséget nem sikerült feloldani."
 
-#: usr/share/biglinux/welcome/install_backend.py:474
+#: usr/share/biglinux/welcome/install_backend.py:530
 msgid "The package conflicts with software already installed."
 msgstr "A csomag ütközik egy már telepített szoftverrel."
 
-#: usr/share/biglinux/welcome/install_backend.py:476
+#: usr/share/biglinux/welcome/install_backend.py:532
 msgid ""
 "A package signature could not be verified. The keyring may need to be "
 "updated."
@@ -802,83 +824,100 @@ msgstr ""
 "Egy csomag aláírását nem sikerült ellenőrizni. Lehet, hogy frissíteni kell a "
 "kulcstartót."
 
-#: usr/share/biglinux/welcome/install_backend.py:479
+#: usr/share/biglinux/welcome/install_backend.py:535
 msgid ""
 "The downloaded files did not pass the integrity check. Nothing was installed."
 msgstr ""
 "A letöltött fájlok nem mentek át a sértetlenségi ellenőrzésen. Semmi sem "
 "lett telepítve."
 
-#: usr/share/biglinux/welcome/install_backend.py:482
+#: usr/share/biglinux/welcome/install_backend.py:538
 msgid ""
 "The installation finished, but the application could not be found on the "
 "system."
 msgstr "A telepítés befejeződött, de az alkalmazás nem található a rendszeren."
 
-#: usr/share/biglinux/welcome/install_backend.py:486
+#: usr/share/biglinux/welcome/install_backend.py:542
 msgid "This application is not supported on the current desktop."
 msgstr "Ez az alkalmazás nem támogatott a jelenlegi asztali környezetben."
 
-#: usr/share/biglinux/welcome/install_backend.py:489
+#: usr/share/biglinux/welcome/install_backend.py:545
 msgid "The installation failed. See the details for more information."
 msgstr ""
 "A telepítés sikertelen. További információkért tekintse meg a részleteket."
 
-#: usr/share/biglinux/welcome/install_backend.py:724
+#: usr/share/biglinux/welcome/install_backend.py:780
 msgid "Waiting for authentication…"
 msgstr "Várakozás a hitelesítésre…"
 
-#: usr/share/biglinux/welcome/install_backend.py:742
+#: usr/share/biglinux/welcome/install_backend.py:798
 msgid "The installer did not finish in time."
 msgstr "A telepítő nem fejeződött be időben."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 522
-#: usr/share/biglinux/welcome/install_backend.py:776
+#: usr/share/biglinux/welcome/install_backend.py:832
 msgid "Still working…"
 msgstr "Még dolgozik…"
 
-#: usr/share/biglinux/welcome/install_backend.py:791
+#: usr/share/biglinux/welcome/install_backend.py:847
 msgid "Preparing installation…"
 msgstr "Telepítés előkészítése…"
 
-#: usr/share/biglinux/welcome/install_flow.py:79
-#: usr/share/biglinux/welcome/install_flow.py:127
+#: usr/share/biglinux/welcome/install_flow.py:100
+#: usr/share/biglinux/welcome/install_flow.py:175
+#: usr/share/biglinux/welcome/install_flow.py:206
 msgid "Another installation is in progress"
 msgstr "Egy másik telepítés van folyamatban"
 
-#: usr/share/biglinux/welcome/install_flow.py:80
-#: usr/share/biglinux/welcome/install_flow.py:128
+#: usr/share/biglinux/welcome/install_flow.py:101
+#: usr/share/biglinux/welcome/install_flow.py:176
+#: usr/share/biglinux/welcome/install_flow.py:207
 msgid "Wait for the current installation to finish, then try again."
 msgstr "Várja meg, amíg a jelenlegi telepítés befejeződik, majd próbálja újra."
 
-#: usr/share/biglinux/welcome/install_flow.py:88
-#: usr/share/biglinux/welcome/install_flow.py:97
-#: usr/share/biglinux/welcome/install_flow.py:193
+#: usr/share/biglinux/welcome/install_flow.py:112
+#: usr/share/biglinux/welcome/install_flow.py:272
 #, python-format
 msgid "Could not install %s"
 msgstr "Nem sikerült telepíteni: %s"
 
-#: usr/share/biglinux/welcome/install_flow.py:140
+#: usr/share/biglinux/welcome/install_flow.py:167
+#: usr/share/biglinux/welcome/install_flow.py:189
+#, python-format
+msgid "Could not remove %s."
+msgstr ""
+
+#: usr/share/biglinux/welcome/install_flow.py:187
+#, python-format
+msgid "%s was removed."
+msgstr ""
+
+#: usr/share/biglinux/welcome/install_flow.py:188
+#, python-format
+msgid "Removal of %s was cancelled."
+msgstr ""
+
+#: usr/share/biglinux/welcome/install_flow.py:219
 #, python-format
 msgid "%s was installed successfully."
 msgstr "A(z) %s alkalmazás telepítése sikeresen befejeződött."
 
-#: usr/share/biglinux/welcome/install_flow.py:141
+#: usr/share/biglinux/welcome/install_flow.py:220
 #, python-format
 msgid "Installation of %s was cancelled."
 msgstr "A(z) %s alkalmazás telepítése megszakadt."
 
-#: usr/share/biglinux/welcome/install_flow.py:145
+#: usr/share/biglinux/welcome/install_flow.py:224
 #, python-format
 msgid "Could not install %s."
 msgstr "Nem sikerült telepíteni: %s."
 
-#: usr/share/biglinux/welcome/install_flow.py:200
+#: usr/share/biglinux/welcome/install_flow.py:279
 #, python-format
 msgid "%s is already installed."
 msgstr "A(z) %s alkalmazás már telepítve van."
 
-#: usr/share/biglinux/welcome/install_flow.py:207
+#: usr/share/biglinux/welcome/install_flow.py:286
 #, python-format
 msgid ""
 "%(count)d package will be downloaded from the configured repositories "
@@ -889,12 +928,12 @@ msgid_plural ""
 msgstr[0] "A beállított tárolókból %(count)d csomag lesz letöltve (%(size)s)."
 msgstr[1] "A beállított tárolókból %(count)d csomag lesz letöltve (%(size)s)."
 
-#: usr/share/biglinux/welcome/install_flow.py:212
-#: usr/share/biglinux/welcome/install_flow.py:275
+#: usr/share/biglinux/welcome/install_flow.py:291
+#: usr/share/biglinux/welcome/install_flow.py:354
 msgid "You will be asked for the administrator password."
 msgstr "Meg kell majd adnia a rendszergazdai jelszót."
 
-#: usr/share/biglinux/welcome/install_flow.py:218
+#: usr/share/biglinux/welcome/install_flow.py:297
 #, python-format
 msgid ""
 "The package lists were last updated %d day ago. If the installation fails, "
@@ -909,22 +948,22 @@ msgstr[1] ""
 "A csomaglisták utolsó frissítése %d napja volt. Ha a telepítés sikertelen, "
 "először frissítse a rendszert."
 
-#: usr/share/biglinux/welcome/install_flow.py:226
+#: usr/share/biglinux/welcome/install_flow.py:305
 #, python-format
 msgid "Install %s?"
 msgstr "Telepíti a(z) %s alkalmazást?"
 
-#: usr/share/biglinux/welcome/install_flow.py:231
-#: usr/share/biglinux/welcome/install_flow.py:363
+#: usr/share/biglinux/welcome/install_flow.py:310
+#: usr/share/biglinux/welcome/install_flow.py:442
 msgid "Install"
 msgstr "Telepítés"
 
-#: usr/share/biglinux/welcome/install_flow.py:267
+#: usr/share/biglinux/welcome/install_flow.py:346
 #, python-format
 msgid "Update the system and install %s?"
 msgstr "Frissíti a rendszert, és telepíti a(z) %s alkalmazást?"
 
-#: usr/share/biglinux/welcome/install_flow.py:269
+#: usr/share/biglinux/welcome/install_flow.py:348
 #, python-format
 msgid ""
 "All installed packages will be updated before %s is installed. Updating "
@@ -935,24 +974,24 @@ msgstr ""
 "mindent egyszerre frissít, elkerülhetők a részleges frissítések, de ez "
 "eltarthat egy ideig, és nagy mennyiségű adat letöltésével járhat."
 
-#: usr/share/biglinux/welcome/install_flow.py:278
+#: usr/share/biglinux/welcome/install_flow.py:357
 msgid "Update and Install"
 msgstr "Frissítés és telepítés"
 
-#: usr/share/biglinux/welcome/install_flow.py:337
-#: usr/share/biglinux/welcome/install_flow.py:356
+#: usr/share/biglinux/welcome/install_flow.py:416
+#: usr/share/biglinux/welcome/install_flow.py:435
 #, python-format
 msgid "%s is not installed"
 msgstr "A(z) %s alkalmazás nincs telepítve"
 
-#: usr/share/biglinux/welcome/install_flow.py:339
+#: usr/share/biglinux/welcome/install_flow.py:418
 msgid ""
 "The application is not installed and is not available in the configured "
 "repositories."
 msgstr ""
 "Az alkalmazás nincs telepítve, és nem érhető el a beállított tárolókban."
 
-#: usr/share/biglinux/welcome/install_flow.py:358
+#: usr/share/biglinux/welcome/install_flow.py:437
 #, python-format
 msgid ""
 "It is available in the configured repositories (package %(package)s, from "
@@ -961,6 +1000,6 @@ msgstr ""
 "Elérhető a beállított tárolókban (csomag: %(package)s, forrás: %(repo)s). "
 "Szeretné most telepíteni?"
 
-#: usr/share/biglinux/welcome/install_flow.py:362
+#: usr/share/biglinux/welcome/install_flow.py:441
 msgid "Not Now"
 msgstr "Most nem"

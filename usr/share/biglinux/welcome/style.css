@@ -190,6 +190,20 @@ headerbar.flat {
     opacity: 0.85;
 }
 
+.browser-remove {
+    margin: 8px;
+    min-width: 24px;
+    min-height: 24px;
+    padding: 4px;
+    opacity: 0.7;
+}
+
+.browser-remove:hover,
+.browser-remove:focus-visible {
+    opacity: 1;
+    color: @error_color;
+}
+
 .check-badge {
     background: @success_bg_color;
     border-radius: 50%;

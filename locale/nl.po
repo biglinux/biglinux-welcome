@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: biglinux-welcome\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-05 00:25-0300\n"
+"POT-Creation-Date: 2026-12-16 14:36-0300\n"
 "PO-Revision-Date: 2026-10-03 09:00-0300\n"
 "Last-Translator: \n"
 "Language-Team: nl\n"
@@ -14,47 +14,53 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
-#: usr/share/biglinux/welcome/widgets.py:54
+#: usr/share/biglinux/welcome/widgets.py:55
 msgid "OK"
 msgstr "OK"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/welcome_logo_page.py,
 # line: 248
-#: usr/share/biglinux/welcome/widgets.py:261
+#: usr/share/biglinux/welcome/widgets.py:273
 msgid "Kernel"
 msgstr "Kernel"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/welcome_logo_page.py,
 # line: 258
-#: usr/share/biglinux/welcome/widgets.py:262
+#: usr/share/biglinux/welcome/widgets.py:274
 msgid "Desktop"
 msgstr "Bureaublad"
 
-#: usr/share/biglinux/welcome/widgets.py:262
-#: usr/share/biglinux/welcome/widgets.py:263
+#: usr/share/biglinux/welcome/widgets.py:274
+#: usr/share/biglinux/welcome/widgets.py:275
 msgid "Unknown"
 msgstr "Onbekend"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/main_testing.py, line: 439
-#: usr/share/biglinux/welcome/widgets.py:263
+#: usr/share/biglinux/welcome/widgets.py:275
 msgid "Display"
 msgstr "Scherm"
 
-#: usr/share/biglinux/welcome/widgets.py:344
+#: usr/share/biglinux/welcome/widgets.py:370
 #, python-format
 msgid "QR code: %s"
 msgstr "QR-code: %s"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 237
-#: usr/share/biglinux/welcome/widgets.py:422
+#: usr/share/biglinux/welcome/widgets.py:448
 msgid "Could not open application"
 msgstr "Kon de applicatie niet openen."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 228
-#: usr/share/biglinux/welcome/widgets.py:423
+#: usr/share/biglinux/welcome/widgets.py:449
 #, python-format
 msgid "Could not open %s. It may not be installed."
 msgstr "Kon %s niet openen. Het is mogelijk dat het niet is geïnstalleerd."
+
+#: usr/share/biglinux/welcome/widgets.py:539
+#: usr/share/biglinux/welcome/widgets.py:541
+#, python-format
+msgid "Remove %s"
+msgstr ""
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 244
 #
@@ -81,90 +87,90 @@ msgstr "Kon %s niet openen. Het is mogelijk dat het niet is geïnstalleerd."
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 240
 #
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 324
-#: usr/share/biglinux/welcome/widgets.py:513
+#: usr/share/biglinux/welcome/widgets.py:576
 msgid "installed"
 msgstr "geïnstalleerd"
 
-#: usr/share/biglinux/welcome/widgets.py:515
+#: usr/share/biglinux/welcome/widgets.py:578
 msgid "unavailable"
 msgstr "niet beschikbaar"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 326
-#: usr/share/biglinux/welcome/widgets.py:517
+#: usr/share/biglinux/welcome/widgets.py:580
 msgid "not installed"
 msgstr "niet geïnstalleerd"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 328
-#: usr/share/biglinux/welcome/widgets.py:519
+#: usr/share/biglinux/welcome/widgets.py:582
 msgid "default browser"
 msgstr "standaardbrowser"
 
-#: usr/share/biglinux/welcome/widgets.py:542
+#: usr/share/biglinux/welcome/widgets.py:605
 #, python-format
 msgid "%s is not available in the configured repositories"
 msgstr "%s is niet beschikbaar in de ingestelde pakketbronnen"
 
-#: usr/share/biglinux/welcome/widgets.py:545
+#: usr/share/biglinux/welcome/widgets.py:608
 #, python-format
 msgid "Install %s"
 msgstr "%s installeren"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 485
-#: usr/share/biglinux/welcome/widgets.py:674
+#: usr/share/biglinux/welcome/widgets.py:737
 #, python-format
 msgid "Installing %s…"
 msgstr "%s installeren…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 491
-#: usr/share/biglinux/welcome/widgets.py:682
+#: usr/share/biglinux/welcome/widgets.py:745
 msgid "Preparing download…"
 msgstr "Download voorbereiden…"
 
-#: usr/share/biglinux/welcome/widgets.py:702
+#: usr/share/biglinux/welcome/widgets.py:765
 msgid "Installation progress"
 msgstr "Installatievoortgang"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 518
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 785
-#: usr/share/biglinux/welcome/widgets.py:714
-#: usr/share/biglinux/welcome/widgets.py:989
+#: usr/share/biglinux/welcome/widgets.py:777
+#: usr/share/biglinux/welcome/widgets.py:1062
 msgid "View details"
 msgstr "Bekijk details"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 525
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 791
-#: usr/share/biglinux/welcome/widgets.py:721
-#: usr/share/biglinux/welcome/widgets.py:995
+#: usr/share/biglinux/welcome/widgets.py:784
+#: usr/share/biglinux/welcome/widgets.py:1068
 msgid "Show installation details"
 msgstr "Toon installatiegegevens"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 553
-#: usr/share/biglinux/welcome/widgets.py:749
+#: usr/share/biglinux/welcome/widgets.py:812
 msgid "Installation log output"
 msgstr "Installatieloguitvoer"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 572
-#: usr/share/biglinux/welcome/widgets.py:770
-#: usr/share/biglinux/welcome/install_flow.py:230
-#: usr/share/biglinux/welcome/install_flow.py:277
+#: usr/share/biglinux/welcome/widgets.py:833
+#: usr/share/biglinux/welcome/install_flow.py:309
+#: usr/share/biglinux/welcome/install_flow.py:356
 msgid "Cancel"
 msgstr "Annuleren"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 576
-#: usr/share/biglinux/welcome/widgets.py:775
+#: usr/share/biglinux/welcome/widgets.py:838
 msgid "Cancel installation"
 msgstr "Installatie annuleren"
 
-#: usr/share/biglinux/welcome/widgets.py:780
+#: usr/share/biglinux/welcome/widgets.py:843
 msgid "Open"
 msgstr "Openen"
 
-#: usr/share/biglinux/welcome/widgets.py:784
+#: usr/share/biglinux/welcome/widgets.py:847
 #, python-format
 msgid "Open %s"
 msgstr "%s openen"
 
-#: usr/share/biglinux/welcome/widgets.py:789
+#: usr/share/biglinux/welcome/widgets.py:852
 msgid "Done"
 msgstr "Gereed"
 
@@ -193,128 +199,135 @@ msgstr "Gereed"
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 581
 #
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 586
-#: usr/share/biglinux/welcome/widgets.py:794
+#: usr/share/biglinux/welcome/widgets.py:857
 msgid "Close installation panel"
 msgstr "Installatiepaneel sluiten"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 594
-#: usr/share/biglinux/welcome/widgets.py:802
+#: usr/share/biglinux/welcome/widgets.py:865
 #, python-format
 msgid "Installing %s"
 msgstr "%s installeren"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 752
-#: usr/share/biglinux/welcome/widgets.py:846
+#: usr/share/biglinux/welcome/widgets.py:909
 msgid "Cannot cancel during installation"
 msgstr "Kan niet annuleren tijdens installatie"
 
-#: usr/share/biglinux/welcome/widgets.py:920
-#: usr/share/biglinux/welcome/window.py:492
+#: usr/share/biglinux/welcome/widgets.py:991
+#: usr/share/biglinux/welcome/window.py:595
 msgid "The application is ready to use."
 msgstr "De applicatie is klaar voor gebruik."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 664
-#: usr/share/biglinux/welcome/widgets.py:921
+#: usr/share/biglinux/welcome/widgets.py:992
 #, python-format
 msgid "%s installed successfully!"
 msgstr "%s succesvol geïnstalleerd!"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 672
-#: usr/share/biglinux/welcome/widgets.py:930
+#: usr/share/biglinux/welcome/widgets.py:1001
 #, python-format
 msgid "%s installed successfully"
 msgstr "%s succesvol geïnstalleerd"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 680
-#: usr/share/biglinux/welcome/widgets.py:938
+#: usr/share/biglinux/welcome/widgets.py:1009
 #, python-format
 msgid "Failed to install %s"
 msgstr "Installatie van %s is mislukt."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 683
-#: usr/share/biglinux/welcome/widgets.py:942
+#: usr/share/biglinux/welcome/widgets.py:1013
 msgid "Check the details below for more information."
 msgstr "Bekijk de onderstaande details voor meer informatie."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 690
-#: usr/share/biglinux/welcome/widgets.py:950
+#: usr/share/biglinux/welcome/widgets.py:1023
 #, python-format
 msgid "Installation of %s failed"
 msgstr "Installatie van %s is mislukt"
 
-#: usr/share/biglinux/welcome/widgets.py:958
-#: usr/share/biglinux/welcome/widgets.py:968
+#: usr/share/biglinux/welcome/widgets.py:1031
+#: usr/share/biglinux/welcome/widgets.py:1041
 msgid "Installation cancelled"
 msgstr "Installatie geannuleerd"
 
-#: usr/share/biglinux/welcome/widgets.py:960
-#: usr/share/biglinux/welcome/install_flow.py:143
+#: usr/share/biglinux/welcome/widgets.py:1033
+#: usr/share/biglinux/welcome/install_flow.py:222
 msgid "Authentication was cancelled. Nothing was installed."
 msgstr "De authenticatie is geannuleerd. Er is niets geïnstalleerd."
 
-#: usr/share/biglinux/welcome/widgets.py:962
+#: usr/share/biglinux/welcome/widgets.py:1035
 msgid "Nothing was installed."
 msgstr "Er is niets geïnstalleerd."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 785
-#: usr/share/biglinux/welcome/widgets.py:989
+#: usr/share/biglinux/welcome/widgets.py:1062
 msgid "Hide details"
 msgstr "Details verbergen"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 789
-#: usr/share/biglinux/welcome/widgets.py:993
+#: usr/share/biglinux/welcome/widgets.py:1066
 msgid "Hide installation details"
 msgstr "Installatiegegevens verbergen"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 798
-#: usr/share/biglinux/welcome/widgets.py:1002
+#: usr/share/biglinux/welcome/widgets.py:1075
 msgid "Cancelling…"
 msgstr "Annuleren…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 799
-#: usr/share/biglinux/welcome/widgets.py:1003
-#: usr/share/biglinux/welcome/install_backend.py:710
+#: usr/share/biglinux/welcome/widgets.py:1076
+#: usr/share/biglinux/welcome/install_backend.py:766
 msgid "Cancelling installation…"
 msgstr "Installatie annuleren…"
 
-#: usr/share/biglinux/welcome/window.py:93
+#: usr/share/biglinux/welcome/window.py:110
 msgid "About BigLinux Welcome"
 msgstr "Over BigLinux Welcome"
 
-#: usr/share/biglinux/welcome/window.py:95
-#: usr/share/biglinux/welcome/window.py:96
+#: usr/share/biglinux/welcome/window.py:112
+#: usr/share/biglinux/welcome/window.py:113
 msgid "Main Menu"
 msgstr "Hoofdmenu"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 155
-#: usr/share/biglinux/welcome/window.py:178
+#: usr/share/biglinux/welcome/window.py:195
 msgid "In search of the perfect system!"
 msgstr "Op zoek naar het perfecte systeem!"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/main_testing.py, line: 763
-#: usr/share/biglinux/welcome/window.py:182
+#: usr/share/biglinux/welcome/window.py:199
 msgid "Welcome to your new system"
 msgstr "Welkom bij uw nieuwe systeem"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 316
-#: usr/share/biglinux/welcome/window.py:303
+#: usr/share/biglinux/welcome/window.py:320
 msgid "Changing default browser"
 msgstr "Standaardbrowser wijzigen"
 
-#: usr/share/biglinux/welcome/window.py:391
+#: usr/share/biglinux/welcome/window.py:438
+#, python-format
+msgid "%s is now your default browser."
+msgstr ""
+
+#: usr/share/biglinux/welcome/window.py:482
 msgid "Close"
 msgstr "Sluiten"
 
-#: usr/share/biglinux/welcome/window.py:394
+#: usr/share/biglinux/welcome/window.py:485
 msgid "Open Pamac"
 msgstr "Pamac openen"
 
-#: usr/share/biglinux/welcome/window.py:406
+#: usr/share/biglinux/welcome/window.py:492
 #, python-format
-msgid "%s is not available"
-msgstr "%s is niet beschikbaar"
+msgid ""
+"%s comes from the AUR. Turn on AUR support in the Pamac preferences, then "
+"try again."
+msgstr ""
 
-#: usr/share/biglinux/welcome/window.py:408
+#: usr/share/biglinux/welcome/window.py:498
 #, python-format
 msgid ""
 "%s is not in the configured repositories, so it cannot be installed safely "
@@ -325,24 +338,33 @@ msgstr ""
 "worden geïnstalleerd. U kunt ernaar zoeken in Pamac, dat laat zien waar elk "
 "pakket vandaan komt."
 
+#: usr/share/biglinux/welcome/window.py:512
+#, python-format
+msgid "%s is not available"
+msgstr "%s is niet beschikbaar"
+
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 399
-#: usr/share/biglinux/welcome/window.py:435
+#: usr/share/biglinux/welcome/window.py:536
 #, python-format
 msgid "Setting %s as default…"
 msgstr "%s als standaard instellen…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 412
-#: usr/share/biglinux/welcome/window.py:448
+#: usr/share/biglinux/welcome/window.py:549
 #, python-format
 msgid "%s set as default"
 msgstr "%s ingesteld als standaard"
 
-#: usr/share/biglinux/welcome/window.py:485
+#: usr/share/biglinux/welcome/window.py:569
+msgid "Continue in the Pamac window…"
+msgstr ""
+
+#: usr/share/biglinux/welcome/window.py:588
 msgid "Setting it as your default browser…"
 msgstr "Instellen als uw standaardbrowser…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 663
-#: usr/share/biglinux/welcome/window.py:490
+#: usr/share/biglinux/welcome/window.py:593
 msgid "It has been set as your default browser."
 msgstr "Het is ingesteld als uw standaardbrowser."
 
@@ -363,41 +385,41 @@ msgstr "Het is ingesteld als uw standaardbrowser."
 # File: biglinux-welcome/usr/share/biglinux/welcome/main.py, line: 50
 #
 # File: biglinux-welcome/usr/share/biglinux/welcome/main.py, line: 57
-#: usr/share/biglinux/welcome/window.py:530
+#: usr/share/biglinux/welcome/window.py:633
 msgid "Show on startup"
 msgstr "Tonen bij opstarten"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 574
-#: usr/share/biglinux/welcome/window.py:537
+#: usr/share/biglinux/welcome/window.py:640
 msgid "Welcome"
 msgstr "Welkom"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 595
-#: usr/share/biglinux/welcome/window.py:551
-#: usr/share/biglinux/welcome/window.py:554
+#: usr/share/biglinux/welcome/window.py:654
+#: usr/share/biglinux/welcome/window.py:657
 msgid "Previous page"
 msgstr "Vorige pagina"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 607
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 633
-#: usr/share/biglinux/welcome/window.py:565
-#: usr/share/biglinux/welcome/window.py:567
-#: usr/share/biglinux/welcome/window.py:614
-#: usr/share/biglinux/welcome/window.py:616
+#: usr/share/biglinux/welcome/window.py:668
+#: usr/share/biglinux/welcome/window.py:670
+#: usr/share/biglinux/welcome/window.py:717
+#: usr/share/biglinux/welcome/window.py:719
 msgid "Next page"
 msgstr "Volgende pagina"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/main_testing.py, line: 951
-#: usr/share/biglinux/welcome/window.py:602
-#: usr/share/biglinux/welcome/window.py:605
+#: usr/share/biglinux/welcome/window.py:705
+#: usr/share/biglinux/welcome/window.py:708
 msgid "Get Started"
 msgstr "Aan de slag"
 
-#: usr/share/biglinux/welcome/window.py:662
+#: usr/share/biglinux/welcome/window.py:771
 msgid "An installation is in progress"
 msgstr "Er wordt een installatie uitgevoerd"
 
-#: usr/share/biglinux/welcome/window.py:664
+#: usr/share/biglinux/welcome/window.py:773
 msgid ""
 "If you close the window now, the installation will continue in the "
 "background, but you will not see its result."
@@ -405,11 +427,11 @@ msgstr ""
 "Als u het venster nu sluit, gaat de installatie op de achtergrond verder, "
 "maar ziet u het resultaat niet."
 
-#: usr/share/biglinux/welcome/window.py:668
+#: usr/share/biglinux/welcome/window.py:777
 msgid "Keep Open"
 msgstr "Open laten"
 
-#: usr/share/biglinux/welcome/window.py:669
+#: usr/share/biglinux/welcome/window.py:778
 msgid "Close Anyway"
 msgstr "Toch sluiten"
 
@@ -736,73 +758,73 @@ msgstr "Eerste configuratie en introductie van de functies van BigLinux"
 msgid "Source code"
 msgstr "Broncode"
 
-#: usr/share/biglinux/welcome/install_backend.py:259
-#: usr/share/biglinux/welcome/install_backend.py:484
+#: usr/share/biglinux/welcome/install_backend.py:315
+#: usr/share/biglinux/welcome/install_backend.py:540
 msgid "This package is not allowed."
 msgstr "Dit pakket is niet toegestaan."
 
-#: usr/share/biglinux/welcome/install_backend.py:372
+#: usr/share/biglinux/welcome/install_backend.py:428
 msgid "Synchronizing databases…"
 msgstr "Databases synchroniseren…"
 
-#: usr/share/biglinux/welcome/install_backend.py:373
+#: usr/share/biglinux/welcome/install_backend.py:429
 msgid "Resolving dependencies…"
 msgstr "Afhankelijkheden oplossen…"
 
-#: usr/share/biglinux/welcome/install_backend.py:374
-#: usr/share/biglinux/welcome/install_backend.py:379
+#: usr/share/biglinux/welcome/install_backend.py:430
+#: usr/share/biglinux/welcome/install_backend.py:435
 msgid "Checking for conflicts…"
 msgstr "Controleren op conflicten…"
 
-#: usr/share/biglinux/welcome/install_backend.py:375
+#: usr/share/biglinux/welcome/install_backend.py:431
 msgid "Downloading packages…"
 msgstr "Pakketten downloaden…"
 
-#: usr/share/biglinux/welcome/install_backend.py:376
+#: usr/share/biglinux/welcome/install_backend.py:432
 msgid "Verifying signatures…"
 msgstr "Handtekeningen verifiëren…"
 
-#: usr/share/biglinux/welcome/install_backend.py:377
+#: usr/share/biglinux/welcome/install_backend.py:433
 msgid "Verifying integrity…"
 msgstr "Integriteit verifiëren…"
 
-#: usr/share/biglinux/welcome/install_backend.py:378
+#: usr/share/biglinux/welcome/install_backend.py:434
 msgid "Loading packages…"
 msgstr "Pakketten laden…"
 
-#: usr/share/biglinux/welcome/install_backend.py:380
+#: usr/share/biglinux/welcome/install_backend.py:436
 msgid "Checking disk space…"
 msgstr "Schijfruimte controleren…"
 
-#: usr/share/biglinux/welcome/install_backend.py:381
+#: usr/share/biglinux/welcome/install_backend.py:437
 msgid "Applying changes…"
 msgstr "Wijzigingen toepassen…"
 
-#: usr/share/biglinux/welcome/install_backend.py:382
+#: usr/share/biglinux/welcome/install_backend.py:438
 msgid "Installing…"
 msgstr "Installeren…"
 
-#: usr/share/biglinux/welcome/install_backend.py:383
+#: usr/share/biglinux/welcome/install_backend.py:439
 msgid "Upgrading…"
 msgstr "Bijwerken…"
 
-#: usr/share/biglinux/welcome/install_backend.py:384
+#: usr/share/biglinux/welcome/install_backend.py:440
 msgid "Running post-install hooks…"
 msgstr "Taken na installatie uitvoeren…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 763
-#: usr/share/biglinux/welcome/install_backend.py:415
+#: usr/share/biglinux/welcome/install_backend.py:471
 #, python-brace-format
 msgid "Downloading {name}…"
 msgstr "{name} downloaden…"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 775
-#: usr/share/biglinux/welcome/install_backend.py:422
+#: usr/share/biglinux/welcome/install_backend.py:478
 #, python-brace-format
 msgid "Downloading… {pct}% ({speed})"
 msgstr "Downloaden… {pct}% ({speed})"
 
-#: usr/share/biglinux/welcome/install_backend.py:455
+#: usr/share/biglinux/welcome/install_backend.py:511
 msgid ""
 "Authentication failed. Administrator permission is required to install "
 "applications."
@@ -810,7 +832,7 @@ msgstr ""
 "Authenticatie mislukt. Er zijn beheerdersrechten nodig om applicaties te "
 "installeren."
 
-#: usr/share/biglinux/welcome/install_backend.py:458
+#: usr/share/biglinux/welcome/install_backend.py:514
 msgid ""
 "Another program is using the package manager. Wait for it to finish and try "
 "again."
@@ -818,12 +840,12 @@ msgstr ""
 "Een ander programma gebruikt het pakketbeheer. Wacht tot het klaar is en "
 "probeer het opnieuw."
 
-#: usr/share/biglinux/welcome/install_backend.py:461
+#: usr/share/biglinux/welcome/install_backend.py:517
 msgid "No internet connection. Connect to the internet and try again."
 msgstr ""
 "Geen internetverbinding. Maak verbinding met internet en probeer het opnieuw."
 
-#: usr/share/biglinux/welcome/install_backend.py:464
+#: usr/share/biglinux/welcome/install_backend.py:520
 msgid ""
 "Could not download the packages. Check your internet connection and try "
 "again."
@@ -831,7 +853,7 @@ msgstr ""
 "Kon de pakketten niet downloaden. Controleer uw internetverbinding en "
 "probeer het opnieuw."
 
-#: usr/share/biglinux/welcome/install_backend.py:467
+#: usr/share/biglinux/welcome/install_backend.py:523
 msgid ""
 "The package lists are out of date, so the mirrors no longer have the "
 "requested files. Update the system and try again."
@@ -839,24 +861,24 @@ msgstr ""
 "De pakketlijsten zijn verouderd, waardoor de mirrors de gevraagde bestanden "
 "niet meer hebben. Werk het systeem bij en probeer het opnieuw."
 
-#: usr/share/biglinux/welcome/install_backend.py:470
+#: usr/share/biglinux/welcome/install_backend.py:526
 msgid "There is not enough free disk space to install this application."
 msgstr ""
 "Er is niet genoeg vrije schijfruimte om deze applicatie te installeren."
 
-#: usr/share/biglinux/welcome/install_backend.py:472
+#: usr/share/biglinux/welcome/install_backend.py:528
 msgid "The package was not found in the configured repositories."
 msgstr "Het pakket is niet gevonden in de ingestelde pakketbronnen."
 
-#: usr/share/biglinux/welcome/install_backend.py:473
+#: usr/share/biglinux/welcome/install_backend.py:529
 msgid "Some dependencies could not be resolved."
 msgstr "Sommige afhankelijkheden konden niet worden opgelost."
 
-#: usr/share/biglinux/welcome/install_backend.py:474
+#: usr/share/biglinux/welcome/install_backend.py:530
 msgid "The package conflicts with software already installed."
 msgstr "Het pakket conflicteert met reeds geïnstalleerde software."
 
-#: usr/share/biglinux/welcome/install_backend.py:476
+#: usr/share/biglinux/welcome/install_backend.py:532
 msgid ""
 "A package signature could not be verified. The keyring may need to be "
 "updated."
@@ -864,14 +886,14 @@ msgstr ""
 "Een pakkethandtekening kon niet worden geverifieerd. Mogelijk moet de "
 "sleutelbos worden bijgewerkt."
 
-#: usr/share/biglinux/welcome/install_backend.py:479
+#: usr/share/biglinux/welcome/install_backend.py:535
 msgid ""
 "The downloaded files did not pass the integrity check. Nothing was installed."
 msgstr ""
 "De gedownloade bestanden hebben de integriteitscontrole niet doorstaan. Er "
 "is niets geïnstalleerd."
 
-#: usr/share/biglinux/welcome/install_backend.py:482
+#: usr/share/biglinux/welcome/install_backend.py:538
 msgid ""
 "The installation finished, but the application could not be found on the "
 "system."
@@ -879,70 +901,87 @@ msgstr ""
 "De installatie is voltooid, maar de applicatie is niet gevonden op het "
 "systeem."
 
-#: usr/share/biglinux/welcome/install_backend.py:486
+#: usr/share/biglinux/welcome/install_backend.py:542
 msgid "This application is not supported on the current desktop."
 msgstr "Deze applicatie wordt niet ondersteund in de huidige desktopomgeving."
 
-#: usr/share/biglinux/welcome/install_backend.py:489
+#: usr/share/biglinux/welcome/install_backend.py:545
 msgid "The installation failed. See the details for more information."
 msgstr "De installatie is mislukt. Bekijk de details voor meer informatie."
 
-#: usr/share/biglinux/welcome/install_backend.py:724
+#: usr/share/biglinux/welcome/install_backend.py:780
 msgid "Waiting for authentication…"
 msgstr "Wachten op authenticatie…"
 
-#: usr/share/biglinux/welcome/install_backend.py:742
+#: usr/share/biglinux/welcome/install_backend.py:798
 msgid "The installer did not finish in time."
 msgstr "Het installatieprogramma is niet op tijd voltooid."
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/window.py, line: 522
-#: usr/share/biglinux/welcome/install_backend.py:776
+#: usr/share/biglinux/welcome/install_backend.py:832
 msgid "Still working…"
 msgstr "Nog bezig…"
 
-#: usr/share/biglinux/welcome/install_backend.py:791
+#: usr/share/biglinux/welcome/install_backend.py:847
 msgid "Preparing installation…"
 msgstr "Installatie voorbereiden…"
 
-#: usr/share/biglinux/welcome/install_flow.py:79
-#: usr/share/biglinux/welcome/install_flow.py:127
+#: usr/share/biglinux/welcome/install_flow.py:100
+#: usr/share/biglinux/welcome/install_flow.py:175
+#: usr/share/biglinux/welcome/install_flow.py:206
 msgid "Another installation is in progress"
 msgstr "Er wordt al een andere installatie uitgevoerd"
 
-#: usr/share/biglinux/welcome/install_flow.py:80
-#: usr/share/biglinux/welcome/install_flow.py:128
+#: usr/share/biglinux/welcome/install_flow.py:101
+#: usr/share/biglinux/welcome/install_flow.py:176
+#: usr/share/biglinux/welcome/install_flow.py:207
 msgid "Wait for the current installation to finish, then try again."
 msgstr ""
 "Wacht tot de huidige installatie is voltooid en probeer het daarna opnieuw."
 
-#: usr/share/biglinux/welcome/install_flow.py:88
-#: usr/share/biglinux/welcome/install_flow.py:97
-#: usr/share/biglinux/welcome/install_flow.py:193
+#: usr/share/biglinux/welcome/install_flow.py:112
+#: usr/share/biglinux/welcome/install_flow.py:272
 #, python-format
 msgid "Could not install %s"
 msgstr "Kon %s niet installeren"
 
-#: usr/share/biglinux/welcome/install_flow.py:140
+#: usr/share/biglinux/welcome/install_flow.py:167
+#: usr/share/biglinux/welcome/install_flow.py:189
+#, python-format
+msgid "Could not remove %s."
+msgstr ""
+
+#: usr/share/biglinux/welcome/install_flow.py:187
+#, python-format
+msgid "%s was removed."
+msgstr ""
+
+#: usr/share/biglinux/welcome/install_flow.py:188
+#, python-format
+msgid "Removal of %s was cancelled."
+msgstr ""
+
+#: usr/share/biglinux/welcome/install_flow.py:219
 #, python-format
 msgid "%s was installed successfully."
 msgstr "%s is succesvol geïnstalleerd."
 
-#: usr/share/biglinux/welcome/install_flow.py:141
+#: usr/share/biglinux/welcome/install_flow.py:220
 #, python-format
 msgid "Installation of %s was cancelled."
 msgstr "De installatie van %s is geannuleerd."
 
-#: usr/share/biglinux/welcome/install_flow.py:145
+#: usr/share/biglinux/welcome/install_flow.py:224
 #, python-format
 msgid "Could not install %s."
 msgstr "Kon %s niet installeren."
 
-#: usr/share/biglinux/welcome/install_flow.py:200
+#: usr/share/biglinux/welcome/install_flow.py:279
 #, python-format
 msgid "%s is already installed."
 msgstr "%s is al geïnstalleerd."
 
-#: usr/share/biglinux/welcome/install_flow.py:207
+#: usr/share/biglinux/welcome/install_flow.py:286
 #, python-format
 msgid ""
 "%(count)d package will be downloaded from the configured repositories "
@@ -957,12 +996,12 @@ msgstr[1] ""
 "Er worden %(count)d pakketten gedownload uit de ingestelde pakketbronnen "
 "(%(size)s)."
 
-#: usr/share/biglinux/welcome/install_flow.py:212
-#: usr/share/biglinux/welcome/install_flow.py:275
+#: usr/share/biglinux/welcome/install_flow.py:291
+#: usr/share/biglinux/welcome/install_flow.py:354
 msgid "You will be asked for the administrator password."
 msgstr "U wordt om het beheerderswachtwoord gevraagd."
 
-#: usr/share/biglinux/welcome/install_flow.py:218
+#: usr/share/biglinux/welcome/install_flow.py:297
 #, python-format
 msgid ""
 "The package lists were last updated %d day ago. If the installation fails, "
@@ -977,22 +1016,22 @@ msgstr[1] ""
 "De pakketlijsten zijn %d dagen geleden voor het laatst bijgewerkt. Werk "
 "eerst het systeem bij als de installatie mislukt."
 
-#: usr/share/biglinux/welcome/install_flow.py:226
+#: usr/share/biglinux/welcome/install_flow.py:305
 #, python-format
 msgid "Install %s?"
 msgstr "%s installeren?"
 
-#: usr/share/biglinux/welcome/install_flow.py:231
-#: usr/share/biglinux/welcome/install_flow.py:363
+#: usr/share/biglinux/welcome/install_flow.py:310
+#: usr/share/biglinux/welcome/install_flow.py:442
 msgid "Install"
 msgstr "Installeren"
 
-#: usr/share/biglinux/welcome/install_flow.py:267
+#: usr/share/biglinux/welcome/install_flow.py:346
 #, python-format
 msgid "Update the system and install %s?"
 msgstr "Het systeem bijwerken en %s installeren?"
 
-#: usr/share/biglinux/welcome/install_flow.py:269
+#: usr/share/biglinux/welcome/install_flow.py:348
 #, python-format
 msgid ""
 "All installed packages will be updated before %s is installed. Updating "
@@ -1004,17 +1043,17 @@ msgstr ""
 "upgrades, maar dit kan even duren en een grote hoeveelheid gegevens "
 "downloaden."
 
-#: usr/share/biglinux/welcome/install_flow.py:278
+#: usr/share/biglinux/welcome/install_flow.py:357
 msgid "Update and Install"
 msgstr "Bijwerken en installeren"
 
-#: usr/share/biglinux/welcome/install_flow.py:337
-#: usr/share/biglinux/welcome/install_flow.py:356
+#: usr/share/biglinux/welcome/install_flow.py:416
+#: usr/share/biglinux/welcome/install_flow.py:435
 #, python-format
 msgid "%s is not installed"
 msgstr "%s is niet geïnstalleerd"
 
-#: usr/share/biglinux/welcome/install_flow.py:339
+#: usr/share/biglinux/welcome/install_flow.py:418
 msgid ""
 "The application is not installed and is not available in the configured "
 "repositories."
@@ -1022,7 +1061,7 @@ msgstr ""
 "De applicatie is niet geïnstalleerd en is niet beschikbaar in de ingestelde "
 "pakketbronnen."
 
-#: usr/share/biglinux/welcome/install_flow.py:358
+#: usr/share/biglinux/welcome/install_flow.py:437
 #, python-format
 msgid ""
 "It is available in the configured repositories (package %(package)s, from "
@@ -1031,6 +1070,6 @@ msgstr ""
 "Ze is beschikbaar in de ingestelde pakketbronnen (pakket %(package)s, uit "
 "%(repo)s). Wilt u deze nu installeren?"
 
-#: usr/share/biglinux/welcome/install_flow.py:362
+#: usr/share/biglinux/welcome/install_flow.py:441
 msgid "Not Now"
 msgstr "Niet nu"
