@@ -61,7 +61,7 @@ msgstr "Kunde inte öppna %s. Det kanske inte är installerat."
 #: usr/share/biglinux/welcome/widgets.py:541
 #, python-format
 msgid "Remove %s"
-msgstr ""
+msgstr "Ta bort %s"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 244
 #
@@ -301,7 +301,7 @@ msgstr "Ändrar standardwebbläsare"
 #: usr/share/biglinux/welcome/window.py:438
 #, python-format
 msgid "%s is now your default browser."
-msgstr ""
+msgstr "%s är nu din standardwebbläsare."
 
 #: usr/share/biglinux/welcome/window.py:482
 msgid "Close"
@@ -316,7 +316,7 @@ msgstr "Öppna Pamac"
 msgid ""
 "%s comes from the AUR. Turn on AUR support in the Pamac preferences, then "
 "try again."
-msgstr ""
+msgstr "%s kommer från AUR. Slå på AUR-stöd i Pamacs inställningar och försök igen."
 
 #: usr/share/biglinux/welcome/window.py:498
 #, python-format
@@ -348,7 +348,7 @@ msgstr "%s inställt som standard"
 
 #: usr/share/biglinux/welcome/window.py:569
 msgid "Continue in the Pamac window…"
-msgstr ""
+msgstr "Fortsätt i Pamac-fönstret…"
 
 #: usr/share/biglinux/welcome/window.py:588
 msgid "Setting it as your default browser…"
@@ -936,17 +936,17 @@ msgstr "Kunde inte installera %s"
 #: usr/share/biglinux/welcome/install_flow.py:189
 #, python-format
 msgid "Could not remove %s."
-msgstr ""
+msgstr "Kunde inte ta bort %s."
 
 #: usr/share/biglinux/welcome/install_flow.py:187
 #, python-format
 msgid "%s was removed."
-msgstr ""
+msgstr "%s har tagits bort."
 
 #: usr/share/biglinux/welcome/install_flow.py:188
 #, python-format
 msgid "Removal of %s was cancelled."
-msgstr ""
+msgstr "Borttagningen av %s avbröts."
 
 #: usr/share/biglinux/welcome/install_flow.py:219
 #, python-format

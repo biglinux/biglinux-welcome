@@ -60,7 +60,7 @@ msgstr "Не може да се отвори %s. Приложението мож
 #: usr/share/biglinux/welcome/widgets.py:541
 #, python-format
 msgid "Remove %s"
-msgstr ""
+msgstr "Премахване на %s"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 244
 #
@@ -310,7 +310,7 @@ msgstr "Смяна на браузъра по подразбиране"
 #: usr/share/biglinux/welcome/window.py:438
 #, python-format
 msgid "%s is now your default browser."
-msgstr ""
+msgstr "%s вече е браузърът ви по подразбиране."
 
 #: usr/share/biglinux/welcome/window.py:482
 msgid "Close"
@@ -325,7 +325,7 @@ msgstr "Отваряне на Pamac"
 msgid ""
 "%s comes from the AUR. Turn on AUR support in the Pamac preferences, then "
 "try again."
-msgstr ""
+msgstr "%s идва от AUR. Включете поддръжката на AUR в настройките на Pamac и опитайте отново."
 
 #: usr/share/biglinux/welcome/window.py:498
 #, python-format
@@ -357,7 +357,7 @@ msgstr "%s е зададен като браузър по подразбиран
 
 #: usr/share/biglinux/welcome/window.py:569
 msgid "Continue in the Pamac window…"
-msgstr ""
+msgstr "Продължете в прозореца на Pamac…"
 
 #: usr/share/biglinux/welcome/window.py:588
 msgid "Setting it as your default browser…"
@@ -929,17 +929,17 @@ msgstr "Неуспешна инсталация на %s"
 #: usr/share/biglinux/welcome/install_flow.py:189
 #, python-format
 msgid "Could not remove %s."
-msgstr ""
+msgstr "Неуспешно премахване на %s."
 
 #: usr/share/biglinux/welcome/install_flow.py:187
 #, python-format
 msgid "%s was removed."
-msgstr ""
+msgstr "Приложението %s е премахнато."
 
 #: usr/share/biglinux/welcome/install_flow.py:188
 #, python-format
 msgid "Removal of %s was cancelled."
-msgstr ""
+msgstr "Премахването на %s е отменено."
 
 #: usr/share/biglinux/welcome/install_flow.py:219
 #, python-format

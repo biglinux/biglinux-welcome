@@ -62,7 +62,7 @@ msgstr "Nije moguće otvoriti %s. Možda nije instaliran."
 #: usr/share/biglinux/welcome/widgets.py:541
 #, python-format
 msgid "Remove %s"
-msgstr ""
+msgstr "Ukloni %s"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 324
 #: usr/share/biglinux/welcome/widgets.py:576
@@ -267,7 +267,7 @@ msgstr "Promjena zadanog preglednika"
 #: usr/share/biglinux/welcome/window.py:438
 #, python-format
 msgid "%s is now your default browser."
-msgstr ""
+msgstr "%s je sada vaš zadani preglednik."
 
 #: usr/share/biglinux/welcome/window.py:482
 msgid "Close"
@@ -282,7 +282,7 @@ msgstr "Otvori Pamac"
 msgid ""
 "%s comes from the AUR. Turn on AUR support in the Pamac preferences, then "
 "try again."
-msgstr ""
+msgstr "Aplikacija %s dolazi iz AUR-a. Uključite podršku za AUR u postavkama Pamaca pa pokušajte ponovno."
 
 #: usr/share/biglinux/welcome/window.py:498
 #, python-format
@@ -314,7 +314,7 @@ msgstr "%s je postavljen kao zadani preglednik"
 
 #: usr/share/biglinux/welcome/window.py:569
 msgid "Continue in the Pamac window…"
-msgstr ""
+msgstr "Nastavite u prozoru Pamaca…"
 
 #: usr/share/biglinux/welcome/window.py:588
 msgid "Setting it as your default browser…"
@@ -885,17 +885,17 @@ msgstr "Nije moguće instalirati %s"
 #: usr/share/biglinux/welcome/install_flow.py:189
 #, python-format
 msgid "Could not remove %s."
-msgstr ""
+msgstr "Nije moguće ukloniti %s."
 
 #: usr/share/biglinux/welcome/install_flow.py:187
 #, python-format
 msgid "%s was removed."
-msgstr ""
+msgstr "Aplikacija %s je uklonjena."
 
 #: usr/share/biglinux/welcome/install_flow.py:188
 #, python-format
 msgid "Removal of %s was cancelled."
-msgstr ""
+msgstr "Uklanjanje aplikacije %s je otkazano."
 
 #: usr/share/biglinux/welcome/install_flow.py:219
 #, python-format

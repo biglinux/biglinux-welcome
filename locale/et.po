@@ -60,7 +60,7 @@ msgstr "%s avamine ebaõnnestus. See ei pruugi olla paigaldatud."
 #: usr/share/biglinux/welcome/widgets.py:541
 #, python-format
 msgid "Remove %s"
-msgstr ""
+msgstr "Eemalda %s"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 244
 #
@@ -310,7 +310,7 @@ msgstr "Vaikebrauseri muutmine"
 #: usr/share/biglinux/welcome/window.py:438
 #, python-format
 msgid "%s is now your default browser."
-msgstr ""
+msgstr "%s on nüüd sinu vaikebrauser."
 
 #: usr/share/biglinux/welcome/window.py:482
 msgid "Close"
@@ -325,7 +325,7 @@ msgstr "Ava Pamac"
 msgid ""
 "%s comes from the AUR. Turn on AUR support in the Pamac preferences, then "
 "try again."
-msgstr ""
+msgstr "%s pärineb AUR-ist. Lülita Pamaci eelistustes AUR-i tugi sisse ja proovi uuesti."
 
 #: usr/share/biglinux/welcome/window.py:498
 #, python-format
@@ -357,7 +357,7 @@ msgstr "%s on määratud vaikebrauseriks"
 
 #: usr/share/biglinux/welcome/window.py:569
 msgid "Continue in the Pamac window…"
-msgstr ""
+msgstr "Jätka Pamaci aknas…"
 
 #: usr/share/biglinux/welcome/window.py:588
 msgid "Setting it as your default browser…"
@@ -943,17 +943,17 @@ msgstr "%s paigaldamine ebaõnnestus"
 #: usr/share/biglinux/welcome/install_flow.py:189
 #, python-format
 msgid "Could not remove %s."
-msgstr ""
+msgstr "%s eemaldamine ebaõnnestus."
 
 #: usr/share/biglinux/welcome/install_flow.py:187
 #, python-format
 msgid "%s was removed."
-msgstr ""
+msgstr "%s on eemaldatud."
 
 #: usr/share/biglinux/welcome/install_flow.py:188
 #, python-format
 msgid "Removal of %s was cancelled."
-msgstr ""
+msgstr "%s eemaldamine tühistati."
 
 #: usr/share/biglinux/welcome/install_flow.py:219
 #, python-format

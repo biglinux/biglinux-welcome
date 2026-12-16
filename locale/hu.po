@@ -61,7 +61,7 @@ msgstr "Nem sikerült megnyitni: %s. Lehet, hogy nincs telepítve."
 #: usr/share/biglinux/welcome/widgets.py:541
 #, python-format
 msgid "Remove %s"
-msgstr ""
+msgstr "%s eltávolítása"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 324
 #: usr/share/biglinux/welcome/widgets.py:576
@@ -264,7 +264,7 @@ msgstr "Alapértelmezett böngésző megváltoztatása"
 #: usr/share/biglinux/welcome/window.py:438
 #, python-format
 msgid "%s is now your default browser."
-msgstr ""
+msgstr "Mostantól a(z) %s az alapértelmezett böngésző."
 
 #: usr/share/biglinux/welcome/window.py:482
 msgid "Close"
@@ -279,7 +279,7 @@ msgstr "Pamac megnyitása"
 msgid ""
 "%s comes from the AUR. Turn on AUR support in the Pamac preferences, then "
 "try again."
-msgstr ""
+msgstr "A(z) %s az AUR-ból származik. Kapcsolja be az AUR-támogatást a Pamac beállításaiban, majd próbálja újra."
 
 #: usr/share/biglinux/welcome/window.py:498
 #, python-format
@@ -311,7 +311,7 @@ msgstr "%s alapértelmezettként beállítva"
 
 #: usr/share/biglinux/welcome/window.py:569
 msgid "Continue in the Pamac window…"
-msgstr ""
+msgstr "Folytassa a Pamac ablakában…"
 
 #: usr/share/biglinux/welcome/window.py:588
 msgid "Setting it as your default browser…"
@@ -885,17 +885,17 @@ msgstr "Nem sikerült telepíteni: %s"
 #: usr/share/biglinux/welcome/install_flow.py:189
 #, python-format
 msgid "Could not remove %s."
-msgstr ""
+msgstr "Nem sikerült eltávolítani: %s."
 
 #: usr/share/biglinux/welcome/install_flow.py:187
 #, python-format
 msgid "%s was removed."
-msgstr ""
+msgstr "A(z) %s alkalmazás eltávolítva."
 
 #: usr/share/biglinux/welcome/install_flow.py:188
 #, python-format
 msgid "Removal of %s was cancelled."
-msgstr ""
+msgstr "A(z) %s alkalmazás eltávolítása megszakadt."
 
 #: usr/share/biglinux/welcome/install_flow.py:219
 #, python-format

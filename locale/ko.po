@@ -61,7 +61,7 @@ msgstr "%s를 열 수 없습니다. 설치되지 않았을 수 있습니다."
 #: usr/share/biglinux/welcome/widgets.py:541
 #, python-format
 msgid "Remove %s"
-msgstr ""
+msgstr "%s 제거"
 
 # File: biglinux-welcome/usr/share/biglinux/welcome/widgets.py, line: 244
 #
@@ -270,7 +270,7 @@ msgstr "기본 브라우저 변경"
 #: usr/share/biglinux/welcome/window.py:438
 #, python-format
 msgid "%s is now your default browser."
-msgstr ""
+msgstr "이제 %s이(가) 기본 브라우저입니다."
 
 #: usr/share/biglinux/welcome/window.py:482
 msgid "Close"
@@ -285,7 +285,7 @@ msgstr "Pamac 열기"
 msgid ""
 "%s comes from the AUR. Turn on AUR support in the Pamac preferences, then "
 "try again."
-msgstr ""
+msgstr "%s은(는) AUR에서 제공됩니다. Pamac 환경 설정에서 AUR 지원을 켠 다음 다시 시도하세요."
 
 #: usr/share/biglinux/welcome/window.py:498
 #, python-format
@@ -316,7 +316,7 @@ msgstr "%s가 기본값으로 설정되었습니다"
 
 #: usr/share/biglinux/welcome/window.py:569
 msgid "Continue in the Pamac window…"
-msgstr ""
+msgstr "Pamac 창에서 계속하세요…"
 
 #: usr/share/biglinux/welcome/window.py:588
 msgid "Setting it as your default browser…"
@@ -879,17 +879,17 @@ msgstr "%s을(를) 설치할 수 없습니다"
 #: usr/share/biglinux/welcome/install_flow.py:189
 #, python-format
 msgid "Could not remove %s."
-msgstr ""
+msgstr "%s을(를) 제거할 수 없습니다."
 
 #: usr/share/biglinux/welcome/install_flow.py:187
 #, python-format
 msgid "%s was removed."
-msgstr ""
+msgstr "%s을(를) 제거했습니다."
 
 #: usr/share/biglinux/welcome/install_flow.py:188
 #, python-format
 msgid "Removal of %s was cancelled."
-msgstr ""
+msgstr "%s 제거가 취소되었습니다."
 
 #: usr/share/biglinux/welcome/install_flow.py:219
 #, python-format
