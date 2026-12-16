@@ -169,7 +169,7 @@ class TestWindow(unittest.TestCase):
         self.assertEqual(self.win.current_page, 0)
         self.win._set_nav_sensitive(True)
 
-    def test_pamac_searches_unavailable_browser(self):
+    def _open_pamac_for(self, label, package):
         shown = {}
 
         def fake_alert(_window, _title, _body, _responses, on_response):
@@ -180,11 +180,82 @@ class TestWindow(unittest.TestCase):
             patch("window.show_alert", fake_alert),
             patch("window.launch_command") as launch,
         ):
-            self.win._explain_unavailable_browser("Chrome", "google-chrome")
+            self.win._explain_unavailable_browser(label, package)
             shown["on_response"]("store")
-        launch.assert_called_once_with(
-            "pamac-manager --search 'google-chrome'", self.win
+        return launch
+
+    def test_pamac_opens_the_package_page(self):
+        launch = self._open_pamac_for("Firefox", "firefox")
+        launch.assert_called_once_with("pamac-manager --details 'firefox'", self.win)
+
+    def test_pamac_opens_to_enable_the_aur(self):
+        launch = self._open_pamac_for("Chrome", "google-chrome")
+        launch.assert_called_once_with("pamac-manager", self.win)
+
+    def _select_missing_browser(self, package, pamac):
+        self.win._page(2)  # pages are built when first shown
+        card = next(
+            c for c in self.win.browser_cards if c.browser["package"] == package
         )
+        card.available = True
+        with (
+            patch.object(card, "_check_installed", return_value=False),
+            patch("window.pamac_install_available", return_value=pamac),
+            patch("window.request_pamac_install") as through_pamac,
+            patch("window.request_install") as own,
+        ):
+            self.win._on_browser_select(card)
+        card.set_loading(False)
+        return through_pamac, own
+
+    def test_browsers_are_installed_through_pamac(self):
+        for package in ("google-chrome", "firefox"):
+            through_pamac, own = self._select_missing_browser(package, True)
+            own.assert_not_called()
+            self.assertEqual(through_pamac.call_args.args[1].package, package)
+
+    def test_browser_without_pamac_uses_the_built_in_installer(self):
+        through_pamac, own = self._select_missing_browser("firefox", False)
+        through_pamac.assert_not_called()
+        own.assert_called_once()
+
+    def _browsers_installed(self, *packages):
+        """Apply browser states as if only packages were installed."""
+        self.win._page(2)
+        cards = self.win.browser_cards
+        for card in cards:
+            installed = card.browser["package"] in packages
+            patcher = patch.object(card, "_check_installed", return_value=installed)
+            patcher.start()
+            self.addCleanup(patcher.stop)
+        exists = {
+            v["check"]
+            for card in cards
+            if card.browser["package"] in packages
+            for v in card.browser["variants"][:1]
+        }
+        with patch("window.os.path.exists", side_effect=lambda p: p in exists):
+            self.win._apply_browser_states(
+                "", set(), {card: card.browser["package"] for card in cards}
+            )
+        return {card.browser["package"]: card for card in cards}
+
+    def test_only_browser_cannot_be_removed(self):
+        cards = self._browsers_installed("firefox")
+        self.assertFalse(any(c.remove_button.get_visible() for c in cards.values()))
+        with patch("window.request_pamac_remove") as remove:
+            self.win._on_browser_remove(cards["firefox"])
+        remove.assert_not_called()
+
+    def test_each_of_two_browsers_can_be_removed(self):
+        cards = self._browsers_installed("firefox", "chromium")
+        self.assertEqual(
+            {p for p, c in cards.items() if c.remove_button.get_visible()},
+            {"firefox", "chromium"},
+        )
+        with patch("window.request_pamac_remove") as remove:
+            cards["chromium"].remove_button.emit("clicked")
+        self.assertEqual(remove.call_args.args[1].package, "chromium")
 
     def test_header_has_about_menu(self):
         self.app.activate_action("about", None)  # must not raise without startup

@@ -7,6 +7,10 @@ and the launcher cards share one secure implementation:
   normal user and never modify the system;
 * installations run through ``pkexec`` and the allowlisted helper script
   ``scripts/package-install.sh`` — one pacman transaction at a time;
+* browsers are handed to ``pamac-installer``, so Pamac shows the transaction,
+  the password prompt and the progress. AUR ones are built with ``--build``,
+  as the user, never as root. Without Pamac, repository browsers fall back to
+  the helper above.
 
 Jobs run in worker threads and report back on the GTK main loop through
 GObject signals, so the interface never blocks.
@@ -19,7 +23,9 @@ import gettext
 import os
 import re
 import select
+import shutil
 import subprocess
+import tempfile
 import threading
 import time
 from dataclasses import dataclass, field
@@ -50,12 +56,9 @@ PACMAN_SYNC_DIR = "/var/lib/pacman/sync"
 
 # Packages the welcome app may install. The privileged helper keeps its own
 # copy of this list (tests/test_installer.py checks that both match).
-ALLOWED_PACKAGES = frozenset(
+# Browsers available in the configured repositories
+REPO_BROWSERS = frozenset(
     {
-        # Hardware and features
-        "biglinux-driver-manager",
-        "tts-biglinux",
-        # Browsers available in the configured repositories
         "brave-browser",
         "chromium",
         "falkon",
@@ -66,10 +69,21 @@ ALLOWED_PACKAGES = frozenset(
     }
 )
 
+ALLOWED_PACKAGES = REPO_BROWSERS | {
+    # Hardware and features
+    "biglinux-driver-manager",
+    "tts-biglinux",
+}
+
 # Repositories an application may be pinned to (pages.yaml "repository"),
 # e.g. to install from biglinux-stable even when biglinux-testing is enabled
 # and listed first in pacman.conf. Also kept in sync with the helper.
 ALLOWED_REPOSITORIES = frozenset({"biglinux-stable"})
+
+# Browsers that only exist in the AUR. Pamac builds them in its own window,
+# where the recipe can be reviewed before asking for the password.
+AUR_PACKAGES = frozenset({"google-chrome", "opera", "microsoft-edge-stable-bin"})
+PAMAC_CONF = "/etc/pamac.conf"
 
 _PACKAGE_NAME_RE = re.compile(r"^[a-z0-9@_+][a-z0-9@._+-]{0,127}$")
 
@@ -122,6 +136,36 @@ def install_target(package: str, repository: str = "") -> str:
     return f"{repository}/{package}"
 
 
+def is_aur_enabled() -> bool:
+    """Check whether AUR support is turned on in Pamac."""
+    try:
+        with open(PAMAC_CONF, encoding="utf-8") as conf:
+            return any(line.strip() == "EnableAUR" for line in conf)
+    except OSError:
+        return False
+
+
+def aur_install_available(package: str) -> bool:
+    """Check that package can be built and installed through Pamac."""
+    return (
+        package in AUR_PACKAGES
+        and shutil.which("pamac-installer") is not None
+        and is_aur_enabled()
+    )
+
+
+def pamac_install_available(package: str) -> bool:
+    """Check that the browser package can be installed through Pamac."""
+    if package in AUR_PACKAGES:
+        return aur_install_available(package)
+    return package in REPO_BROWSERS and shutil.which("pamac-installer") is not None
+
+
+def pamac_remove_available() -> bool:
+    """Check that an installed package can be removed through Pamac."""
+    return shutil.which("pamac-installer") is not None
+
+
 def _is_valid_target(target: str) -> bool:
     repository, _sep, name = target.rpartition("/")
     return is_valid_package_name(name) and (
@@ -160,6 +204,18 @@ def installed_packages(names: list[str] | set[str]) -> set[str]:
 
 def is_package_installed(name: str) -> bool:
     return name in installed_packages([name])
+
+
+def owning_package(path: str) -> str:
+    """Name of the installed package that owns path, or ""."""
+    try:
+        result = _run_pacman(["-Qqo", "--", path])
+    except (OSError, subprocess.TimeoutExpired):
+        return ""
+    names = result.stdout.split()
+    if result.returncode != 0 or len(names) != 1:
+        return ""
+    return names[0] if is_valid_package_name(names[0]) else ""
 
 
 @dataclass(frozen=True)
@@ -801,6 +857,108 @@ class PackageInstallJob(InstallJob):
         if self._parser.feed(line):
             self._progress(self._parser.fraction, self._parser.phase)
             self._set_cancellable(self._parser.cancellable)
+
+
+class PamacJob(InstallJob):
+    """Install one browser with Pamac, building it when it comes from the AUR.
+
+    Pamac shows the transaction, the password prompt and the progress in its
+    own window, so this job only waits for it to close. It cannot be cancelled
+    from here."""
+
+    # Overridable by tests
+    launcher: ClassVar[list[str]] = ["pamac-installer"]
+
+    def __init__(self, package: str, label: str, activation_token: str = "") -> None:
+        super().__init__(label)
+        self.package = package
+        self.activation_token = activation_token
+        self.cancellable = False
+
+    def verify_installed(self) -> bool:
+        return is_package_installed(self.package)
+
+    def arguments(self) -> list[str]:
+        build = ["--build"] if self.package in AUR_PACKAGES else []
+        return [*build, self.package]
+
+    def allowed(self) -> bool:
+        return self.package in AUR_PACKAGES | REPO_BROWSERS
+
+    def done(self) -> bool:
+        """The system is the authority on whether Pamac did its work."""
+        return self.verify_installed()
+
+    def command(self) -> list[str]:
+        cmd = [*self.launcher, *self.arguments()]
+        # The welcome app runs as a user service: give Pamac its own scope, or
+        # systemd would kill the build when this window is closed.
+        if shutil.which("systemd-run"):
+            cmd = [
+                "systemd-run",
+                "--user",
+                "--scope",
+                "--collect",
+                "--quiet",
+                "--",
+                *cmd,
+            ]
+        return cmd
+
+    def _run(self) -> tuple[JobState, Failure]:
+        if not self.allowed():
+            return JobState.FAILED, Failure.NOT_ALLOWED
+        if is_pacman_locked():
+            return JobState.FAILED, Failure.LOCKED
+
+        env = dict(os.environ)
+        if self.activation_token:
+            # Lets Pamac open its window in front of ours
+            env["XDG_ACTIVATION_TOKEN"] = self.activation_token
+            env["DESKTOP_STARTUP_ID"] = self.activation_token
+        # A file, not a pipe: if this window is closed, Pamac must not get
+        # SIGPIPE in the middle of a build.
+        with tempfile.TemporaryFile("w+", errors="replace") as output:
+            try:
+                result = subprocess.run(
+                    self.command(),
+                    stdin=subprocess.DEVNULL,
+                    stdout=output,
+                    stderr=subprocess.STDOUT,
+                    env=env,
+                    check=False,
+                )
+            except OSError as e:
+                self._log(str(e))
+                return JobState.FAILED, Failure.UNKNOWN
+            output.seek(0)
+            for line in output.read().splitlines():
+                self._log(line)
+
+        if self.done():
+            return JobState.SUCCEEDED, Failure.NONE
+        if result.returncode == 0:
+            return JobState.FAILED, Failure.VERIFICATION
+        # 1 is "cancelled, refused or failed", and Pamac explains its own errors
+        if result.returncode == 1:
+            return JobState.CANCELLED, Failure.NONE
+        return JobState.FAILED, Failure.UNKNOWN
+
+
+class PamacRemoveJob(PamacJob):
+    """Remove an installed browser with Pamac, which lists what goes and asks
+    for the confirmation and the password."""
+
+    def arguments(self) -> list[str]:
+        return ["--remove", self.package]
+
+    def allowed(self) -> bool:
+        # The owner of a browser's program may be a variant of the package the
+        # page installs, such as firefox-esr.
+        return is_valid_package_name(self.package)
+
+    def done(self) -> bool:
+        return not self.verify_installed()
 
 
 # ---------------------------------------------------------------------------

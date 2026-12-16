@@ -74,7 +74,7 @@ class TestTextNarrator(unittest.TestCase):
 class TestBrowsers(unittest.TestCase):
     def test_installable_browsers_are_allowlisted_or_unavailable(self):
         browsers = page("Choose your default browser")["actions"]
-        aur_only = {"google-chrome", "opera", "microsoft-edge-stable-bin"}
+        aur_only = install_backend.AUR_PACKAGES
         for browser in browsers:
             package = browser["package"]
             self.assertTrue(install_backend.is_valid_package_name(package), package)

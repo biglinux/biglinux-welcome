@@ -51,7 +51,7 @@
         - { check: "/usr/bin/chromium", desktop: "chromium.desktop" }
         - { check: "/var/lib/flatpak/app/org.chromium.Chromium", desktop: "org.chromium.Chromium.desktop" }
 
-    # Chrome, Opera and Edge are AUR-only: shown as unavailable
+    # Chrome, Opera and Edge are AUR-only: Pamac builds them
     - label: "Chrome"
       package: "google-chrome"
       variants:

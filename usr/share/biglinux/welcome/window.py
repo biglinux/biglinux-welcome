@@ -13,8 +13,25 @@ gi.require_version("Gtk", "4.0")
 gi.require_version("Adw", "1")
 
 from gi.repository import Adw, Gio, GLib, Gtk
-from install_backend import InstallJob, InstallManager, JobState, repo_packages
-from install_flow import InstallRequest, request_install
+from install_backend import (
+    AUR_PACKAGES,
+    InstallJob,
+    InstallManager,
+    JobState,
+    PamacJob,
+    PamacRemoveJob,
+    aur_install_available,
+    owning_package,
+    pamac_install_available,
+    pamac_remove_available,
+    repo_packages,
+)
+from install_flow import (
+    InstallRequest,
+    request_install,
+    request_pamac_install,
+    request_pamac_remove,
+)
 from utils import (
     APP_NAME,
     APP_PATH,
@@ -266,10 +283,10 @@ class WelcomeWindow(Adw.ApplicationWindow):
         main.append(self.browser_stack)
 
         self.browser_cards = [
-            BrowserCard(browser, self._on_browser_select)
+            BrowserCard(browser, self._on_browser_select, self._on_browser_remove)
             for browser in data.get("actions", [])
         ]
-        grid = card_grid(self.browser_cards, 5, 16)
+        grid = card_grid([card.frame for card in self.browser_cards], 5, 16)
         grid.set_valign(Gtk.Align.START)
 
         self.browser_stack.add_named(grid, "browsers")
@@ -337,12 +354,33 @@ class WelcomeWindow(Adw.ApplicationWindow):
             default = self._run_browser_script(["getBrowser"])
             packages = [c.browser.get("package", "") for c in self.browser_cards]
             available = set(repo_packages([p for p in packages if p]))
-            GLib.idle_add(self._apply_browser_states, default, available)
+            available.update(p for p in packages if aur_install_available(p))
+            owners = self._browser_owners() if pamac_remove_available() else {}
+            GLib.idle_add(self._apply_browser_states, default, available, owners)
 
         threading.Thread(target=worker, daemon=True).start()
         return GLib.SOURCE_REMOVE
 
-    def _apply_browser_states(self, default_browser: str, available: set[str]) -> bool:
+    def _browser_owners(self) -> dict[BrowserCard, str]:
+        """Package that installed each browser. Flatpak ones have none, since
+        pamac-installer only removes pacman packages."""
+        owners = {}
+        for card in self.browser_cards:
+            for variant in card.browser.get("variants", []):
+                check_path = variant.get("check", "")
+                if check_path and os.path.exists(check_path):
+                    package = owning_package(check_path)
+                    if package:
+                        owners[card] = package
+                        break
+        return owners
+
+    def _apply_browser_states(
+        self,
+        default_browser: str,
+        available: set[str],
+        owners: dict[BrowserCard, str] | None = None,
+    ) -> bool:
         for card in self.browser_cards:
             installed_desktop = None
             for variant in card.browser.get("variants", []):
@@ -356,9 +394,57 @@ class WelcomeWindow(Adw.ApplicationWindow):
             card.set_available(card.browser.get("package", "") in available)
             card.detected_desktop = installed_desktop
             card.set_selected(is_installed and installed_desktop == default_browser)
+
+        # Never offer to remove the only browser
+        several = sum(card.installed for card in self.browser_cards) > 1
+        for card in self.browser_cards:
+            offered = several and card.installed
+            card.set_removable_package((owners or {}).get(card, "") if offered else "")
         return GLib.SOURCE_REMOVE
 
+    def _on_browser_remove(self, card: BrowserCard) -> None:
+        # Checked again: another program may have removed one since the refresh
+        if sum(c._check_installed() for c in self.browser_cards) < 2:
+            self.refresh_browser_states()
+            return
+        request = InstallRequest(
+            label=card.browser.get("label", ""), package=card.removable_package
+        )
+        was_default = card.selected
+
+        def started(job: InstallJob) -> None:
+            card.set_removing(True)
+            job.connect("finished", self._on_browser_removed, card, was_default)
+
+        request_pamac_remove(card, request, started)
+
+    def _on_browser_removed(
+        self, job: InstallJob, card: BrowserCard, was_default: bool
+    ) -> None:
+        card.set_removing(False)
+        if job.state is not JobState.SUCCEEDED or not was_default:
+            self.refresh_browser_states()
+            return
+
+        # Links must keep opening: hand the default to a browser that remains
+        heir = next(
+            (c for c in [card, *self.browser_cards] if c._check_installed()), None
+        )
+
+        def worker() -> None:
+            if heir and self._post_install_set_default(heir.browser):
+                GLib.idle_add(
+                    self.add_toast,
+                    _("%s is now your default browser.")
+                    % heir.browser.get("label", ""),
+                )
+            GLib.idle_add(self.refresh_browser_states)
+
+        threading.Thread(target=worker, daemon=True).start()
+
     def _on_browser_select(self, selected_card: BrowserCard) -> None:
+        if selected_card.removing:
+            return
         browser = selected_card.browser
         label = browser.get("label", "")
 
@@ -380,7 +466,12 @@ class WelcomeWindow(Adw.ApplicationWindow):
             package=browser.get("package", ""),
         )
         selected_card.set_loading(True)
-        request_install(
+        install = (
+            request_pamac_install
+            if pamac_install_available(request.package)
+            else request_install
+        )
+        install(
             selected_card,
             request,
             lambda job: self._show_browser_install(selected_card, job),
@@ -394,24 +485,32 @@ class WelcomeWindow(Adw.ApplicationWindow):
                 ("store", _("Open Pamac"), Adw.ResponseAppearance.SUGGESTED)
             )
 
+        if package in AUR_PACKAGES:
+            # Only reached when Pamac cannot build it, usually AUR turned off
+            command = "pamac-manager"
+            body = _(
+                "%s comes from the AUR. Turn on AUR support in the Pamac "
+                "preferences, then try again."
+            )
+        else:
+            command = f"pamac-manager --details {GLib.shell_quote(package)}"
+            body = _(
+                "%s is not in the configured repositories, so it cannot be "
+                "installed safely from here. You can look for it in Pamac, "
+                "which shows where each package comes from."
+            )
+
         def on_response(response: str) -> None:
             if response == "store":
                 try:
-                    launch_command(
-                        f"pamac-manager --search {GLib.shell_quote(package)}", self
-                    )
+                    launch_command(command, self)
                 except GLib.Error as e:
                     print(f"Could not open Pamac: {e}")
 
         show_alert(
             self,
             _("%s is not available") % label,
-            _(
-                "%s is not in the configured repositories, so it cannot be "
-                "installed safely from here. You can look for it in Pamac, "
-                "which shows where each package comes from."
-            )
-            % label,
+            body % label,
             responses,
             on_response,
         )
@@ -466,6 +565,8 @@ class WelcomeWindow(Adw.ApplicationWindow):
         panel = InstallPanel(browser_label, f"browsers/{card.icon_name}.svg")
         panel.set_done_callback(self._finish_install)
         panel.bind_job(job)
+        if isinstance(job, PamacJob):
+            panel.set_waiting(_("Continue in the Pamac window…"))
         job.connect("finished", self._on_browser_job_finished, browser, panel)
 
         old = self.browser_stack.get_child_by_name("installing")
@@ -651,7 +752,13 @@ class WelcomeWindow(Adw.ApplicationWindow):
     # ------------------------------------------------------------------
 
     def _on_close_request(self, _window: Gtk.Window) -> bool:
-        if self._close_confirmed or not InstallManager.get_default().busy:
+        manager = InstallManager.get_default()
+        # A removal runs in Pamac's own window, so closing loses nothing
+        if (
+            self._close_confirmed
+            or not manager.busy
+            or isinstance(manager.current, PamacRemoveJob)
+        ):
             return False
 
         def on_response(response: str) -> None:

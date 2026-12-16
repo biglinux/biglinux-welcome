@@ -18,7 +18,7 @@ import gi
 gi.require_version("Gtk", "4.0")
 gi.require_version("Adw", "1")
 
-from gi.repository import Adw, GLib, Gtk
+from gi.repository import Adw, Gio, GLib, Gtk
 from install_backend import (
     STALE_DATABASE_DAYS,
     Failure,
@@ -26,6 +26,8 @@ from install_backend import (
     InstallManager,
     JobState,
     PackageInstallJob,
+    PamacJob,
+    PamacRemoveJob,
     TransactionPreview,
     failure_message,
     format_size,
@@ -72,31 +74,7 @@ def request_install(
         if on_not_started:
             on_not_started()
 
-    manager = InstallManager.get_default()
-    if manager.busy:
-        show_alert(
-            widget,
-            _("Another installation is in progress"),
-            _("Wait for the current installation to finish, then try again."),
-        )
-        not_started()
-        return
-
-    if not is_network_available():
-        show_alert(
-            widget,
-            _("Could not install %s") % request.label,
-            failure_message(Failure.OFFLINE),
-        )
-        not_started()
-        return
-
-    if is_pacman_locked():
-        show_alert(
-            widget,
-            _("Could not install %s") % request.label,
-            failure_message(Failure.LOCKED),
-        )
+    if not _ready_to_install(widget, request):
         not_started()
         return
 
@@ -112,6 +90,107 @@ def request_install(
         )
 
     threading.Thread(target=worker, daemon=True).start()
+
+
+def _ready_to_install(widget: Gtk.Widget, request: InstallRequest) -> bool:
+    """Checks made before any installation; explains the one that fails."""
+    if InstallManager.get_default().busy:
+        show_alert(
+            widget,
+            _("Another installation is in progress"),
+            _("Wait for the current installation to finish, then try again."),
+        )
+        return False
+
+    for failed, failure in (
+        (not is_network_available(), Failure.OFFLINE),
+        (is_pacman_locked(), Failure.LOCKED),
+    ):
+        if failed:
+            show_alert(
+                widget,
+                _("Could not install %s") % request.label,
+                failure_message(failure),
+            )
+            return False
+    return True
+
+
+def _activation_token(widget: Gtk.Widget) -> str:
+    """Startup-notification token for a window opened on the user's behalf."""
+    try:
+        app_info = Gio.AppInfo.create_from_commandline(
+            "pamac-installer",
+            None,
+            Gio.AppInfoCreateFlags.SUPPORTS_STARTUP_NOTIFICATION,
+        )
+        context = widget.get_display().get_app_launch_context()
+        return context.get_startup_notify_id(app_info, []) or ""
+    except GLib.Error:
+        return ""
+
+
+def request_pamac_install(
+    widget: Gtk.Widget,
+    request: InstallRequest,
+    on_started: Callable[[InstallJob], None],
+    on_not_started: Callable[[], None] | None = None,
+) -> None:
+    """Install a browser through Pamac.
+
+    There is no dialog of our own: Pamac's window already shows what will be
+    installed, where it comes from and asks for confirmation."""
+
+    def not_started() -> None:
+        if on_not_started:
+            on_not_started()
+
+    if not _ready_to_install(widget, request):
+        not_started()
+        return
+    job = PamacJob(request.package, request.label, _activation_token(widget))
+    _start(widget, request, job, on_started, not_started)
+
+
+def request_pamac_remove(
+    widget: Gtk.Widget,
+    request: InstallRequest,
+    on_started: Callable[[InstallJob], None],
+) -> None:
+    """Remove a browser through Pamac, whose window asks for confirmation.
+
+    Unlike an installation, this needs no network."""
+    manager = InstallManager.get_default()
+    if not manager.busy and is_pacman_locked():
+        show_alert(
+            widget,
+            _("Could not remove %s.") % request.label,
+            failure_message(Failure.LOCKED),
+        )
+        return
+    job = PamacRemoveJob(request.package, request.label, _activation_token(widget))
+    if not manager.start(job):
+        show_alert(
+            widget,
+            _("Another installation is in progress"),
+            _("Wait for the current installation to finish, then try again."),
+        )
+        return
+    job.connect("finished", lambda j: _announce_removal(widget, request, j))
+    on_started(job)
+
+
+def _announce_removal(
+    widget: Gtk.Widget, request: InstallRequest, job: InstallJob
+) -> None:
+    messages = {
+        JobState.SUCCEEDED: _("%s was removed.") % request.label,
+        JobState.CANCELLED: _("Removal of %s was cancelled.") % request.label,
+        JobState.FAILED: _("Could not remove %s.") % request.label,
+    }
+    message = messages.get(job.state)
+    if message:
+        _toast(widget, message)
 
 
 def _start(

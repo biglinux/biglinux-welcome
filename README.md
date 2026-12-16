@@ -37,7 +37,7 @@
 ## Features
 
 - **Guided pages** defined in a single `pages.yaml`: initial settings, default browser, KDE Connect, drivers and hardware, family safety, BigLinux features, community and donations.
-- **Default browser** — shows installed browsers and the current default; sets a new default; installs browsers available in the configured repositories, with real progress.
+- **Default browser** — shows installed browsers and the current default; sets a new default; installs browsers through Pamac (with the built-in installer as a fallback when Pamac is absent); a trash button on each installed browser removes it through Pamac while another browser remains.
 - **Hardware Management** — one entry for the unified drivers and kernels manager (`big-driver-manager`), next to BigLinux Info, Network Info and Printers.
 - **Safe installations** — allowlisted packages, a transaction preview before any password prompt, Polkit authentication, one pacman transaction at a time, no partial upgrades, cancellation, verification after installing.
 - **Launchers that explain themselves** — if a tool is missing, the card says so and offers to install it when it is available.
@@ -137,7 +137,7 @@ On BigLinux the *bigcontrolcenter* pacman hook moves the menu entry into the Con
 
 ## How installing applications works
 
-The browser page and the launcher cards share one implementation (`install_backend.py` + `install_flow.py`):
+The browser page and the launcher cards share one implementation (`install_backend.py` + `install_flow.py`). When Pamac is installed, the browser page hands the whole installation to `pamac-installer`, which shows its own confirmation, password prompt and progress. Otherwise, and for the other applications:
 
 1. **Checks before any password** — another installation running, no network, package database locked.
 2. **Preview** — `pacman -Sp --needed` (read-only, as the user) lists every package to download, with versions, repositories and sizes; missing packages and unresolvable dependencies are reported here.
@@ -151,7 +151,7 @@ Security rules:
 - No `pacman -Sy` (partial upgrades). If the mirrors no longer have the files because the package lists are outdated, the user can choose **Update and Install** (`pacman -Syu --needed package`) after a separate confirmation.
 - Package names and repositories are validated and allowlisted in **both** `install_backend.py` and the privileged helper (a test keeps the lists identical). No shell is involved in building commands.
 - One pacman transaction at a time; closing the window during an installation asks for confirmation, and pacman keeps running safely if the window is closed anyway.
-- No `curl | sh`, no repositories added, no AUR builds as root. Browsers that only exist in the AUR (Chrome, Opera, Edge) are shown as unavailable and the user is pointed to Pamac.
+- No `curl | sh`, no repositories added, no AUR builds as root. Browsers are installed by `pamac-installer`; those that only exist in the AUR (Chrome, Opera, Edge) are built with `--build`, and Pamac shows their AUR origin and offers the recipe for review before asking for the password. With AUR support turned off in Pamac, they are shown as unavailable.
 
 ## KDE Plasma integration
 

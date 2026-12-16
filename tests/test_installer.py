@@ -591,5 +591,111 @@ class TestInstallManager(FakePacmanMixin, unittest.TestCase):
         self.assertIs(second.state, JobState.PENDING)
 
 
+class TestPamacInstall(unittest.TestCase):
+    """Browsers are handed to pamac-installer; nothing runs for real."""
+
+    def run_job(self, returncode, installed, package="google-chrome"):
+        job = install_backend.PamacJob(package, "Chrome", "token-1")
+        result = subprocess.CompletedProcess([], returncode)
+        with (
+            patch("install_backend.is_pacman_locked", return_value=False),
+            patch("install_backend.is_package_installed", return_value=installed),
+            patch("install_backend.subprocess.run", return_value=result) as run,
+        ):
+            return job._run(), run
+
+    def test_builds_through_pamac_with_activation_token(self):
+        outcome, run = self.run_job(0, True)
+        self.assertEqual(outcome, (install_backend.JobState.SUCCEEDED, Failure.NONE))
+        command = run.call_args.args[0]
+        self.assertEqual(command[-3:], ["pamac-installer", "--build", "google-chrome"])
+        self.assertNotIn("pkexec", command)
+        self.assertEqual(run.call_args.kwargs["env"]["XDG_ACTIVATION_TOKEN"], "token-1")
+
+    def test_repository_browser_is_installed_without_building(self):
+        outcome, run = self.run_job(0, True, package="firefox")
+        self.assertEqual(outcome, (install_backend.JobState.SUCCEEDED, Failure.NONE))
+        command = run.call_args.args[0]
+        self.assertEqual(command[-2:], ["pamac-installer", "firefox"])
+        self.assertNotIn("--build", command)
+
+    def test_closed_or_refused_window_installs_nothing(self):
+        outcome, _run = self.run_job(1, False)
+        self.assertEqual(outcome, (install_backend.JobState.CANCELLED, Failure.NONE))
+
+    def test_crash_is_a_failure(self):
+        outcome, _run = self.run_job(-11, False)
+        self.assertEqual(outcome, (install_backend.JobState.FAILED, Failure.UNKNOWN))
+
+    def test_zero_exit_without_package_fails_verification(self):
+        outcome, _run = self.run_job(0, False)
+        self.assertEqual(outcome[1], Failure.VERIFICATION)
+
+    def test_only_allowlisted_browsers(self):
+        outcome, run = self.run_job(0, True, package="yay")
+        self.assertEqual(outcome[1], Failure.NOT_ALLOWED)
+        run.assert_not_called()
+
+    def test_repository_browsers_only_need_pamac(self):
+        with patch("install_backend.shutil.which", return_value="/usr/bin/x"):
+            self.assertTrue(install_backend.pamac_install_available("firefox"))
+            self.assertFalse(install_backend.pamac_install_available("tts-biglinux"))
+        with patch("install_backend.shutil.which", return_value=None):
+            self.assertFalse(install_backend.pamac_install_available("firefox"))
+
+    def test_aur_needs_pamac_and_the_setting(self):
+        with tempfile.NamedTemporaryFile("w", suffix=".conf") as conf:
+            conf.write("#EnableAUR\n")
+            conf.flush()
+            with (
+                patch.object(install_backend, "PAMAC_CONF", conf.name),
+                patch("install_backend.shutil.which", return_value="/usr/bin/x"),
+            ):
+                self.assertFalse(install_backend.aur_install_available("opera"))
+                conf.write("EnableAUR\n")
+                conf.flush()
+                self.assertTrue(install_backend.aur_install_available("opera"))
+                self.assertFalse(install_backend.aur_install_available("firefox"))
+
+
+class TestPamacRemove(unittest.TestCase):
+    def run_job(self, returncode, still_installed, package="firefox-esr"):
+        job = install_backend.PamacRemoveJob(package, "Firefox")
+        result = subprocess.CompletedProcess([], returncode)
+        with (
+            patch("install_backend.is_pacman_locked", return_value=False),
+            patch("install_backend.is_package_installed", return_value=still_installed),
+            patch("install_backend.subprocess.run", return_value=result) as run,
+        ):
+            return job._run(), run
+
+    def test_removes_through_pamac(self):
+        outcome, run = self.run_job(0, False)
+        self.assertEqual(outcome, (install_backend.JobState.SUCCEEDED, Failure.NONE))
+        command = run.call_args.args[0]
+        self.assertEqual(command[-3:], ["pamac-installer", "--remove", "firefox-esr"])
+        self.assertNotIn("pkexec", command)
+
+    def test_cancelled_removal_keeps_the_browser(self):
+        outcome, _run = self.run_job(1, True)
+        self.assertEqual(outcome, (install_backend.JobState.CANCELLED, Failure.NONE))
+
+    def test_refuses_an_option_as_package(self):
+        outcome, run = self.run_job(0, False, package="--build")
+        self.assertEqual(outcome[1], Failure.NOT_ALLOWED)
+        run.assert_not_called()
+
+    def test_owner_of_a_program(self):
+        for returncode, stdout, owner in (
+            (0, "brave-browser\n", "brave-browser"),
+            (1, "", ""),
+        ):
+            result = subprocess.CompletedProcess([], returncode, stdout, "")
+            with patch("install_backend._run_pacman", return_value=result):
+                self.assertEqual(
+                    install_backend.owning_package("/usr/bin/brave"), owner
+                )
+
+
 if __name__ == "__main__":
     unittest.main()

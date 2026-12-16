@@ -456,10 +456,14 @@ class ActionCard(Gtk.Button):
 class BrowserCard(Gtk.Button):
     """Browser selection card with accessible state announcements."""
 
-    def __init__(self, browser: dict, on_select) -> None:
+    def __init__(self, browser: dict, on_select, on_remove=None) -> None:
         super().__init__()
         self.browser = browser
         self.on_select = on_select
+        self.on_remove = on_remove
+        # Package the trash button removes; "" hides the button
+        self.removable_package = ""
+        self.removing = False
         self.selected = False
         self.installed = self._check_installed()
         # None = not checked yet; False = not in the configured repositories
@@ -519,6 +523,39 @@ class BrowserCard(Gtk.Button):
         label.set_max_width_chars(12)
         label.set_wrap(True)
         content.append(label)
+
+        # The trash button sits over the card, not inside it: a button within a
+        # button is not reachable by keyboard or screen readers. Lay out
+        # ``frame``, not the card.
+        self.frame = Gtk.Overlay()
+        self.frame.set_child(self)
+
+        self.remove_button = Gtk.Button.new_from_icon_name("user-trash-symbolic")
+        self.remove_button.add_css_class("flat")
+        self.remove_button.add_css_class("circular")
+        self.remove_button.add_css_class("browser-remove")
+        self.remove_button.set_halign(Gtk.Align.END)
+        self.remove_button.set_valign(Gtk.Align.START)
+        self.remove_button.set_tooltip_text(_("Remove %s") % browser_label)
+        self.remove_button.update_property(
+            [Gtk.AccessibleProperty.LABEL], [_("Remove %s") % browser_label]
+        )
+        self.remove_button.set_visible(False)
+        self.remove_button.connect("clicked", self._on_remove_click)
+        self.frame.add_overlay(self.remove_button)
+
+    def set_removable_package(self, package: str) -> None:
+        self.removable_package = package
+        self.remove_button.set_visible(bool(package) and not self.removing)
+
+    def set_removing(self, removing: bool) -> None:
+        self.removing = removing
+        self.set_loading(removing)
+        self.set_removable_package(self.removable_package)
+
+    def _on_remove_click(self, _btn: Gtk.Button) -> None:
+        if self.on_remove:
+            self.on_remove(self)
 
     @property
     def icon_name(self) -> str:
@@ -895,6 +932,14 @@ class InstallPanel(Gtk.Box):
     def cancelled(self) -> bool:
         return self._cancelled
 
+    def set_waiting(self, message: str) -> None:
+        """Another window does the work: no percentage, log or cancel here."""
+        self._subtitle.set_label(message)
+        self._percent_label.set_visible(False)
+        self._toggle_btn.set_visible(False)
+        self._cancel_btn.set_visible(False)
+        self.update_property([Gtk.AccessibleProperty.LABEL], [message])
+
     def append_log(self, line: str) -> None:
         """Append a line to the log viewer and auto-scroll."""
         end_iter = self._log_buffer.get_end_iter()
@@ -967,7 +1012,9 @@ class InstallPanel(Gtk.Box):
         self._subtitle.set_label(
             message or _("Check the details below for more information.")
         )
-        self._toggle_btn.set_active(True)
+        has_log = self._log_buffer.get_char_count() > 0
+        self._toggle_btn.set_visible(has_log)
+        self._toggle_btn.set_active(has_log)
         self._cancel_btn.set_visible(False)
         self._done_btn.set_visible(True)
         self._done_btn.grab_focus()
