@@ -456,14 +456,18 @@ class WelcomeWindow(Adw.ApplicationWindow):
             thread.start()
             return
 
+        package = browser.get("package", "")
+        if package in AUR_PACKAGES:
+            # The AUR may have been turned on or off since the page was read
+            selected_card.set_available(aur_install_available(package))
         if selected_card.available is False:
-            self._explain_unavailable_browser(label, browser.get("package", ""))
+            self._explain_unavailable_browser(label, package)
             return
 
         request = InstallRequest(
             label=label,
             icon=f"browsers/{selected_card.icon_name}.svg",
-            package=browser.get("package", ""),
+            package=package,
         )
         selected_card.set_loading(True)
         install = (

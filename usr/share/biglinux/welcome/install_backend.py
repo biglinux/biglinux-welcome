@@ -137,12 +137,19 @@ def install_target(package: str, repository: str = "") -> str:
 
 
 def is_aur_enabled() -> bool:
-    """Check whether AUR support is turned on in Pamac."""
+    """Check whether AUR support is turned on in Pamac.
+
+    pamac.conf(5): a key without a value is on, and the last line decides."""
+    enabled = False
     try:
-        with open(PAMAC_CONF, encoding="utf-8") as conf:
-            return any(line.strip() == "EnableAUR" for line in conf)
+        with open(PAMAC_CONF, encoding="utf-8", errors="replace") as conf:
+            for line in conf:
+                key, _sep, value = line.partition("#")[0].partition("=")
+                if key.strip() == "EnableAUR":
+                    enabled = value.strip() != "false"
     except OSError:
         return False
+    return enabled
 
 
 def aur_install_available(package: str) -> bool:
