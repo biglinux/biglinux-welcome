@@ -644,18 +644,31 @@ class TestPamacInstall(unittest.TestCase):
             self.assertFalse(install_backend.pamac_install_available("firefox"))
 
     def test_aur_needs_pamac_and_the_setting(self):
-        with tempfile.NamedTemporaryFile("w", suffix=".conf") as conf:
-            conf.write("#EnableAUR\n")
-            conf.flush()
+        # The forms pamac.conf(5) gives a true or false key
+        settings = (
+            ("CheckAURUpdates\n", False),
+            ("#EnableAUR\n", False),
+            ("EnableAUR\n", True),
+            ("EnableAUR = true\n", True),
+            ("EnableAUR = false\n", False),
+            ("EnableAUR = false # EnableAUR = true\n", False),
+            ("EnableAUR\nEnableAUR = false\n", False),
+        )
+        for text, enabled in settings:
             with (
+                self.subTest(text),
+                tempfile.NamedTemporaryFile("w", suffix=".conf") as conf,
                 patch.object(install_backend, "PAMAC_CONF", conf.name),
-                patch("install_backend.shutil.which", return_value="/usr/bin/x"),
             ):
-                self.assertFalse(install_backend.aur_install_available("opera"))
-                conf.write("EnableAUR\n")
+                conf.write(text)
                 conf.flush()
-                self.assertTrue(install_backend.aur_install_available("opera"))
-                self.assertFalse(install_backend.aur_install_available("firefox"))
+                with patch("install_backend.shutil.which", return_value="/usr/bin/x"):
+                    self.assertIs(
+                        install_backend.aur_install_available("opera"), enabled
+                    )
+                    self.assertFalse(install_backend.aur_install_available("firefox"))
+                with patch("install_backend.shutil.which", return_value=None):
+                    self.assertFalse(install_backend.aur_install_available("opera"))
 
 
 class TestPamacRemove(unittest.TestCase):

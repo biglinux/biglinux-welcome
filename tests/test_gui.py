@@ -200,6 +200,7 @@ class TestWindow(unittest.TestCase):
         card.available = True
         with (
             patch.object(card, "_check_installed", return_value=False),
+            patch("window.aur_install_available", return_value=pamac),
             patch("window.pamac_install_available", return_value=pamac),
             patch("window.request_pamac_install") as through_pamac,
             patch("window.request_install") as own,
@@ -218,6 +219,27 @@ class TestWindow(unittest.TestCase):
         through_pamac, own = self._select_missing_browser("firefox", False)
         through_pamac.assert_not_called()
         own.assert_called_once()
+
+    def test_click_reads_aur_setting_again(self):
+        self.win._page(2)
+        card = next(
+            c for c in self.win.browser_cards if c.browser["package"] == "google-chrome"
+        )
+        for enabled in (True, False):
+            card.set_available(not enabled)  # as the page last read it
+            with (
+                self.subTest(enabled=enabled),
+                patch.object(card, "_check_installed", return_value=False),
+                patch("install_backend.is_aur_enabled", return_value=enabled),
+                patch("install_backend.shutil.which", return_value="/usr/bin/x"),
+                patch("window.show_alert") as explained,
+                patch("window.request_pamac_install") as through_pamac,
+                patch("window.request_install") as own,
+            ):
+                card.emit("clicked")
+                self.assertEqual(explained.called, not enabled)
+                self.assertEqual(through_pamac.called, enabled)
+                own.assert_not_called()
 
     def _browsers_installed(self, *packages):
         """Apply browser states as if only packages were installed."""
